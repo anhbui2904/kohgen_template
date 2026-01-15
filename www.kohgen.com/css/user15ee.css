@@ -1,0 +1,8516 @@
+/*-- テーマカラー--------------------*/
+:root {--kcc01: #f5dbba; /*薄荷*/--kcc02: #dc7156; /*肉桂*/--kbc02: #dc7156; /*肉桂*/--kcc02h: rgba(220, 113, 86, 0.5); /*肉桂1/2*/}
+/*---------------------------------*/
+/* 基本設定
+ *----------------------------------------------------------------------*/
+html{
+  font-size:62.3%;
+}
+body {
+  color: #000;
+  font-size: 1.3rem;/*13px*/
+  font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", "Lucida Grande", Verdana, "ＭＳ Ｐゴシック", sans-serif;
+  line-height: 2;/*1.6*/
+  background-color: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.sp_only{
+  display:none;
+}
+#sysAll {
+  max-width: 100%;
+  background-color: transparent;
+  padding: 0;
+}
+#sysWrap {
+  max-width: 1100px;
+  margin:130px auto 0;
+  padding: 0;
+  overflow: hidden;
+}
+#sysHeader {
+  margin: 0;
+  padding: 0;
+}
+div#sysMain {
+  float: none;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  font-size: 1.6rem;/*16px*/
+}
+#sysAside {
+  display:none;
+  float: none;
+  padding: 0;
+}
+#sysFooter {
+  margin: 0;
+  padding: 0;
+}
+
+#top #sysWrap{
+  margin-top:0;
+}
+
+
+.sysContent {
+  padding: 0 !important;
+}
+
+p{ine-height: 2;}/*行間あける*/
+ li .sysItemName{line-height: 1.6 !important;}
+
+h1,h2,h3,h4,h5{
+  margin:0;
+  padding:0;
+  font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", "Lucida Grande", Verdana, "ＭＳ Ｐゴシック", sans-serif;
+  line-height: 1.6;
+  font-weight:bold;
+  letter-spacing:inherit;
+}
+a {
+  color: #000;
+  text-decoration: none;
+  font-weight:inherit;
+}
+#sysMain a { text-decoration: underline; }
+a:hover {
+  color: #222222;
+}
+img {
+  vertical-align: bottom;
+  /*you kakunin*/
+  height:auto;
+}
+a:hover img {
+  opacity: 0.5;
+  filter: alpha(opacity=50);
+  -moz-filter: "alpha( opacity=50 )";
+  -webkit-filter: "alpha( opacity=50 )";
+  -o-filter: "alpha( opacity=50 )";
+  -ms-filter: "alpha( opacity=50 )";
+}
+a:hover img.nohover {
+  opacity: 1;
+  filter: alpha(opacity=100);
+  -moz-filter: "alpha( opacity=100 )";
+  -webkit-filter: "alpha( opacity=100 )";
+  -o-filter: "alpha( opacity=100 )";
+  -ms-filter: "alpha( opacity=100 )";
+}
+p {
+  margin: 10px auto;
+}
+p.indent{
+        margin: 5px 0 !important;
+        text-indent: 1em
+}
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+}
+.clearfix:after, .cf:after {
+  content: "";
+  clear: both;
+  display: block;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+em { font-style:normal; font-weight: bold; }
+.txtC{ text-align: center !important; }
+.txtL{ text-align: left; }
+.txtR{ text-align: right; }
+.txt_red{ color: #C2333C; }
+.txt150{ font-size: 150% !important; }
+.txt120{ font-size: 120% !important; }
+.txt60{ font-size: 60% !important; }
+.txt80{ font-size: 80% !important; }
+.txt90{ font-size: 90% !important; }
+.center{ text-align:center; }
+.txtBlue { color: #2A579A; }
+.txtB { font-weight: bold; }
+.fontMin { font-family: Georgia, 游明朝, "Yu Mincho", YuMincho, "ヒラギノ明朝 Pro W3", "Hiragino Mincho ProN", HGS明朝E, メイリオ, Meiryo, serif; }
+
+
+/* フォーム要素の基本レイアウト */
+input[type=search], input[type=text], input[type=tel], input[type=email], input[type=password], textarea {
+  -webkit-appearance: none;
+  padding: 10px 5px !important;
+  width: 100%;
+  line-height: 2;
+  background: #fff;
+  border: 1px solid #dddddd;
+  border-radius: 0;
+}
+input[type=submit] {
+  -webkit-appearance: none;
+  padding: 10px 5px !important;
+  line-height: 2;
+        /*margin-top: 30px;*/
+}
+input[type="radio"]{
+        margin: 10px 10px 20px;
+}
+.sysFormField{margin: 10px 0;}
+.sysFormField label{
+        margin-right: 20px;
+        font-size: 15px;
+}
+.sysFormField a{
+  display: inline-block;
+  color: #068acc;
+  border-bottom: 1px solid #068acc;
+  line-height: 15px;
+  margin: 0 3px;
+}
+
+#sysItemCategory select{
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none !important;
+        width: 100%;
+        padding: 3px 5px;
+}
+
+
+/**
+ * Owl Carousel v2.2.1
+ * Copyright 2013-2017 David Deutsch
+ * Licensed under  ()
+ */
+/*
+ *  Owl Carousel - Core
+ */
+.owl-carousel {
+  display: none;
+  width: 100%;
+  -webkit-tap-highlight-color: transparent;
+  /* position relative and z-index fix webkit rendering fonts issue */
+  position: relative;
+  z-index: 1; }
+  .owl-carousel .owl-stage {
+    position: relative;
+    -ms-touch-action: pan-Y;
+    -moz-backface-visibility: hidden;
+    /* fix firefox animation glitch */ }
+  .owl-carousel .owl-stage:after {
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0; }
+  .owl-carousel .owl-stage-outer {
+    position: relative;
+    overflow: hidden;
+    /* fix for flashing background */
+    -webkit-transform: translate3d(0px, 0px, 0px); }
+  .owl-carousel .owl-wrapper,
+  .owl-carousel .owl-item {
+    -webkit-backface-visibility: hidden;
+    -moz-backface-visibility: hidden;
+    -ms-backface-visibility: hidden;
+    -webkit-transform: translate3d(0, 0, 0);
+    -moz-transform: translate3d(0, 0, 0);
+    -ms-transform: translate3d(0, 0, 0); }
+  .owl-carousel .owl-item {
+    position: relative;
+    min-height: 1px;
+    float: left;
+    -webkit-backface-visibility: hidden;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none; }
+  .owl-carousel .owl-item img {
+    display: block;
+    width: 100%; }
+  .owl-carousel .owl-nav .owl-prev,
+  .owl-carousel .owl-nav .owl-next,
+  .owl-carousel .owl-dot {
+    cursor: pointer;
+    cursor: hand;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none; }
+  .owl-carousel.owl-loaded {
+    display: block; }
+  .owl-carousel.owl-loading {
+    opacity: 0;
+    display: block; }
+  .owl-carousel.owl-hidden {
+    opacity: 0; }
+  .owl-carousel.owl-refresh .owl-item {
+    visibility: hidden; }
+  .owl-carousel.owl-drag .owl-item {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none; }
+  .owl-carousel.owl-grab {
+    cursor: move;
+    cursor: grab; }
+  .owl-carousel.owl-rtl {
+    direction: rtl; }
+  .owl-carousel.owl-rtl .owl-item {
+    float: right; }
+
+/* No Js */
+.no-js .owl-carousel {
+  display: block; }
+
+/*
+ *  Owl Carousel - Animate Plugin
+ */
+.owl-carousel .animated {
+  animation-duration: 1000ms;
+  animation-fill-mode: both; }
+
+.owl-carousel .owl-animated-in {
+  z-index: 0; }
+
+.owl-carousel .owl-animated-out {
+  z-index: 1; }
+
+.owl-carousel .fadeOut {
+  animation-name: fadeOut; }
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1; }
+  100% {
+    opacity: 0; } }
+
+/*
+ *  Owl Carousel - Auto Height Plugin
+ */
+.owl-height {
+  transition: height 500ms ease-in-out; }
+
+/*
+ *  Owl Carousel - Lazy Load Plugin
+ */
+.owl-carousel .owl-item .owl-lazy {
+  opacity: 0;
+  transition: opacity 400ms ease; }
+
+.owl-carousel .owl-item img.owl-lazy {
+  transform-style: preserve-3d; }
+
+/*
+ *  Owl Carousel - Video Plugin
+ */
+.owl-carousel .owl-video-wrapper {
+  position: relative;
+  height: 100%;
+  background: #000; }
+
+.owl-carousel .owl-video-play-icon {
+  position: absolute;
+  height: 80px;
+  width: 80px;
+  left: 50%;
+  top: 50%;
+  margin-left: -40px;
+  margin-top: -40px;
+  /*background: url("owl.video.play.png") no-repeat;*/
+  cursor: pointer;
+  z-index: 1;
+  -webkit-backface-visibility: hidden;
+  transition: transform 100ms ease; }
+
+.owl-carousel .owl-video-play-icon:hover {
+  -ms-transform: scale(1.3, 1.3);
+      transform: scale(1.3, 1.3); }
+
+.owl-carousel .owl-video-playing .owl-video-tn,
+.owl-carousel .owl-video-playing .owl-video-play-icon {
+  display: none; }
+
+.owl-carousel .owl-video-tn {
+  opacity: 0;
+  height: 100%;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  transition: opacity 400ms ease; }
+
+.owl-carousel .owl-video-frame {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  width: 100%; }
+
+.owl-controls {
+  margin-top: 10px;
+  text-align: center;
+  -webkit-tap-highlight-color: transparent
+}
+.owl-controls .owl-nav [class*=owl-] {
+  color: #fff;
+  font-size: 14px;
+  margin: 5px;
+  padding: 4px 7px;
+  background: #d6d6d6;
+  display: inline-block;
+  cursor: pointer;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  border-radius: 3px
+}
+.owl-controls .owl-nav [class*=owl-]:hover {
+  background: #869791;
+  color: #fff;
+  text-decoration: none
+}
+.owl-controls .owl-nav .disabled {
+  opacity: .5;
+  cursor: default
+}
+.owl-dots{
+  text-align:center;
+}
+.owl-dots .owl-dot {
+  display: inline-block;
+  zoom: 1;
+  *display:inline;
+  position:relative;
+  top:10px;
+}
+.owl-dots .owl-dot span {
+  width: 20px;
+  height: 20px;
+  margin: 5px 12.5px;
+  background: #999;
+  display: block;
+  -webkit-backface-visibility: visible;
+  -webkit-transition: opacity 200ms ease;
+  -moz-transition: opacity 200ms ease;
+  -ms-transition: opacity 200ms ease;
+  -o-transition: opacity 200ms ease;
+  transition: opacity 200ms ease;
+  -webkit-border-radius: 30px;
+  -moz-border-radius: 30px;
+  border-radius: 30px
+}
+.owl-dots .owl-dot.active span, .owl-dots .owl-dot:hover span {
+  background: #000;
+}
+.owl-dots .owl-dot.active span{background: var(--kbc02);}
+.owl-dots .owl-dot:hover span{background: var(--kcc02h);}
+.owl-nav{
+  margin-top: 10px;
+  text-align: center;
+  -webkit-tap-highlight-color: transparent
+}
+.owl-nav [class*=owl-] {
+  position: absolute;
+  top:98%;
+  margin-top: -18.5px;
+  outline: 0;
+  width: 20px;
+  height: 37px;
+  padding:0;
+  text-indent: -9999px;
+  z-index: 9999;
+  border:none;
+  border-radius:none;
+  cursor:pointer;
+}
+.owl-nav .owl-prev{
+  left:35%;
+  background: url(https://www.kohgen.com/img/common/controls.png) no-repeat 0 0;
+  background-size:40px;
+}
+.owl-nav .owl-next{
+  right:35%;
+  background: url(https://www.kohgen.com/img/common/controls.png) no-repeat -20px 0;
+  background-size:40px;
+}
+.owl-nav .owl-prev:hover {
+  background-position: 0 0;
+}
+.owl-nav .owl-next:hover {
+  background-position: -20px 0;
+}
+
+
+
+/* 検索ボックス */
+.search_bx form{
+  overflow: hidden;
+  border: 1px solid #dddddd;
+}
+.search_bx .sysItemSearchFormWord {
+  float: left;
+  width: 70%;
+}
+.search_bx input[type="search"] {
+  height: 40px;
+  border: none;
+  padding: 5px;
+  width: 100%;
+}
+.search_bx .sysSearchButton {
+  overflow: hidden;
+  float: left;
+  display: block;
+  width: 30%;
+  height: 40px;
+  margin: 0;
+  padding: 0;
+  text-indent: -9999px;
+  border-radius: 0px;
+  border: none;
+  background: #222222 url(https://www.kohgen.com/img/common/ico_search.png) no-repeat center center;
+  background-size: 80px;
+  cursor: pointer;
+}
+
+/* submitボタンの調整 */
+#sysMypageReminder #sysMain input[type=submit],
+.sysBackButton,
+.sysNextSubmit {
+    background: #666;
+  color: #fff;
+    display: block;
+    padding: 10px 15px;
+    text-shadow: none;
+    border-color: transparent;
+    border-radius: 3px;
+    width: 80%;
+    height: 50px;
+    margin: 0 auto;
+}
+
+/* 商品カテゴリページ */
+.sysFuncItemCategory a {
+    line-height: 1.75;
+}
+.sysFuncItemCategory a:hover {
+    background: #eee;
+}
+#sysItemCategory h1.itemCategory{
+  margin-left: 5px;
+  border-left: 5px solid #222222;
+  padding-left: 10px;
+  font-size: 18px;
+  margin: 20px 0 10px;
+}
+.sysSelectionDescription{margin : 2px 0 10px; font-size: 90%;}
+
+/* 4-1-3 Category View Mode */
+.sysItemCategoryCtl {
+    font-size: small;
+}
+.sysItemCategoryCtl a {
+    display: inline-block;
+    padding: 2px 7px;
+    background: #EEE;
+    border: 1px solid #CCC;
+    border-radius: 3px;
+    text-decoration: none;
+    margin: 2px 1px;
+}
+
+/* PRアイコン設定 */
+.sysItemPr {
+    font-size: small;
+    padding: 0 5px;
+    background: #fff;
+    border: 1px solid #666;
+    border-radius: 3px;
+    display: inline-block;
+    font-weight: bold;
+}
+/*PRアイコン(商品詳細ページ)*/
+.sysPr span{
+        width: 30%;
+        padding: 3px 10px;
+        color: #222222;
+        font-weight: bold;
+        font-size: 13px;
+        border-radius: 15px;
+        margin: 0 0 5px;
+        -moz-box-sizing: border-box;
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+        text-align: center;
+}
+span.icon_online, span.icon_kyobashi{
+        display: inline-block;
+        background: #ff1000;
+        border: 3px solid #ff1000;
+        color: #fff;
+}
+span.icon_book{
+        display: inline-block;
+  border: 3px solid #ff1000;
+        color: #ff1000;
+        -webkit-box-sizing: border-box;
+        -moz-box-sizing: border-box;
+        box-sizing: border-box;
+}
+span.icon_chilled{
+        display: inline-block;
+        background: #4472c4;
+        border: 3px solid #4472c4;
+        color: #fff; 
+        text-indent: 0.5em;
+        letter-spacing: 0.5em;
+}
+
+/* カートボタン */
+.sysCartButton {
+    border: none;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    background-color: #222222;
+    color: #fff;
+    cursor: pointer;
+}
+.sysCartButton:hover {
+    background: #999;
+}
+
+/* アーカイブリスト */
+.sysItemList ul.sysList li .sysThumbnailImage {
+    width: 40%;
+    max-width: 200px;
+}
+/* 4-1-7  商品サムネイル画像 */
+.sysItemList ul.sysThumbnail li {
+    display: inline-block;
+    width: 33.3333%;
+    padding: 2%;
+    float: none;
+    vertical-align: top;
+    letter-spacing: normal;
+}
+.sysItemList ul.sysThumbnail {
+    letter-spacing: -.4em;
+}
+.sysItemList ul.sysThumbnail input {
+    width: 100%;
+    padding: 10px 0;
+}
+
+/* 商品ぺージ */
+/* 商品画像 */
+.sysThumbnailImage > span,.sysThumbnailImage > br { display: none;}
+.sysItemImages{
+  /*max-width:500px;*/
+  padding-right:20px;
+  width:65%;
+}
+.orderArea > .orderArea{ width:35%; }
+
+.sysItemImages .sysImageList li{
+    display: inline-block;
+    vertical-align: top;
+    height: auto;
+    width:24.05%;
+    line-height: 1;
+    float: none;
+    margin: 1% 0;
+}
+
+.orderAreaSG .sysItemImages .sysImageList li{
+    display: inline-block;
+    vertical-align: top;
+    height: auto;
+    width:18%;
+    line-height: 1;
+    float: none;
+    margin: 1% 0;
+}
+
+/* 商品名 */
+.sysItemName h1 { font-size: x-large;}
+
+/* 注文エリア*/
+.orderArea, .orderAreaSG {
+    letter-spacing: -.4em;
+    text-align: center;
+}
+.orderArea > div, .orderAreaSG > div {
+    /*width: 50%;*/
+    display: inline-block;
+    letter-spacing: normal;
+    text-align: left;
+    vertical-align: top;
+}
+.orderArea > .orderArea > div {
+    width: 100%;
+    display: block;
+}
+
+.orderAreaSG .sysImageDescription { display: none; }
+
+
+/* 商品ページのタイトル */
+.sysItemName,
+.sysExplanation > div > span,
+.sysReview > span{
+    display: block;
+    margin-bottom: 8px;
+    font-size: large;
+}
+/* 商品説明 */
+.sysExplanation table {
+    width: 100%;
+    text-align: center;
+    border: 1px solid #999;
+    line-height: 2;
+}
+.sysExplanation thead {
+    text-align: center;
+    color: #fff;
+    background: #999;
+}
+.sysExplanation td {
+    font-size: small;
+    text-align: left;
+    padding-left: 10px;
+}
+
+/* 買い物フォーム */
+#sysItemDetail .sysRetailPrice { font-weight: bold;}
+#sysItemDetail #sysVariation {
+     overflow: hidden;
+     margin: 5px auto;
+}
+#sysItemDetail #sysVariation >div {
+    margin: 10px auto;
+    overflow: hidden;
+}
+#sysItemDetail .sysNumArea button {
+    display: inline-block;
+    width: 48%;
+    background: #666;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    color: #fff;
+}
+#sysItemDetail .sysNumArea {
+    padding-top: 5px;
+    clear: both;
+    text-align: right;
+}
+#sysWishlist .sysButton,
+#sysItemDetail .sysCartButton {
+    width: 98%;
+    margin-left: 2%;
+}
+#sysItemDetail .sysShare { padding: 5px 0 0 2%;}
+#sysCartInForm { width: 100%;}
+
+/* ログインボタン */
+.sysLoginButton,
+.sysButton {
+    border: none;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    background-color: #666;
+    color: #fff;
+    cursor: pointer;
+}
+.sysLoginButton,
+.sysButton:hover {
+    background: #999;
+}
+.sysLoginButton{
+    display: block;
+    width: 50%;
+    margin: 10px auto;
+    padding: 20px;
+}
+/* カートボタン */
+.sysCart #sysMain .sysNextSubmitArea .sysNextSubmit,
+.sysCart #sysMain input[type=submit],
+.sysCart #sysMain button[type=submit],
+.sysCart #sysMain button {
+    background: #666;
+    color: #fff;
+    text-shadow: none;
+}
+.sysCartInDone{ margin: 0;}
+
+/* フォームページの基本レイアウト*/
+#sysFormIndex #sysMain,
+#sysFormConfirm #sysMain,
+#sysFormThanks #sysMain,
+.sysMemberRegister #sysMain,
+.sysMypage #sysMain{
+            width: 1100px;
+            border: 1px solid #eee;
+            padding: 20px 150px !important;
+            margin: 30px auto;
+}
+#sysDestination #sysMain{
+           width: 1100px;
+            border: 1px solid #eee;
+            padding: 20px 150px !important;
+            margin: 30px auto;
+}
+#sysFormConfirm label, #sysMemberRegisterConfirm label{
+  display: block;
+  margin: 15px 0 5px!important;
+}
+#sysFormConfirm .sysFormField #sysMemberRegisterConfirm .sysFormField{
+  margin: 10px 0 20px !important;
+}
+#sysFormConfirm button.sysButton{
+  width: 49%;
+  float: left;
+  margin: 0;
+  margin-right: 1%;
+  margin-top: 30px;
+  height: 50px;
+  border-radius: 3px;
+  background: #ccc;
+  color: #000;
+}
+#sysFormConfirm .sysNextSubmit{
+  width: 49%;
+  margin: 0;
+  margin-top: 50px;
+  margin-left: 1%;
+}
+#sysMemberRegisterConfirm .sysNextSubmit{
+        width: 49%;
+  margin: 0;
+  margin-top: 20px;
+  margin-right: 1%;
+        float: left;
+}
+#sysMemberRegisterConfirm .sysBackButton{
+        width: 49%;
+  float: left;
+  margin: 0;
+  margin-left: 1%;
+  margin-top: 0px;
+  height: 50px;
+  border-radius: 3px;
+  background: #ccc;
+  color: #444;
+}
+#sysFormThanks .completeText{
+  margin: 20px 0;
+  text-align: center;
+  font-size: 15px;
+}
+#sysFormThanks .completeText a{
+  color: #068acc;
+  text-decoration: underline;
+}
+#sysMemberRegisterRegister #sysMain h2,
+#sysMemberRegisterConfirm #sysMain h2,
+#sysMemberRegisterIndex #sysMain h2,
+#sysFormThanks #sysMain h2,
+#sysFormConfirm #sysMain h2,
+#sysFormIndex #sysMain h2 {display:none;}
+#sysFormIndex #sysMain input {font-size: 15px;}
+
+#sysFormIndex .txtBlock{text-align: center;}
+#sysMemberRegisterConfirm  #sysMain > form,
+#sysMemberRegisterIndex #sysMain > form,
+#sysFormConfirm #sysMain > form,
+#sysFormIndex #sysMain > form { padding: 10px;}
+
+#sysMypageReminder #sysMain input[type="text"],
+#sysMemberRegisterIndex #sysMain input[type="text"],
+#sysFormIndex #sysMain input[type="text"],
+#sysFormIndex #sysMain textarea {
+        background: #fff;
+        border-radius: 0;
+        margin: 10px 0 30px
+}
+#sysMemberRegisterIndex #sysMain input[type="tel"],
+#sysMemberRegisterIndex #sysMain input[type="email"] ,
+#sysMemberRegisterIndex #sysMain input[type="password"] {
+        background: #fff;
+        border-radius: 0;
+        margin: 10px 0 30px
+}
+
+#sysMain .sysFormLabel{
+  display:block;
+  border-left: 5px solid var(--kcc02);
+  padding-left: 5px;
+  line-height: 25px;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+#sysMain .sysRequired{
+  display: inline-block;
+  height: 25px;
+  line-height: 25px;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+#sysMain textarea { min-height: 75px;}
+.sysZipcode button,
+.sysZipcode .sysFormField { display: inline-block;}
+.sysZipcode .sysFormLabel { display: block;}
+.sysZipcode .sysFormField { width: 200px;}
+.sysZipcode br{ display: none;}
+.sysBirthday input { width: auto!important;}
+
+
+/* フォーム確認ぺージ */
+#sysMypageEditConfirm #sysMain .sysFormField,
+#sysMemberRegisterConfirm #sysMain .sysFormField,
+#sysFormConfirm #sysMain .sysFormField {
+    border: 1px solid #999;
+    line-height: 2;
+    padding-left: 10px;
+    font-size: small;
+    border-radius: 3px;
+    margin: 5px auto;
+    min-height: 20px;
+}
+
+/* マイページ */
+.sysMypageMajorHeadLine{display:none;}
+.SysMypageMinorHeadLine{
+        font-size: 18px;
+  border-left: 5px solid #3d3d3d;
+  padding-left: 5px;
+  margin: 20px 0;
+}
+#sysMypageLogin .sysMypageMinorHeadLine{display: none;}
+
+/* 購入履歴 */
+.sysOrderList {
+    border: 1px solid rgb(212,212,212);
+    padding: 10px;
+    max-height: 400px;
+    overflow-y: scroll;
+}
+.sysOrderList li {
+    border-bottom: 1px dotted rgb(212,212,212);
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+}
+
+/* Member Profile Editor */
+#sysMypageEditDelivery #sysMain > form,
+#sysMypageEditMember #sysMain > form{ padding: 10px;}
+#sysMypageEditDelivery #sysMain input,
+#sysMypageEditMember #sysMain input {
+    line-height: 15px;
+    padding: 5px;
+    font-size: small;
+    margin: 5px auto;
+}
+
+#sysMypageEditConfirm #sysMain > form { padding: 10px;}
+
+/* Special Point */
+.sysSpecialPoint {
+    overflow: hidden;
+    letter-spacing: -.4em;
+}
+.sysSpecialPoint > div:nth-child(2n) {
+    width: 60%;
+}
+.sysSpecialPoint > div {
+    display: inline-block;
+    letter-spacing: normal;
+    padding: 5px 10px;
+    border-bottom: 1px solid #d5d5d5;
+}
+.sysSpecialPoint > div:nth-child(2n+1) {
+    width: 40%;
+}
+
+/* 4-5-4 Coupon List */
+.sysCoupon {
+    border: 1px solid #d5d5d5;
+    margin: 10px;
+}
+
+/* マイページ（複数配送先編集画面）*/
+.sysSelectAddress{background: none;}
+.sysSelectAddress a {
+    display: block;
+    text-decoration: none;
+    border: 0px solid;
+    padding: 10px;
+}
+
+.sysSelectAddress {
+    margin: 10px 0;
+}
+
+.sysSelectAddress a:hover {
+    background: #eee;
+}
+
+/***********************************
+  商品詳細ページ
+***********************************/
+/*パンくずリスト*/
+#sysItemDetail .sysCategoryPankuzu {
+  margin-bottom: 20px;
+}
+/*商品名*/
+#sysItemDetail .sysItemName h1{
+  font-size:24px;
+  /*font-weight:normal;*/
+  padding-bottom:10px;
+  margin-bottom:10px;
+  border-bottom:1px solid #000;
+}
+/*商品番号*/
+#sysItemDetail .sysItemId {
+  text-align: right;
+  font-size:12px;
+}
+/*価格表示*/
+#sysItemDetail .sysRetailPrice {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 5px;
+  color: #9C1025;
+  font-weight: bold;
+  text-align: right;
+}
+#sysItemDetail .sysRetailPrice span {
+  font-size: 1.1rem;
+}
+#sysItemDetail .sysRetailPrice span.sysRetailPriceValue {
+  font-size:24px;
+  /*font-weight:normal;*/
+}
+.itemDetailWrap .sysRetailPrice {
+  font-weight: bold;
+}
+#sysMain .sysItemList .sysRetailPrice {
+  color: #9C1025;
+  font-weight: bold;
+}
+/*通常価格*/
+#sysItemDetail .sysSuggestedRetailPrice {
+  margin-bottom: 5px;
+  text-align: right;
+}
+#sysItemDetail .sysSuggestedRetailPrice span {
+  font-size: 1.1rem;
+}
+/*送料区分*/
+#sysItemDetail .sysShippingCost {
+  display: inline-block;
+  width: auto;
+  margin-left: auto;
+  margin-top: 5px;
+  padding: 3px 10px;
+  color: #da4636;
+  font-weight: bold;
+  font-size: 1.3rem;
+  border: 1px solid #da4636;
+  border-radius: 5px;
+}
+/*PRアイコン(カテゴリーページ)*/
+#sysItemCategory input[type=submit]{margin-top: 0px;}
+.sysAddSelection div{margin-bottom: 10px;}
+.sysAddSelection { clear: both;}
+.sysAddSelection input, .sysAddSelection select{margin: 5px 0;}
+.sysItemPrArea{margin-top: 5px;}
+.sysItemPrArea span{
+        /*width: 49%;*/
+        height: 30px;
+        display: inline-block;
+        padding: 3px 10px;
+        font-size: 10px;
+        line-height: 22px;
+        border-radius: 20px; 
+        font-weight: nomal;
+        margin: 0 0 5px; 
+        text-align: center;
+}
+
+#sysItemDetail .sysForm select {
+  /*min-width: 450px;*/
+  min-width: 100%;
+  display: inline-block;
+  float: none!important;
+        margin: 5px 0;
+  appearance: auto;
+}
+#sysItemDetail .sysForm select[name="num"]{
+        min-width: 100px;
+}
+#sysItemDetail .sysForm input[type="text"]{margin-top: 5px;}
+#sysSelections div{margin-bottom: 10px;}
+#sysSelections > div{border-bottom: 1px #999 dotted;}
+#sysItemDetail .sysSelections{ line-height: 30px;}
+#sysItemDetail #sysVariation {
+  width: 100%;
+  max-width: 500px;
+  overflow: hidden;
+  margin-left: auto;
+}
+#sysItemDetail #sysVariation >div {
+  margin: 10px auto;
+  overflow: hidden;
+}
+#sysItemDetail .sysNumArea button {
+  display: inline-block;
+  width: 48%;
+  background: #000;
+  padding: 10px;
+  border: 1px solid #999;
+  border-radius: 5px;
+  color: #fff;
+}
+#sysItemDetail .sysNumArea {
+  padding-top: 5px;
+  clear: both;
+  text-align: right;
+}
+#sysWishlist .sysButton, #sysItemDetail .sysCartButton {
+  width: 98%;
+  margin-left: 2%;
+}
+#sysItemDetail .sysShare {
+  padding: 5px 0 0 2%;
+}
+#sysCartInForm {
+  width: 100%;
+  margin-left: auto;
+}
+/*バリエーション*/
+#sysItemDetail .sysFormVariationName {
+  background-color: #fdf5f5;
+}
+#sysItemDetail .sysFormVariationTable {
+  width: 100%;
+  max-width: 500px;
+}
+/*下部フォーム*/
+#sysItemDetail .order_bottom {
+  margin: 0 auto 40px;
+  text-align: right;
+}
+/*簡易商品説明*/
+#sysItemDetail .sysDescription {
+  text-align: left;
+  margin: 40px 0;
+  line-height: 2;
+}
+/*商品詳細*/
+/*.sysExplanation {
+  text-align: center;
+}*/
+.sysExplanation img {
+  height: auto;
+}
+#sysItemDetail .itempage_cap{
+  margin-bottom:30px;
+  font-size:12px;
+}
+#sysItemDetail .itempage_cap .i_ttl{
+  margin-bottom:20px;
+  font-size:120%;
+  font-weight:bold;
+}
+#sysItemDetail .itempage_detail h3{
+  font-size:18px;
+  font-weight:normal;
+}
+#sysItemDetail .itempage_detail table{
+  width:100%;
+  margin-bottom:10px;
+  border-top: 1px solid #ccc;
+}
+#sysItemDetail .itempage_detail table tr {
+    border-bottom: 1px solid #ccc;
+}
+#sysItemDetail .itempage_detail table th,
+#sysItemDetail .itempage_detail table td {
+    padding:10px;
+  font-size:12px;
+  line-height:1.6;
+    text-align: center;
+}
+#sysItemDetail .itempage_detail table th{
+  width:30%;
+    border-right: 1px solid #ccc;
+}
+#sysItemDetail .itempage_detail table td{
+  width:70%;
+  text-align:left;
+    background: #fff;
+}
+#sysItemDetail .itempage_detail_ttl{
+  position:relative;
+  margin-top:40px;
+  padding:5px 0;
+  font-weight:bold;
+  font-size:18px;
+}
+#sysItemDetail .itempage_detail_ttl:after{
+  content: "　";
+  display:block;
+  position:absolute;
+  bottom:0;
+  left:50%;
+  margin-left:-30px;
+  width:60px;
+  height:2px;
+  background-color:#000;
+}
+
+#sysItemDetail .sysMainImage img{
+  border:1px solid #ccc;
+}
+
+
+/*数量増減*/
+#sysItemDetail #sysNumber{
+  text-align:right;
+}
+#sysItemDetail .sysNumArea {
+  margin-bottom: 20px;
+}
+#sysItemDetail .sysNumArea button {
+  overflow: hidden;
+  display: inline-block;
+  width: 25%;
+  padding: 10px;
+  text-indent: -999px;
+  border: 1px solid #b9b9b9;
+  border-radius: 5px;
+  background: #f1f1f1;
+  cursor: pointer;
+}
+#sysItemDetail .sysNumArea button:hover {
+  background-color: #efefef;
+}
+#sysItemDetail .sysNumArea .sysBtnPlus {
+  border-color:#b9b9b9;
+  background: url(https://www.kohgen.com/img/layout/system/btn_plus.png) center center no-repeat;
+  background-size: 65px;
+  width: 37%;
+}
+#sysItemDetail .sysNumArea .sysBtnMinus {
+  border-color:#b9b9b9;
+  background: url(https://www.kohgen.com/img/layout/system/btn_minus.png) center center no-repeat;
+  background-size: 90px;
+  width: 37%;
+}
+/*カートに入れる*/
+
+#sysItemDetail .sysCartButton {
+  padding:23px 15px !important;
+  text-indent: -999px;
+  background: var(--kbc02) url(https://www.kohgen.com/img/layout/system/btn_cart.png) center center no-repeat;/*#da4636 */
+  background-size:160px;
+}
+#sysItemDetail .sysCartButton:hover {
+  opacity:0.8;
+}
+#sysItemDetail .sysGoCartButton {
+  background: #da4636 url(https://www.kohgen.com/img/layout/system/btn_cart2.png) center center no-repeat;
+  background-size: 127px;
+}
+/*お気に入り*/
+#sysItemDetail #sysWishlist .sysButton {
+  overflow: hidden;
+  text-indent: -999px;
+  border: 1px solid #b9b9b9;
+  background: #fff url(https://www.kohgen.com/img/layout/system/btn_favo.png) center center no-repeat;
+  background-size: 100px;
+}
+#sysItemDetail #sysWishlist .sysButton:hover {
+  background-color: #efefef;
+}
+/*SNSボタン*/
+#sysItemDetail .sysShare {
+  padding: 5px 0 0 2%;
+  text-align: right;
+}
+#sysItemDetail .sysShare .sysFacebook {
+  position: relative;
+  top: -6px;
+}
+#sysItemDetail .sysShare .sysGoogleplus {
+  width: 58px;
+}
+#sysItemDetail .sysShare .sysLine, #sysItemDetail .sysShare .sysDisplayPcNone {
+  display: inline-block !important;
+}
+#sysItemDetail .sysShare .sysLine {
+  position: relative;
+  top: 0px;
+}
+/*.sysReview*/
+#sysItemDetail .sysReview {
+  margin: 20px 0 40px;
+}
+
+/*テーブルデザイン*/
+.sysExplanation table{
+  margin-bottom:40px;
+  border:none;
+  border-top:1px solid #ccc;
+}
+.sysExplanation table tr{
+  border-bottom:1px solid #ccc;
+}
+.sysExplanation table th,
+.sysExplanation table td{
+  padding:3px 10px;
+  text-align:center;
+  border:none;
+}
+/*商品ページ用おすすめ商品*/
+.itempage_recommend .sysItemBlock .sysHorizontal li{
+  width:25%;
+  padding:0 10px;
+}
+.itempage_recommend .sysItemName{
+  margin-bottom:0;
+  font-size:14px;
+  text-align:left;
+}
+.itempage_recommend .sysItemPrice{
+  text-align:left;
+}
+
+/*商品ページ用関連商品*/
+.related_product{ margin-top: 80px; }
+
+.related_product .sysItemBlock .sysHorizontal {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.related_product .sysItemBlock .sysHorizontal li{
+  width:25%;
+  /* height:300px;*/
+}
+.related_product .sysItemBlock .sysHorizontal li .sysItemName{
+  font-size: 95%;
+}
+
+/*商品ページ成分表*/
+#sysItemDetail .show_bx{
+  margin-bottom:30px;
+}
+#sysItemDetail .show_bx_inner{
+  margin-bottom:10px;
+}
+#sysItemDetail .btn_tr{
+  padding:10px 0 10px 35px !important;
+  background:#e4e4e4 url(https://www.kohgen.com/img/layout/system/ico_plus.png) 10px center no-repeat !important;
+  background-size:18px !important;
+  cursor:pointer;
+}
+#sysItemDetail .active{
+  background:#e4e4e4 url(https://www.kohgen.com/img/layout/system/ico_minus.png) 10px center no-repeat !important;
+  background-size:18px !important;
+}
+#sysItemDetail .contents_tr{
+  background-color:#f5f5f5;
+}
+#sysItemDetail .contents_tr td{
+  background-color:#f5f5f5 !important;
+}
+#sysItemDetail .contents_tr table{
+  margin-bottom:0;
+}
+/* 項目選択肢内ボタン */
+#sysMain .sysSelectionDescription a.btn_ms_area { padding: 5px; display: block; background: #E0E0E0; border-radius: 20px; text-align: center; text-decoration: none; }
+#sysMain .sysSelectionDescription a.btn_ms_area:hover { background: #CCC; }
+
+/***********************************
+  カートページ
+***********************************/
+/*カートページ内レイアウト調整*/
+.sysCart .header_h1_under,
+.sysOpcBody .header_h1_under,
+.sysCart .OS_header_h1_under,
+.sysOpcBody .OS_header_h1_under{
+  float:none;
+  padding:10px 0;
+  width:100%;
+  height:auto;
+  background-color:#fff;
+}
+.sysCart .header_h1_under a,
+.sysOpcBody .header_h1_under a,
+.sysCart .OS_header_h1_under a,
+.sysOpcBody .OS_header_h1_under a{
+  display:block;
+  width:160px;
+  margin:0 auto;
+}
+.sysCart .header_h1_under .logo img,
+.sysOpcBody .header_h1_under .logo img,
+.sysCart .OS_header_h1_under .logo img,
+.sysOpcBody .OS_header_h1_under .logo img{
+  float:none;
+  margin-right:0;
+}
+.sysCart .header_h1_under .head_title,
+.sysOpcBody .header_h1_under .head_title,
+.sysCart .OS_header_h1_under .head_title,
+.sysOpcBody .OS_header_h1_under .head_title{
+  text-align:center;
+}
+.sysCart .header_wrap {
+    border-bottom:none;
+    height:auto;
+    position:inherit;
+}
+.sysCart #sysWrap {
+    margin:0 auto;
+}
+.sysCart #sysMain,
+.sysOpcBody #sysMain{
+  max-width: 1100px;
+  border: 1px solid #eee;
+  padding: 20px 150px;
+  margin:0 auto;
+}
+
+.sysCart #sysMain, .sysCart #sysMain a {
+  color: #000;
+}
+
+.sysCart .sysBox, .sysCart .sysSelectPaymentArea,
+.sysCart .sysSelectDeliveryArea, .sysCart .sysRemarksArea,
+.sysCart .sysSelectOptionArea, .sysCart .sysDetail,
+.sysCart .sysOrder .nav,
+.sysCart .sysAcceptDomainArea,
+.sysCart .sysRepeatOrderSetting {
+  background-color: #ffffff;
+  border: 1px solid #cfcfcf;
+  border-radius: 0;
+  box-shadow: none;
+  margin: 1em auto 2em;
+  padding: 1em;
+}
+.sysCart .sysBox hr {
+  display: block;
+  border: 0;
+  height: 0;
+  border-bottom: 1px solid #cfcfcf;
+  margin: 5px 0;
+  padding: 0;
+}
+.sysCart #sysMain input[type="text"],
+.sysCart #sysMain input[type="password"],
+.sysCart #sysMain input[type="email"],
+.sysCart #sysMain input[type="number"],
+.sysCart #sysMain input[type="tel"],
+.sysCart #sysMain input[type="search"],
+.sysCart #sysMain textarea {
+  background: none;
+  border-radius: 0;
+  border: 1px solid #dddddd;
+}
+.sysCart .sysTotalTxt {
+  text-shadow: none;
+}
+.sysTotal .sysTotalTxt .sysCartAttention {
+  font-size: 2rem;
+}
+.sysCart .sysSubTotalArea {
+  margin: 10px 0;
+}
+.sysCart .sysNextSubmitArea {
+  margin-bottom: 20px;
+}
+.sysCart #sysMain .sysNextSubmitArea .sysNextSubmit {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  color: #fff;
+  font-weight: bold;
+  text-shadow: none;
+  border-radius: 5px;
+  background: var(--kbc02) !important;/*決定*/
+  border: none;
+}
+.sysCart .sysCartAttention, .sysCart .sysRequired {
+  color: #da4636;
+  font-weight: bolder;
+}
+.sysCart .sysGetPoint {
+  color: #da4636;
+  font-weight: bolder;
+}
+.sysCart .sysCartNote {
+  color: #000;
+  font-size: 90%;
+}
+.sysCart .sysCartTitle {
+  color: #000;
+  font-size: large;
+  font-weight: bolder;
+  background-color: #fff;
+  padding: 0;
+  margin-bottom: 2-px;
+}
+.sysCart .sysCartTitle span {
+  font-size: 1.2rem;
+}
+/*.sysCart #sysMain input {
+  background: #fff !important;
+}*/
+.sysCart #sysMain input[type="submit"], .sysCart #sysMain button[type="submit"], .sysCart #sysMain button {
+  display: inline-block;
+  /*padding: 10px;*/
+  padding: 5px;
+  width: auto;
+  height: auto;
+  color: #000;
+  background: #fff;
+  border-radius: none;
+  border: 1px solid #999;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.sysCart .sysDeleteArea, .sysCart .sysConfirmButton {
+  text-align: right;
+}
+.sysCart .sysNavImg {
+  text-align: center;
+         margin-top: 10px;
+  margin-bottom: 20px;
+}
+.sysCart .sysFreeArea {
+  color: #000;
+  margin: 20px 0;
+}
+.sysSelectPayment li:last-child,
+.sysSelectDelivery li:last-child,
+.sysSelectOption li:last-child,
+.sysCart .sysDetail li:last-child,
+.sysRemarks, .sysCart .sysOrder .nav li:last-child {
+  border-bottom: none;
+}
+.sysCart .sysAcceptDomainArea input {
+  padding: 0 10px!important;
+}
+.sysCart .cart_btn {
+  color: #000;
+  text-align: center;
+  margin-top: 40px;
+}
+.sysCart .cart_btn p {
+  margin: 0;
+  padding: 0;
+}
+.sysCart .cart_btn .btn {
+  margin-top: 5px;
+}
+.sysCart .cart_btn img {
+  width: 200px;
+  border: 1px solid #d0d0d0;
+}
+#sysBasket #sysMain {
+  padding-top: 10px;
+}
+.sysCart .cart_info .sysContent {
+  max-width: 300px;
+  color: #000;
+  text-align: center;
+  font-weight: bolder;
+  font-size: 13px;
+  border: 1px solid #d0d0d0;
+  border-radius: 5px;
+  margin: 1em auto 0 auto;
+  padding: 10px;
+  background-color: #fff;
+}
+
+.sysCart #sysMain .sysConfirmButton input[type="submit"] {
+  width: auto;
+}
+.sysCart #sysMain select {
+  display: inline-block;
+}
+.sysCart .sysBtnChange {
+  margin-bottom: 10px !important;
+}
+/*登録せずに購入*/
+#sysBillingAddress .input-append input[type="text"] {
+  display: inline-block;
+}
+/*都道府県*/
+#sysBillingAddress .sysPrefState select {
+  width: 200px;
+}
+/*性別*/
+#sysBillingAddress .sysGender {
+  margin-bottom: 20px;
+}
+#sysBillingAddress .sysGender input {
+  vertical-align: middle;
+}
+#sysBillingAddress .sysGender label {
+  display: inline-block;
+  margin-right: 20px;
+}
+/*メルマガ*/
+#sysBillingAddress .sysAcceptMailmagazine {
+  margin-bottom: 20px;
+}
+/*注文完了ページ*/
+.cart_completion {
+  text-align: center;
+}
+/*ご注文番号*/
+#sysThanks #sysMain .sysOrderNumber {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+/*お買い物を続ける*/
+body#sysBasket .sysBackButton2 {
+  font-weight: bold;
+  background: #b4f4ff !important;
+  border-color: #000 !important;
+}
+
+
+/***********************************
+  ワンページカート
+***********************************/
+.mdl_btn_.opcDialog, form.opcUseAmazon{
+  width:100%;
+  padding-right:0;
+}
+.sysCart #sysMain h3{
+  font-size:20px;
+}
+.sysCart #sysMain #show-dlg-1,
+.sysCart #sysMain #show-dlg-1_low,
+.sysCart #sysMain .sysOpcNextSubmit,
+.sysCart #sysMain .sysNextSubmit{
+  display:block;
+  width: 100% !important;
+  padding:15px 10px !important;
+  margin: 5px 0 !important;
+  color: #fff !important;
+  font-size:1.6rem;
+  /*font-size:1.2rem;*/
+  line-height:1;
+  font-weight: bold;
+  text-shadow: none;
+  box-shadow: none;
+  border:none !important;
+  border-radius: 5px;
+  background: #da4636 !important;
+}
+.sysCart #sysMain #show-dlg-2,
+.sysCart #sysMain #show-dlg-3{
+  display:block;
+  width: 100% !important;
+  padding: 10px;
+  margin:0 0 30px !important;
+  color: #fff !important;
+  font-size:1.2rem;
+  line-height:1;
+  text-shadow: none;
+  box-shadow: none;
+  border:none !important;
+  border-radius: 5px;
+  background: #000 !important;
+}
+.sysCart #sysMain #show-dlg-3{
+  color: #fff !important;
+  background: #da4636 !important;
+}
+.sysCart #sysMain .next_btn{
+  color: #fff !important;
+  font-size:1rem;
+  line-height:1;
+  border:none !important;
+  background: #000 !important;
+}
+.sysCart #sysMain #order_price_confirm_btn{
+  color: #fff !important;
+  width: 100% !important;
+  box-shadow: none;
+  background: #000 !important;
+}
+.sysCart #sysMain .mdl-js-button{
+  box-shadow: none;
+}
+.sysCart #sysMain #change-to-billAddr,
+.sysCart #sysMain #show-dlg-addrList,
+.sysCart #sysMain #show-dlg-inputAddr{
+  line-height:1;
+  /*border:none !important;*/
+  /*background: #000 !important;*/
+}
+.sysCart #sysMain p.user_type{
+  /*font-size:1.2rem;*/
+  font-size:2rem;
+}
+.sysOpcProduct .sysOpcItemName{
+  font-size:1.2rem;
+}
+
+/*情報入力ページ調整*/
+.sysOpcBody div#sysWrap {
+  margin: 0 auto;
+}
+.sysOpcBody div#sysMain {
+  padding: 3em 200px 0;
+  margin-bottom: 60px;
+}
+.sysOpcBody .header_wrap {
+  height: auto;
+  position: static;
+  border-bottom: none;
+}
+.sysOpcBody .header_h1_under a ,
+.sysOpcBody .OS_header_h1_under a {
+  pointer-events: none;
+}
+.sysOpcBody .footer .f_gnav_all,
+.sysOpcBody .OS_footer .f_gnav_all  {
+  display: none;
+}
+input[type="button"],
+select {
+  box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  -webkit-appearance: none;
+}
+select {
+  padding: 0 .5em;
+}
+.sysOpcBody img {
+  max-width: 100%;
+}
+.opcCommonInputText,
+.opcCommonInputSelect,
+.opcCommonInputRadio,
+.opcCommonInputCheckbox {
+  margin-left: 0 !important;
+}
+.opcCommonEditModeBlock {
+  background: #fff !important;
+  padding: 0;
+}
+.opcOrderSummaryTitle,
+.opcBillingAddressTitle,
+.opcDeliveryAddressTitle,
+.opcItemTitle,
+.opcPaymentMethodTitle {
+  font-size: large !important;
+  margin-bottom: 0.5em;
+}
+.opcCommonInputSelect,
+.opcCommonButton {
+  width: 200px !important;
+  background: #fff !important;
+}
+.opcCommonInputSelect {
+  background: #f1f1f1 !important;
+}
+.opcBillingAddress_completeButton_edit,
+.opcDeliveryMethod_completeButton_edit,
+.opcPaymentMethod_completeButton_edit,
+.opcItem_completeButton_edit,
+.opcDeliveryAddress_completeButton_edit,
+.opcPointAndCouponDialog_applyButton_edit,
+.opcRemarks_completeButton_edit {
+  background: #da4636 !important;
+  border: 1px solid #da4636 !important;
+  color: #fff !important;
+  font-weight: bold;
+}
+.opcConfirm_inputStatus {
+  display: block !important;
+  width: 700px !important;
+  margin: 0 auto 1em;
+  background: #da4636 !important;
+  color: #fff !important;
+  border: 1px solid #da4636 !important;
+  font-weight: bold;
+}
+.opcConfirm_inputStatus_disable {
+  display: block !important;
+  width: 700px !important;
+  margin: 0 auto 1em;
+  background: #ccc !important;
+  color: #000 !important;
+}
+.opcConfirm_order {
+  display: block !important;
+  width: 700px !important;
+  margin: 0 auto;
+  background: #da4636 !important;
+  color: #fff !important;
+  border: 1px solid #da4636 !important;
+  font-weight: bold;
+}
+.opcConfirm_order_disable {
+  display: block !important;
+  width: 700px !important;
+  margin: 0 auto;
+  background: #ccc !important;
+  color: #000 !important;
+}
+.opcItem_increaseNumButton_edit,
+.opcItem_decreaseNumButton_edit {
+  width: 30px !important;
+  background: #f1f1f1 !important;
+}
+.opcCommonButtonGroup {
+  margin-top: 1em;
+}
+.opcBillingAddress_genderMaleAndLabelGroup_edit,
+.opcBillingAddress_genderFemaleAndLabelGroup_edit {
+  width: 15% !important;
+}
+.opcBillingAddress_acceptMailmagazineYesLabel_edit {
+  margin-top: 1em;
+  display: inline-block;
+}
+.opcOrderSummary_totalPriceAndLabelGroup {
+  padding-bottom: 10px !important;
+}
+.opcCommonEditLabel {
+  margin-top: 1em;
+border-left: 4px solid var(--kbc02);
+}
+.opcOrderSummary_priceBreakDownGroup {
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+.opcOrderSummary_feeAndLabelGroup,
+.opcOrderSummary_usePointPriceAndLabelGroup {
+  padding-bottom: 1em;
+  margin-bottom: 1em;
+}
+.opcBillingAddress_prefState_edit {
+  margin: 5px 0;
+}
+.opcBillingAddressButtonGroup_edit,
+.opcDeliveryAddress_buttonGroup,
+.opcDeliveryMethod_buttonGroup_edit {
+  padding: 1em 0;
+}
+.opcDeliveryMethod_hopeDeliveryDateAndLabelGroup_edit,
+.opcDeliveryMethod_hopeDeliveryTimeAndLabelGroup_edit {
+  margin-bottom: 1em;
+}
+.opcItem_itemSubTotalPriceAndLabelGroup {
+  padding-bottom: 1em;
+  margin-bottom: 1em;
+}
+.opcDeliveryAddressAndDeliveryMethodGroup,
+.opcItemList {
+  margin-bottom: 0 !important;
+  border: none !important;
+  padding: 0 !important;
+  position: static !important;
+}
+.opcBillingAddress .opcCommonReferenceLabel {
+  width: 70px;
+  display: inline-block;
+  position: relative;
+}
+.opcBillingAddress .opcCommonReferenceLabel::after {
+  position: absolute;
+  right: 0;
+}
+.opcDeliveryMethod .opcCommonReferenceLabel {
+  width: 123px;
+  display: inline-block;
+  position: relative;
+}
+.opcDeliveryMethod .opcCommonReferenceLabel::after {
+  position: absolute;
+  right: 0;
+}
+.opcCommonRequireLabel {
+  color: #da4636 !important;
+  font-weight: bold;
+}
+.opcRemarks_remark_edit {
+  width: 100% !important;
+}
+.opcDeliveryAddressEditDialog_directChangeButtonAndLabelGroup {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 2em;
+}
+.opcDeliveryAddressEditDialog_directChangeLabel {
+  width: 100%;
+}
+.opcDeliveryAddressEditDialog_directChangeButtonAndLabelGroup .opcCommonButton {
+  width: calc(32% - 1em) !important;
+}
+.opcItem_itemName {
+  font-weight: bold;
+  font-size: 15px;
+}
+.opcConfirm_headerErrorMessage {
+  width: 100% !important;
+  max-width: 800px;
+}
+.opcRemarks_remark,
+.opcRemarks_cartOption {
+    margin-left: 0 !important; 
+    width: 100% !important; ;
+    white-space: normal !important; ;
+}
+#sysOpc > form + div {
+  margin-bottom: 60px !important;
+}
+.opcDeliveryMethod_normalShippingDetailAndLabelGroup_edit {
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+  border-bottom: none !important;
+}
+.opcDeliveryAddress {
+  border-bottom: 1px solid #9b9b9b;
+  margin-bottom: 1em;
+}
+.opcDeliveryMethod_hopeDeliveryDateLabel_edit {
+  width: 126px;
+  display: inline-block;
+}
+
+/*完了ページ調整*/
+#sysThanks #sysMain {
+  border: none;
+}
+#sysThanks .sysNavImg {
+  display: none;
+}
+#sysThanks.sysCart .sysBox:nth-of-type(2) div:nth-of-type(1),
+#sysThanks.sysCart .sysBox:nth-of-type(2) div:nth-of-type(2) {
+  margin-bottom: 1em;
+}
+
+/***********************************
+  検索ページ
+***********************************/
+#sysItemSearch div#sysMain {
+  max-width: 980px;
+  margin: 20px auto 40px;
+}
+#sysItemSearch .sysThumbnail .sysItemPrArea {
+  text-align: left;
+  margin-top: 5px;
+}
+#sysItemSearch #sysMain h2 {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+#sysItemSearch #sysMain .sysItemSearchForm {
+  font-size: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #ededed;
+}
+#sysItemSearch #sysMain .sysItemSearchFormWord {
+  margin-bottom: 5px;
+}
+#sysItemSearch #sysMain .sysItemSearchFormWord input {
+  height: 40px;
+  vertical-align: bottom;
+  border: 1px solid #d0d0d0;
+}
+#sysItemSearch #sysMain .sysSearchButton {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 95%;
+  border: none;
+  background: #222222;
+  color: #fff;
+  font-size: 120%;
+  cursor: pointer;
+  border-radius: 3px;
+}
+#sysItemSearch #sysMain .sysItemSearchFormRange input {
+  border-radius: 0;
+  background: #fff;
+  box-shadow: none;
+}
+#sysItemSearch #sysMain .sysItemSearchFormRange,
+#sysItemSearch #sysMain .sysItemSearchFormCategory,
+#sysItemSearch #sysMain .sysItemSearchFormSort,
+#sysItemSearch #sysMain .sysItemSearchFormLimit {
+  display: inline-block;
+  margin: 5px auto;
+}
+#sysItemSearch #sysMain .sysItemSearchFormRange input {
+  padding: 10px;
+}
+
+/***********************************
+  お問い合わせ
+***********************************/
+#sysFormConfirm .sysNextSubmit{
+  width:100%;
+  margin:20px 0 0 !important;
+}
+#sysFormConfirm button.sysButton{
+  width:30%;
+  margin-bottom:20px;
+}
+
+/***********************************
+  新規会員登録
+***********************************/
+.sysMemberRegister #sysWrap{
+  margin:160px auto 0;
+}
+
+/***********************************
+  マイページ
+***********************************/
+.sysMypage #sysWrap{
+  margin:160px auto 0;
+}
+.sysMypage input[type="submit"]{
+  /*margin-top:10px;*/
+}
+
+/* マイページボタン */
+.sysMypageNav > form {
+    display: inline-block;
+    width: 49%;
+    vertical-align: top;
+}
+.sysMypageNav .sysButton {
+    width: 100%;
+    display: block;
+    font-size: 15px;
+  margin: 5px 0;
+  padding:15px 0;
+}
+#sysMemberRegisterIndex .sysNextSubmit{
+  width: 49%;
+  float: left;
+  margin-right: 1%;
+  border-radius: 5px;
+  height: 50px; 
+  font-size: 15px;
+}
+#sysMemberRegisterIndex .sysButton[type="submit"]{
+  width: 49%;
+  float: left;
+  margin-right: 1%;
+  border-radius: 5px;
+  height: 50px;
+  font-size: 15px;
+  margin-top: 10px;
+}
+#sysMypageLogin .sysLoginButton{
+  width: 49%;
+  float: left;
+  margin-right: 1%;
+  font-size: 15px;
+}
+#sysMypageLogin .sysButton{
+  width: 49%;
+  margin-left: 1%;
+  font-size: 15px;
+}
+
+/***********************************
+  ヘッダー
+***********************************/
+.header_wrap{
+  position: fixed;
+  height: 130px;
+  top: 0; left: 0; right: 0;
+  margin: auto;
+  background: #fff;
+  z-index: 120;
+        border-bottom: 1px solid #aaa;
+}
+.header_wrap_inner{
+  max-width:1100px;
+  margin:0 auto;
+}
+.h_inner{margin: 15px 0 0;}
+.header_h1_under, .header_h1{
+  width: 450px;
+  height: 60px;
+  float: left;
+}
+.OS_header_h1_under, .OS_header_h1{
+  width: 495px;
+  height: 60px;
+  float: left;
+}
+.header{
+  width: 520px;
+  height: 48px;
+  float: left;
+}
+.OS_header{
+  width: 480px;
+  height: 48px;
+  float: left;
+}
+.logo img{
+  width: 100px;
+  margin-right: 15px;
+  float: left;
+}
+.head_title{
+  font-size: 11px;
+  font-weight: bold;
+  height: 32px;
+  line-height: 1.8;
+  letter-spacing: 1px;
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+}
+.header .g_navi li,
+.OS_header .g_navi li{
+  float: left;
+  text-align: center;
+}
+.header .g_navi li a,
+.OS_header .g_navi li a{
+  display: block;
+  width: 120px;
+  margin: 8px 5px 0;
+  height: 30px;
+  line-height: 28px;
+  font-weight: bold;
+  font-size: 12px;
+  border: 1px solid #222222;
+  border-radius: 20px;
+}
+.header .g_navi li i,
+.OS_header .g_navi li i
+{margin-right: 5px;}
+
+.header .g_navi li a.cl_gold {
+  border: 1px solid #FFA204;
+  background: #FFA204;
+  color: #FFF;
+}
+.header .g_navi li a.cl_gold2 {
+  border: 1px solid #B4893A;
+  background: #B4893A;
+  color: #FFF;
+}
+.header .g_navi li a.cl_gray {
+  border: 1px solid #718997;
+  background: #718997;
+  color: #FFF;
+}
+
+/***********************************
+  カート情報
+***********************************/
+#cartInfo{
+  float: left;
+  position: relative;
+  margin-top: 8px;
+  margin-left: 5px;
+  width: 120px;
+  height: 30px;
+  line-height: 28px;
+  font-weight: bold;
+  font-size: 12px;
+  border-radius: 20px;
+  border: 1px solid #222222;
+  background: #222222;
+  color: #fff;
+  text-align: center;
+  cursor: pointer;
+  padding-top: -10px;
+}
+#cartInfo p.cartTxt{
+  margin: -2px;
+  line-height: 22px;
+  padding-top: 5px;
+  font-size: 13px;
+}
+#cartInfo p img{
+  width: 20px;
+  height: 20px;
+  display: inline-block;
+  margin-right: 5px;
+}
+#cartInfo i{
+  margin-right: 5px;
+}
+.h_cart{
+  display: none;
+  width: 280px;
+  height: 145px;
+  position: absolute;
+  top: 40px; right: 5px;
+  border: 1px solid #aaa;
+  background: #fff;
+  color: #000;
+  z-index: 110;
+  padding: 10px 20px;
+}
+.h_cart dl{
+  font-size: 12px;
+  margin-bottom: 0px;
+}
+.h_cart dl:after{
+  display: block;
+  content: "";
+  clear: both;
+}
+.h_cart dt, .h_cart dd{float: left;}
+.h_cart dd span{
+  display: inline-block;
+  color: #da4636;
+  font-weight: bold;
+  padding: 0 5px;
+}
+.h_cart .sysCartInfoCartIn a{
+  display: block;
+  background: #000;
+  color: #fff;
+  width: 100%;
+  margin: 10px 0% 5px;
+  height: 50px;
+  padding: 12px 0 0;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  border-radius:5px;
+}
+.h_cart .sysCartInfoCartIn a:hover{
+  background:#999;
+}
+.h_cart .sysCartInfoCartIn a img{
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  margin-right: 5px;
+}
+.h_cart .sysCartInfoCartIn a i{margin-right: 5px;}
+
+/* カート内商品数表示 */
+button.itemCount{
+  display: none;
+  border:none;
+  width: 20px;
+  height: 20px;
+        line-height: 20px;
+  text-align: center;
+  font-weight: bold;
+  margin-left: 5px;
+  color: #222222;
+  background: #fff;
+  border-radius: 10px;
+}
+
+
+/***********************************
+  ナビゲーション
+***********************************/
+.h_navi{
+  width: 100%;
+  height: 60px;
+  margin-bottom: 10px;
+}
+#headNavigation{
+  max-width: 1100px;
+  margin: 0 auto;
+        height: 60px;
+}
+#headNavigation ul.tab { text-align: center; }
+#headNavigation .pcnone{display: none;}
+#headNavigation li.tab1{
+  /*width: 220px;
+  float: left;*/
+  display: inline-block;
+  text-align: center;
+}
+
+#headNavigation li a{
+    display: block;
+  font-weight: 700;
+}
+#headNavigation li.tab1 > section > a { padding: 5px 30px 0; }
+#headNavigation li a span{
+  display: block;
+  font-size: 10px;
+}
+.tabmenu .border:after{
+  background-color: #000;
+    content: " ";
+    height: 15px;
+    margin-top: -35px;
+    position: absolute;
+    right: 0;
+    top: 42px;
+    width: 1px;
+
+}
+
+/*ナビゲーショントグル*/
+.tabmenu:before{
+  display: block;
+  content: "";
+  clear: both;
+}
+.tabmenu{
+  margin: 10px 0 0;
+}
+.toggleNav{
+  display: none;
+  width: 220px;
+  position: absolute;
+  height: 0px; /*heightはjs制御*/
+  top: 40px; left:0;
+  background: rgba(255,255,255,1);
+  z-index: 110;
+  box-shadow:2px 2px 4px 0px #ccc;
+  -moz-box-shadow:2px 2px 4px 0px #ccc;
+  -webkit-box-shadow:2px 2px 4px 0px #ccc;
+}
+.toggleNav:hover{
+  overflow: visible !important;
+}
+.tabmenu li.tab1{
+  position: relative;
+}
+.tabmenu li.tab1 a{
+  font-size:14px;
+}
+.tabmenu li.tab2{
+  text-align: left;
+  height: 35px;
+  border-bottom: 1px dotted #ccc;
+  position: relative;
+}
+.tabmenu li.tab2:hover{background: #ededed;}
+.tabmenu li.tab2 a{
+  display: block;
+  position: relative;
+  padding: 10px;
+  font-size: 12px !important;
+  line-height: 15px;
+    font-weight: bold;
+}
+.tabmenu li.tab2 a i{
+  position: absolute;
+  right: 10px;
+  top: 10px;
+}
+.tabmenu li.tab2 .subCategory{
+  position: absolute;
+  width: 200px;
+  left:200px; top: 0px;
+  background: rgba(255,255,255,1);
+  visibility: hidden;
+  transition: all .10s ease;
+  z-index: 120;
+  box-shadow:2px 2px 4px 0px #ccc;
+  -moz-box-shadow:2px 2px 4px 0px #ccc;
+  -webkit-box-shadow:2px 2px 4px 0px #ccc;
+}
+.tabmenu li.tab2:hover .subCategory{
+  visibility: visible;
+}
+.tabmenu li.tab3{
+  font-size: 14px;
+  height: 35px;
+  border-bottom: 1px dotted #ccc;
+    font-weight: bold;
+}
+.tabmenu li.tab3:hover{background: #ededed;}
+
+/* グローバルナビ（ドロップダウン） */
+.gnav_menu {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 0 auto;
+}
+
+.gnav_menu:before {
+    background-color: #000;
+    content: " ";
+    height: 15px;
+    margin-top: -35px;
+    position: absolute;
+    left: 0;
+    top: 46px;
+    width: 1px;
+}
+
+.gnav_menu > li {
+    float: left;
+    /*width: 25%;*/ /* グローバルナビ4つの場合 */
+    height: 39px;
+    line-height: 39px;
+}
+
+.OS_h_navi .gnav_menu > li {
+    line-height: 1.5;
+}
+
+.gnav_menu > li.menu1{ border-bottom: 5px #D7B190 solid; }
+.gnav_menu > li.menu2{ border-bottom: 5px #FBABAF solid; }
+.gnav_menu > li.menu3{ border-bottom: 5px #6F4C77 solid; }
+.gnav_menu > li.menu4{ border-bottom: 5px #D3DB47 solid; }
+.gnav_menu > li.menu5{ border-bottom: 5px #2A579A solid; }
+.gnav_menu > li.menu6{ border-bottom: 5px #B97551 solid; }
+.gnav_menu > li.menu7{ border-bottom: 5px #667C29 solid; }
+
+.gnav_menu > li:after {
+    background-color: #000;
+    content: " ";
+    height: 15px;
+    margin-top: -35px;
+    position: absolute;
+    right: 0;
+    top: 46px;
+    width: 1px;
+}
+
+.gnav_menu > li a {
+    display: block;
+    /*padding: 0 25.5px;*/
+    padding: 0 15.6px;
+}
+_::-webkit-full-page-media, _:future, :root .gnav_menu > li a {
+    padding: 0 13.7px;
+}
+
+.gnav_menu > li a:hover {
+    color: #666;
+}
+
+ul.menu__second-level {
+    visibility: hidden;
+    opacity: 0;
+    z-index: 1;
+    box-shadow:2px 2px 4px 0px #ccc;
+    -moz-box-shadow:2px 2px 4px 0px #ccc;
+    -webkit-box-shadow:2px 2px 4px 0px #ccc;
+}
+
+.gnav_menu > li:hover {
+    -webkit-transition: all .5s;
+    transition: all .5s;
+}
+.menu__second-level li {
+    position: relative;
+    height: 35px;
+    border-bottom: 1px dotted #ccc;
+}
+.menu__second-level li a {
+    padding: 10px !important;
+    line-height: 15px;
+}
+
+.menu__second-level li a:hover {
+    background: #ededed;
+}
+
+.menu__second-level li a:before {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font: normal normal normal 14px/1 FontAwesome;
+    content: "\f105";
+}
+
+/* floatクリア */
+.gnav_menu :before,
+.gnav_menu :after {
+    content: " ";
+    display: table;
+}
+
+.gnav_menu :after {
+    clear: both;
+}
+
+.gnav_menu  {
+    *zoom: 1;
+}
+
+.gnav_menu  > li.menu__single {
+    position: relative;
+}
+
+li.menu__single ul.menu__second-level {
+    position: absolute;
+    top: 30px;
+    width: 220px;
+    background: #FFF;
+    -webkit-transition: all .2s ease;
+    transition: all .2s ease;
+}
+
+li.menu__single:hover ul.menu__second-level {
+    top: 40px;
+    visibility: visible;
+    opacity: 1;
+}
+
+/***********************************
+  フッター
+***********************************/
+.footer,
+.OS_footer{
+  width: 100%;
+  margin: 50px 0 0;
+  text-align: center;
+  background: #F5DFCA;
+  letter-spacing: 2px;
+}
+.footer .f_navi_all,
+.OS_footer .f_navi_all{
+  width: 1000px;
+  margin: 0 auto;
+  padding: 10px 0 0;
+}
+.footer .f_navi h3,
+.OS_footer .f_navi h3{
+  margin: 10px 0 0;
+  font-size: 15px;
+}
+.footer .f_navi ul,
+.OS_footer .f_navi ul{
+  width: 671px;
+  text-align: left;
+  margin: 0 auto;
+}
+.footer .f_navi li,
+.OS_ooter .f_navi li{
+  display: inline-block;
+  padding: 0 15px 0 5px;
+  margin: 10px 5px 0;
+  font-size: 15px;
+  position: relative;
+}
+.footer .f_navi li:after,
+.OS_footer .f_navi li:after{
+  background-color: #000;
+    content: "　";
+    height: 10px;
+    margin-top: -35px;
+    position: absolute;
+    right: 0;
+    top: 41px;
+    width: 1px;
+}
+.footer .f_navi .b_none,
+.OS_footer .f_navi .b_none{border-right: 0px;}
+.footer .telephone,
+.OS_footer .telephone{
+  margin: 20px 0 5px;
+}
+.footer .telephone .telephone01,
+.OS_footer .telephone .telephone01{
+  width: 250px;
+  height: 32px;
+  line-height: 32px;
+  border: 1px solid #000;
+  border-radius: 15px;
+  display: inline-block;
+  font-size: 15px;
+  font-weight: bold;
+  margin-right: 10px;
+}
+.footer .telephone .telephone02,
+.OS_footer .telephone .telephone02{
+  width: 300px;
+  display: inline-block;
+  margin-left: 10px;
+  font-weight: bold;
+}
+.footer .telephone .telephone02 a,
+.OS_footer .telephone .telephone02 a{
+  display: inline-block;
+  height: 32px;
+  line-height: 32px;
+  font-size: 25px;
+}
+.footer .telephone .telephone02 a img,
+.OS_footer .telephone .telephone02 a img{
+  display: inline-block;
+  height: 30px;
+  margin-right: 10px;
+}
+.footer .telephone:after,
+.OS_footer .telephone:after{
+  display: block;
+  content: "";
+  clear: both;
+}
+.footer .time,
+.OS_footer .time{
+  font-size: 15px;
+  margin: 0 0 10px;
+}
+.footer .f_gnav_all,
+.OS_footer .f_gnav_all{
+  background: #c3c3c3;
+  padding: 15px 0 10px;
+  letter-spacing: 2px;
+}
+.footer .f_gnav li,
+.OS_footer .f_gnav li{
+  display: inline-block;
+  padding: 0px 20px 0 15px;
+  font-size: 12px;
+  position: relative;
+}
+.footer .f_gnav li:after,
+.OS_footer .f_gnav li:after{
+  background-color: #000;
+    content: "　";
+    height: 10px;
+    margin-top: -35px;
+    position: absolute;
+    right: 0;
+    top: 40px;
+    width: 1px;
+
+}
+.footer .f_gnav li:last-child,
+.OS_footer .f_gnav li:last-child{
+  border-right: 0px;
+}
+.footer .f_gnav,
+.OS_footer .f_gnav{margin-bottom:  5px;}
+.footer .f_copy,
+.OS_footer .f_copy{
+  background: #fff;
+  padding: 10px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/***********************************
+  フッター部分のご利用ガイド
+***********************************/
+.f_guide,
+.OS_f_guide{
+  width: 100%;
+  border-top: 2px solid #222222;
+  margin-top: 50px;
+}
+.f_guide .sysContent,
+.OS_f_guide .sysContent{
+  width: 1100px;
+  margin: 0 auto;
+}
+.f_guide .Title,
+.OS_f_guide .Title{ 
+  font-size: 20px;
+  text-align: center; 
+  font-weight: bold;
+  padding: 10px 0 30px;
+}
+.f_guide .clearfix,
+.OS_f_guide .clearfix{
+  font-size:0;
+}
+.f_guide .guideBlock,
+.OS_f_guide .guideBlock{
+  display:inline-block;
+  width: 550px;
+  font-size:14px;
+  vertical-align:top;
+}
+.f_guide .guideBlock:after,
+.OS_f_guide .guideBlock:after{
+  display: block;
+  content: "";
+  clear: both;
+}
+.f_guide .guide01,
+.OS_f_guide .guide01{padding-right: 50px;}
+.f_guide .guide02,
+.OS_f_guide .guide02{padding-left: 50px;}
+.f_guide .guideTitle{
+  width: 120px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border: 1px solid #000;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+.OS_f_guide .guideTitle{
+  width: 200px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border: 1px solid #000;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+.f_guide p,
+.OS_f_guide p{
+  font-size: 15px;
+  line-height: 22px;
+  margin: 5px 0;
+}
+.f_guide .mt,
+.OS_f_guide .mt{margin-top: 20px;}
+.f_guide .smaller,
+.OS_f_guide .smaller{font-size: 12px;}
+
+.f_guide .freedial,
+.OS_f_guide .freedial{
+    background: rgba(0, 0, 0, 0) url("https://www.kohgen.com/img/common/dial.png") no-repeat scroll left center / 30px auto;
+    display: inline-block;
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 1;
+    margin-bottom: 10px;
+    padding-left: 40px;
+}
+
+/*ボタン*/
+.f_guide .common_btn,
+.OS_f_guide .common_btn{
+  margin: 10px auto;
+}
+.f_guide .common_btn a,
+.OS_f_guide .common_btn a{
+  font-size: 13px;
+  padding:10px 0;
+}
+
+/* ページトップに戻る*/
+.pagetop{
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 52px;
+  height: 52px;
+  text-align: center;
+        z-index:999999;
+}
+.pagetop #page-top{
+  display: none;
+  color: #fff;
+  font-size: 11px;
+  line-height: 14px;
+  background: #000;
+  border-radius: 5px;
+  padding-top: 4px;
+  height: 51px;
+}
+.pagetop #page-top:hover{
+  background:#999;
+}
+
+/***********************************
+  サイド
+***********************************/
+/*検索ボックス*/
+.side_search{margin-bottom: 30px;}
+.side_search form{border:none;}
+.side_search input[type="search"]{
+  height: 40px;
+  border: 1px solid #ddd;
+  margin-bottom: 5px;
+}
+.side_search .sysItemSearchFormWord {
+    float:none;
+    width:100%;
+  margin-bottom:5px;
+}
+.side_search .sysSearchButton{
+  float:none;
+  width: 100% !important;
+  height: 40px;
+  border-radius:5px;
+  background: #000 url(https://www.kohgen.com/img/common/ico_search.png) no-repeat center center;
+  background-size: 85px;
+  text-indent: -999px;
+}
+
+.side_navi .sysHeadline,
+.side_navi_item .sysHeadline{
+    font-size: 14px;
+    margin:0 !important;
+    text-align:left;
+  font-weight:bold;
+  letter-spacing:2px;
+    width:auto;
+  border-bottom:1px solid #222222;
+}
+.side_navi .sysHeadline:before,
+.side_navi_item .sysHeadline:before{
+  content:none;
+}
+.side_navi a{
+  position:relative;
+  padding:7px 20px 7px 8px !important;
+    letter-spacing:1px;
+  border-bottom:1px dotted #cdcdcd !important;
+}
+.side_navi a:after{
+  position:absolute;
+  top:7px;
+  right:10px;
+  content:">";
+  font-size:14px;
+}
+.side_navi a:hover{
+    background: #eee;
+}
+.side_navi .sysHeadline a{
+  position:relative;
+  display:block;
+  padding: 2px 0 !important;
+  border-bottom: none !important;
+    letter-spacing:1px;
+}
+.side_navi .sysHeadline a:after{
+  position:absolute;
+  top:2px;
+  right:5px;
+  content:">";
+  font-size:14px;
+}
+.side_navi .sysHeadline a:hover{
+    background: none;
+}
+.side_navi{
+  margin-bottom:30px;
+}
+.side_navi li.sysImage a{
+  padding:0 !important;
+}
+.side_navi li.sysImage a:after{content:none;}
+.side_navi.side_banner li {margin-bottom: 10px;}
+.side_navi.side_banner a{
+  border:none !important;
+}
+
+/*商品別*/
+.side_navi_item{
+  margin-bottom:0;
+  border-bottom:1px solid #000;
+}
+.side_navi_item .sysHeadline,
+.side_navi_item .sysContent{
+  width:90% !important;
+  margin-left:auto !important;
+}
+.side_navi_item a{
+  position:relative;
+  padding:7px 5px !important;
+    letter-spacing:1px;
+  border-bottom:1px dotted #cdcdcd !important;
+}
+.side_navi_item a:after{
+  position:absolute;
+  top:7px;
+  right:10px;
+  content:">";
+  font-size:14px;
+}
+.side_navi_item li:last-child a{
+  border-bottom:none !important;
+}
+.side_navi_item .sysHeadline{
+  font-size: 13px;
+  padding:0;
+  border-bottom:1px dotted #cdcdcd !important;
+}
+.side_navi_item .sysHeadline a{
+  display:block;
+  border-bottom:none !important;
+}
+/*お買い物ガイド 最後2つ*/
+/*.side_navi_guide li:nth-last-child(1),
+.side_navi_guide li:nth-last-child(2){
+  font-size:14px;
+  font-weight:bold;
+  border-bottom:1px solid #222222;
+  margin-bottom:10px;
+}
+.side_navi_guide li:nth-last-child(1) a,
+.side_navi_guide li:nth-last-child(2) a{
+  padding:7px 5px !important;
+  border:none !important;
+}
+.side_navi_guide li:nth-last-child(1) a:hover,
+.side_navi_guide li:nth-last-child(2) a:hover{
+  background-color:#fff;
+}
+.side_navi_guide li:nth-last-child(3){
+  margin-bottom:10px;
+}*/
+
+/*特集一覧*/
+.side_navi_feature li{
+  font-size:14px;
+  font-weight:bold;
+  border-bottom:1px solid #222222;
+  margin-bottom:10px;
+}
+
+.side_navi_feature.side_navi li a {
+  padding: 7px 5px !important;
+  border-bottom: none !important;
+}
+.side_navi_feature.side_navi li a:hover{
+  background: none;
+}
+
+/***********************************
+  共通パーツ
+***********************************/
+hr.style01 {
+  width: 100%;
+  height: 1px;
+  background: #222222;
+  margin: 50px auto;
+  padding: 0;
+  border: 0;
+}
+.sysTitle, .sysHeadline{
+  width: 600px;
+  margin: 30px auto!important;
+  position: relative;
+  text-align: center;
+  font-size: 23px;
+  letter-spacing: 3px;
+}
+.sysTitle b, .sysHeadline b{
+  display: block;
+  font-size: 14px;
+  text-align: center;
+}
+.sysTitle span, .sysHeadline span{
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  margin: 0 2.5em;
+  padding: 0 40px;
+  background-color: #fff;
+  text-align: center;
+}
+.sysTitle::before, .sysHeadline::before {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  content: '';
+  display: block;
+  width: 100%;
+width: calc(100% - 10px);
+  height: 1px;
+  background-color: #222222;
+}
+.contentsWrap{
+  width: 1100px;
+  margin: 0 auto;
+}
+
+/***********************************
+  特商法テーブルレイアウト
+***********************************/
+#main_tradelaw, .main_tradelaw {
+    border: 1px solid #ddd;
+    margin: 0 auto 30px;
+    max-width: 1100px;
+}
+#main_tradelaw dl, .main_tradelaw dl{
+  background: #ededed;
+  border-bottom: 1px dotted #bfbfbf;
+  overflow: hidden;
+}
+#main_tradelaw dl:last-child, .main_tradelaw dl:last-child{border: 0px;}
+#main_tradelaw dt, .main_tradelaw dt{
+  padding: 15px 0 15px 20px;
+  float: left;
+  clear: both;
+  font-weight: bolder;
+}
+#main_tradelaw dd, .main_tradelaw dd{
+  margin-left: 200px;
+  padding: 15px;
+  background: #fff;
+}
+.shipFee{
+  max-width: 1100px;
+  margin: 20px auto
+}
+.shipFee .tableTitle{
+  font-size: 16px;
+        height: 70px;
+        padding: 10px;
+  color: #424242;
+  margin: 50px 0 0px;
+  border: 0px !important;
+  text-align: leftr;
+}
+table.shipFeeTable {
+  width: 100%;
+    border-collapse: collapse;
+  margin-bottom: 30px;
+    text-align: left;
+    line-height: 1.5;
+  text-align: center;
+}
+table.shipFeeTable .eyeCatch{
+  width: 120px;
+  display: block;
+  margin: 5px auto;
+  height: 25px;
+  line-height: 25px;
+  color: #000;
+        border-bottom: 1px solid #aaa;
+        padding-bottom: 5px;
+}
+table.shipFeeTable thead {
+        background: #555;
+  text-align: center;
+}
+.spThead{display: none;}
+table.shipFeeTable thead th {
+        padding: 10px;
+        vertical-align: top;
+        font-weight: normal;
+        color: #fff;
+}
+table.shipFeeTable tbody .sum{position: relative;}
+table.shipFeeTable tbody .sum i{
+  position: absolute;
+  color: #888;
+  font-size: 35px;
+  right: -15px;
+  bottom: 30px;
+  z-index: 20;
+}
+table.shipFeeTable tbody th {
+        /*width: 600px;*/
+        padding: 10px;
+        vertical-align: top;
+       background: #fff;
+        font-weight: normal;
+  border-bottom: 1px solid #ddd;
+  border-left: 1px solid #ddd;
+  border-right: 1px solid #ddd;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  text-align: left;
+  white-space: nowrap;
+}
+table.shipFeeTable td {
+    /*width: 500px;*/
+    padding: 10px;
+    vertical-align: top;
+  border-right: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  background: #eee;
+}
+table.shipFeeTable b{
+  color: #D42E30;
+  display: inline-block;
+  padding: 0 3px;
+  font-size: 1.2em;
+}
+div#main_tradelaw a{
+  display: inline-block;
+  color: #068acc;
+  text-decoration: underline;
+}
+
+/***********************************
+  2カラムレイアウト
+***********************************/
+.column2Wrap{
+  width: 1100px;
+  margin: 0 auto;
+}
+.column2Wrap:after{
+  display: block;
+  content: "";
+  clear: both;
+}
+.sideWrap{
+  width: 180px;
+  height: 1000px;
+  background: #aaa;
+  margin-right: 20px;
+  float: left;
+}
+.mainWrap{
+  width: 900px;
+  margin-left: 200px;
+}
+.col2Style h2.pattern01{
+  font-size: 20px;
+  border-left: 5px solid #3d3d3d;
+  padding-left: 5px;
+  margin: 15px 0;
+}
+.col2Style h2.pattern02{
+  font-size: 20px;
+  border-bottom: 1px solid #3d3d3d;
+  padding-left: 5px;
+  padding-bottom: 5px;
+  margin: 15px 0;
+}
+.col2Style h2.pattern03{
+  height: 35px;
+  line-height: 35px;
+  font-size: 18px;
+  padding: 0 0px 3px 30px;
+  margin: 0 0 15px;
+  border-bottom: 1px solid #6843ac;
+}
+.col2Style h3.pattern01{
+  font-size: 17px;
+  /*border-bottom: 1px solid #aaa !important;*/
+  background: #EEE;
+  padding: 8px 15px 8px;
+  margin: 15px 0 5px;
+}
+.col2Style h4.style01{
+  font-size: 15px;
+  padding-bottom: 3px;
+  margin: 20px 0;
+  /*border-bottom: 1px solid #3d3d3d!important;*/
+  border-bottom: 1px solid #aaa !important;
+}
+.col2Style .txtBlock{margin: 30px 0;}
+.col2Style .imgWrap {
+  margin: 30px 0;
+}
+.col2Style .txtBlock a, #forbusiness .txtBlock a, #relocation .txtBlock a, #privacypolicy .txtBlock a{
+  color: #068acc;
+  height: 25px;
+  line-height: 25px;
+  padding-bottom: 1px;
+/*border-bottom: 1px solid #068acc;*/
+}
+.col2Style .txtBlock a:hover, #forbusiness .txtBlock a:hover, #relocation .txtBlock a:hover, #privacypolicy .txtBlock a:hover{
+  opacity: 0.7;
+}
+#shoplist td a, #corporate dd a{
+        color: #068acc;
+  height: 25px;
+  line-height: 25px;
+  padding-bottom: 1px;
+        border-bottom: 1px solid #068acc;
+}
+#shoplist td a:hover, #corporate dd a:hover{
+  opacity: 0.7;
+}
+.col2Style .txtBlock li{
+  margin: 5px 0;
+  font-size: 16px;
+}
+.col2Style .txtBlock li .larger{
+  font-size: 110%;
+  margin-bottom: 10px;
+}
+.col2Style .txtBlock li span{
+  width: 20px;
+  display: inline-block;
+}
+
+.col2Style .imgWrap img{
+  width: 40%;
+  margin: 10px 0;
+}
+.col2Style .floatWrap{
+  margin: 20px 0;
+}
+.col2Style .floatWrap:after{
+  display: block;
+  content: "";
+  clear: both;
+}
+.col2Style .floatWrap img{
+  width: 150px;
+  float: left;
+}
+.col2Style .floatWrap .txt{
+  padding-top: 5px;
+  margin-left: 170px
+}
+.col2Style .floatImg{text-align: center;}
+.col2Style .floatImg:after{
+  display:block;
+  content: "";
+  clear: both;
+}
+.col2Style .floatImg .imgWrap{
+  width: 50%;
+  float: left;
+}
+.col2Style .floatImg .imgWrap img{
+  width: 60%;
+  margin: 20px 10%;
+}
+
+/***********************************
+   お買い物ガイド
+***********************************/
+.indexList{margin: 10px 0;}
+.indexList li{
+  display: inline-block;
+  text-align: center;
+  margin: 0 5px 10px;
+  border: 1px solid #aaa;
+  padding: 3px 10px;
+  border-radius: 5px;
+  font-size: 15px;
+}
+.guideBlock{padding-top: 30px;}
+
+/*商品購入ステップ*/
+.steps ul{
+  width: 700px;
+  margin: 0 auto;
+}
+.steps ul:after{
+  display: block;
+  content: "";
+  clear: both;
+}
+.steps li{
+  float: left;
+  padding: 0 6px;
+  height: 200px;
+}
+.steps li a{
+  display: block;
+  height: 100%;
+  height: 200px !important;
+}
+.steps li img{height: 200px;}
+
+
+/***********************************
+   ボタンデザイン
+***********************************/
+.common_btn{
+  width: 250px;
+  margin:20px auto 50px;
+  position: relative;
+}
+.common_btn a{
+  display: block;
+  padding:15px 0;
+  font-size: 16px;
+  color: #fff;
+  text-align:center;
+  border-radius:5px;
+  background: #000;
+}
+.common_btn a:hover{
+  background:#999;
+}
+.common_btn a i{
+  display:inline-block;
+  margin-left:10px;
+  font-size:20px;
+}
+
+/***********************************
+  TOPページ
+***********************************/
+/*スライダー*/
+#slider{
+  display:none;
+}
+.top_slider {
+  padding-top:130px;
+  margin:0 0 40px;
+}
+.top_slider .owl-item {
+  opacity: 0.5;
+  filter: alpha(opacity=50);
+  -moz-filter: "alpha( opacity=50 )";
+  -webkit-filter: "alpha( opacity=50 )";
+  -o-filter: "alpha( opacity=50 )";
+  -ms-filter: "alpha( opacity=50 )";
+}
+.top_slider .center {
+  opacity: 1;
+  filter: alpha(opacity=100);
+  -moz-filter: "alpha( opacity=100 )";
+  -webkit-filter: "alpha( opacity=100 )";
+  -o-filter: "alpha( opacity=100 )";
+  -ms-filter: "alpha( opacity=100 )";
+}
+
+#sysItemCategory .top_slider { display: none; }
+
+/*新着アイテム*/
+.top_newarrival ul{
+  font-size:0;
+  text-align:left;
+}
+.top_newarrival li{
+  float:none !important;
+  display:inline-block;
+  width: 23% !important;
+  margin: 5px 1% 20px !important;
+  padding: 10px;
+  font-size:12px;
+  text-align:center;
+  vertical-align:top;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+.top_newarrival li img{ 
+  width: 100%;
+}
+.top_newarrival .sysItemName{
+  font-size: 16px;
+  font-weight: 500;
+  padding-top: 10px;
+}
+
+/*特集一覧、読み物、香源よりお客様へ、おすすめ商品*/
+.top_features, .top_blog, .top_service, .top_recommended, .top_aboutshop{
+  overflow:hidden;
+}
+.top_features ul, .top_blog ul, .top_service ul, .top_recommended ul, .top_aboutshop ul{
+  font-size:0;
+  text-align:left;
+}
+.top_features li, .top_blog li, .top_service li, .top_recommended li, .top_aboutshop li{
+  float:none !important;
+  display:inline-block;
+  width: 30%;
+  margin:1.66666666666667%;
+  font-size:14px;
+  vertical-align:top;
+}
+.top_features li img, .top_blog li img, .top_service li img, .top_recommended li img, .top_aboutshop li img{width: 100%;}
+.top_features li a, .top_blog li a, .top_recommended li a, .top_aboutshop li a{
+  display: block;
+  position: relative;
+}
+.top_features li span, .top_blog li span, .top_service li span, .top_recommended li span, .top_aboutshop li span{
+  display:block;
+  font-size:16px;
+  font-weight:bold;
+}
+#sysMain .top_recommended li a{
+  text-decoration: none;
+}
+
+/*カテゴリ一覧*/
+.top_category{
+  overflow:hidden;
+}
+.top_category ul{
+  font-size:0;
+  text-align:left;
+}
+.top_category li{
+  float:none !important;
+  display:inline-block;
+  width: 17%;
+  margin:1.5%;
+  font-size:14px;
+  vertical-align:top;
+}
+.top_category li img{width: 100%; border-radius: 50%;}
+.top_category li a{
+  display: block;
+  position: relative;
+}
+.top_category li span{
+  display:block;
+  font-size:16px;
+  font-weight:bold;
+  text-align:center;
+}
+
+
+/*おすすめ商品、ランキング*/
+.top_recommend_item li .sysItemName,
+.top_ranking_item li .sysItemName{
+  font-size: 16px;
+  font-weight: 500;
+  padding-top: 10px;
+}
+top_recommend_item .sysItemPrice,
+top_ranking_item .sysItemPrice{
+  font-size: 14px;
+  color: #ff0000;
+  font-weight: 600;
+  padding-top: 5px;
+}
+
+/*おすすめ商品*/
+.top_recommend_item{
+  margin-bottom:60px;
+}
+.top_recommend_item li{
+  width: 100% !important;
+  padding:0 20px !important;
+}
+
+/*ランキング*/
+.top_ranking_item ul{
+  font-size:0;
+  text-align:left;
+}
+.top_ranking_item li{
+  float:none !important;
+  display:inline-block;
+  width: 30% !important;
+  margin: 0 1.5% 30px !important;
+  padding: 10px;
+  font-size:16px;
+  text-align:center;
+  vertical-align:top;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/*お知らせ*/
+.info_list {
+  margin:1.66666666666667%;
+  border-top: 1px #666 dotted;
+}
+.info_list .info_list_col {
+  display: table;
+  border-collapse: collapse;
+  width: 100%;
+  border-bottom: 1px #666 dotted;
+}
+.info_list .info_list_cell {
+  display: table-cell;
+  padding: 15px 0;
+}
+
+.info_list .info_list_cell.f_bold {
+  width: 20%;
+  font-weight: bold;
+}
+
+span.sysSubtotalPrice {
+    font-size: 17px;
+    float: right;
+}
+
+/*クロネコペイボタン装飾調整*/
+div#kuronekoPayFlex {
+    margin-right: 21px;
+}
+.sysCart #sysMain #kuronekoPayFlex button img {
+    margin-top: -11px;
+}
+.sysCart #sysMain button#kmid-login-subwindow-launch,
+.sysCart #sysMain button[onclick="Sys('#kmid-login-subwindow-launch').click()"]
+ {
+  padding: 10px 0px 0px 0px;
+}
+
+
+/* マージン 共通設定 */
+
+.mb50{margin-bottom:50px !important;}
+.mb40{margin-bottom:40px !important;}
+.mb30{margin-bottom:30px !important;}
+.mb20{margin-bottom:20px !important;}
+.mb10{margin-bottom:10px !important;}
+
+.mt50{margin-top:50px !important;}
+.mt40{margin-top:40px !important;}
+.mt30{margin-top:30px !important;}
+.mt20{margin-top:20px !important;}
+.mt10{margin-top:10px !important;}
+
+.mr50{margin-right:50px !important;}
+.mr40{margin-right:40px !important;}
+.mr30{margin-right:30px !important;}
+.mr20{margin-right:20px !important;}
+.mr10{margin-right:10px !important;}
+
+.ml50{margin-left:50px !important;}
+.ml40{margin-left:40px !important;}
+.ml30{margin-left:30px !important;}
+.ml20{margin-left:20px !important;}
+.ml10{margin-left:10px !important;}
+
+/* パンくずリスト */
+.sysItemCategoryPankuzu {margin: 10px 0;}
+
+/* カテゴリページ設定 */
+.sysCategoryDescription h1 {
+  font-size: 200%;
+  padding: 0;
+  margin-bottom: 10px;
+}
+.sysCategoryDescription h2 {
+  font-size: 180%;
+  padding: 0;
+  margin-bottom: 10px;
+  border-bottom: 2px dotted #000;
+}
+.sysCategoryDescription h3 {
+  font-size: 160%;
+  padding: 0;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #000;
+}
+.sysCategoryDescription h4 {
+  font-size: 120%;
+  padding: 0 0 0 10px;
+  border-left: 3px solid #000;
+  margin-bottom: 8px;
+}
+
+/* 2カラム */
+.col2{
+  display: block;
+  width: 104%;
+  margin: 0 -2% 0;
+  padding: 0;
+  overflow: hidden;
+}
+.col2 .col{
+  float: left;
+  width: 46%;
+  margin: 2%;
+}
+
+/* 3カラム */
+.col3, .col3_sp{
+  display: block;
+  width: 103.33333333333332%;
+  margin: 0 -1.66666666666667% 0;
+  padding: 0;
+  overflow: hidden;
+}
+.col3 .col, .col3_sp .col{
+  float: left;
+  width: 28%;
+  margin: 1.66666666666667%;
+list-style-type: none;
+}
+
+/* 4カラム */
+.col4{
+  display: block;
+  width: 102%;
+  margin: 0 -1% 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.col4 .col{
+  float: left;
+  width: 23%;/*  width: 22%;*/
+  margin: 1%;
+list-style-type: none;
+}
+
+/* 5カラム */
+.col5{
+  display: block;
+  width: 103%;
+  margin: 0 -1.5% 0;
+  padding: 0;
+  overflow: hidden;
+}
+.col5 .col{
+  float: left;
+  width: 16.5%;/* width: 17%;*/
+  margin: 1.5%;
+list-style-type: none;
+}
+
+/* 7カラム */
+.col7{
+  display: block;
+  width: 103%;
+  margin: 0 -1.5% 0;
+  padding: 0;
+  overflow: hidden;
+}
+.col7 .col{
+  float: left;
+  width: 10.28%;/* width: 11.28%*/
+  margin: 1.5%;
+list-style-type: none;
+}
+
+/* 1-2カラム */
+.col1_2{
+  display: block;
+  width: 100%;
+  margin: 0 0 0;
+  padding: 0;
+  overflow: hidden;
+}
+.col1_2 .colL{
+  float: left;
+  width: 30%;
+  margin: 0;
+}
+
+.col1_2 .colR{
+  float: right;
+  width: 65%;
+  margin: 0;
+}
+
+/* 2-1カラム */
+.col2_1{
+  display: block;
+  width: 100%;
+  margin: 0 0 0;
+  padding: 0;
+  overflow: hidden;
+}
+.col2_1 .colL{
+  float: left;
+  width: 60%;
+  margin: 0;
+}
+
+.col2_1 .colR{
+  float: right;
+  width: 30%;
+  margin: 0;
+}
+
+/* 1-2-1カラム */
+.col1_2_1{
+  display: block;
+  width: 100%;
+  margin: 0 0 0;
+  padding: 0;
+  overflow: hidden;
+}
+.col1_2_1 .colL{
+  float: left;
+  width: 20%;
+  margin-left: -100%;
+}
+
+.col1_2_1 .colR{
+  float: left;
+  width: 20%;
+  margin-left: -20%;
+}
+
+.col1_2_1 .colC{
+  float: left;
+  width: 100%;
+}
+
+.col1_2_1 .colC .colC_in{ margin: 0 22%; }
+
+
+.col2 .col img, .col3 .col img, .col4 .col img, .col5 .col img, .col7 .col img, .col1_2 .colL img, .col2_1 .colR img, .col1_2_1 .colR img, .col1_2_1 .colR img{width: 100%;}
+
+.col .caption { font-size: 90%; line-height: 1.5; }
+.col .price { font-weight: bold; color: #c1272d; }
+
+/* 3カラムメーカー一覧 */
+.makerlist {
+    display: table;
+    width:100%;
+    border-collapse: separate;  /* セルの間隔を空ける */
+}
+.makerlist li {
+    display: table-cell;
+    float: left;
+    width: 32.33%;
+    vertical-align: middle;
+    background: #F0F0F0;
+    border: 1px #CCC solid;
+    margin: 0.5%;
+}
+.makerlist li a { display: block; }
+
+.makerlist img {  display: inline; width: 18%; margin-right: 8px; vertical-align: middle; }
+
+/* ページ内アンカーナビ */
+.navigation1 li,.navigation2 li,.navigation3 li,.navigation4 li{
+    margin-right:15px;
+    margin-bottom: 30px;
+    display:inline-block;
+}
+.navigation1 li a {
+    max-width: 180px;
+    text-align: left;
+    border: 2px solid #f6bfbc;
+    background-color: #f6bfbc;
+    font-size: 16px;
+    color: #010005;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: .4s;
+}
+
+.navigation1 li a:hover {
+  background-color: #ff928f;
+  border-color: #ff928f;
+  color: #FFF;
+}
+
+.navigation2 li a{
+  max-width: 180px;
+  text-align: left;
+  border: 2px solid #c5c56a;
+  background-color:#c5c56a;
+  font-size: 16px;
+  color: #010005;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: .4s;
+}
+
+.navigation2 li a:hover {
+  background-color: #a1a56a;
+  border-color: #a1a56a;
+  color: #FFF;
+}
+
+.navigation3 li a{
+  max-width: 180px;
+  text-align: left;
+  border: 2px solid #d2c4b9;
+  background-color:#d2c4b9;
+  font-size: 16px;
+  color: #010005;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: .4s;
+}
+
+.navigation3 li a:hover {
+  background-color: #432f2f;
+  border-color: #432f2f;
+  color: #FFF;
+}
+
+.navigation4 li a{
+  max-width: 180px;
+  text-align: left;
+  border: 2px solid #E2DBE4;
+  background-color:#E2DBE4;
+  font-size: 16px;
+  color: #010005;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: .4s;
+}
+
+.navigation4 li a:hover {
+  background-color: #6F4C77;
+  border-color: #6F4C77;
+  color: #FFF;
+}
+
+/* 香りから選ぶ */
+.category_page_infs {
+  width: 100%;
+  text-align:justify;
+  border-collapse: separate;
+  border-spacing: 0 5px;
+  border:none;
+  font-size: 95%;	
+}
+.category_page_infs td { padding: 8px; }
+.category_page_infs td.no1{
+  background:#dcd3b2;
+}
+.category_page_infs td.no2{
+  background:#c1e4e9;
+}
+.category_page_infs td.no3{
+  background:#f6bfbc;
+}
+
+.category_page_list .no1, .category_page_list .no2, .category_page_list .no3 {
+  position: relative;
+  padding-left: 16px;
+}
+.category_page_list .no1:before{
+  position: absolute;
+  content: '◆';
+  top: 0;
+  left: 0;
+  color: #dcd3b2;
+}
+.category_page_list .no2:before{
+  position: absolute;
+  content: '◆';
+  top: 0;
+  left: 0;
+  color: #c1e4e9;
+}
+.category_page_list .no3:before{
+  position: absolute;
+  content: '◆';
+  top: 0;
+  left: 0;
+  color: #f6bfbc;
+}
+
+#category_page .left{ float: left; }
+#category_page .right{ float: right; }
+
+/* トップお香20種 */
+.home-Beginner_Items{
+  display:-webkit-box !important;
+  display:-ms-flexbox !important;
+  display:flex !important;
+  -ms-flex-wrap:wrap;
+  flex-wrap:wrap;
+  min-width:100%;
+  list-style-type:none;
+  margin-left:-20px;
+  margin-right:-20px;
+  margin-bottom:-30px;
+}
+.home-Beginner_Items > .home-Beginner_Item{
+  position:relative;
+  -webkit-box-flex:0;
+  -ms-flex:0 0 auto;
+  flex:0 0 auto;
+  width:calc(33.333% - 40px);
+  margin-left:20px;
+  margin-right:20px;
+  margin-bottom:30px;
+}
+.incense20-area{
+background: url(https://www.kohgen.com/img/index/bg-beginner.png) repeat center center;
+}
+.incense20-area_Container {
+    width:90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.incense20-area h2 { border: none; }
+.incense20-areaUnit_Icon{
+    position: absolute;
+    left: -20px;
+    top: 65px;
+    z-index: 2;
+}
+.img-round{
+  border-radius: 50%;
+}
+.pt30{
+	padding-top:30px;
+}
+.pb30{
+	padding-bottom:30px;
+}
+
+.col table td.widthreset {
+    width: 60%;
+    padding: 20px;
+}
+
+table.cone{
+    width:100%;
+    background-color:#efcd9a;
+}
+table.uzumaki{
+    width:100%;
+    background-color:#cee4ae;
+}
+
+.col table.cone img, .col table.uzumaki img { width: auto; }
+
+.catch_area .left {
+    float: left;
+    max-width: 30%;
+}
+.catch_area .right {
+    float: right;
+    max-width: 65%;
+}
+
+/* カテゴリーページh1 */
+#category_page .txt_i {
+    position: relative;
+    width: 357px;
+    height: 105px;
+    margin: -105px 0 0;
+    padding: 0 0 0 20px;
+    color: #FFF;
+    font-size: 16px;
+    font-family: Georgia, 游明朝, "Yu Mincho", YuMincho, "ヒラギノ明朝 Pro W3", "Hiragino Mincho ProN", HGS明朝E, メイリオ, Meiryo, serif;
+    font-weight: bold;
+    line-height: 1.3;
+    text-shadow: 0px 0px 2px #666;
+}
+/* お線香ギフト */
+#category_page #lineup ul.b_gift_kakaku li{
+    height: 150px;  
+}
+#category_page #lineup ul.b_gift_kakaku li.kakaku01{
+    background: url("https://www.kohgen.com/img/category/b_gift/b_gift_kakaku01.png") right top no-repeat;
+}
+#category_page #lineup ul.b_gift_kakaku li.kakaku02{
+    background: url("https://www.kohgen.com/img/category/b_gift/b_gift_kakaku02.png") right top no-repeat;
+}
+#category_page #lineup ul.b_gift_kakaku li.kakaku03{
+    background: url("https://www.kohgen.com/img/category/b_gift/b_gift_kakaku03.png") right top no-repeat;
+}
+#category_page #lineup ul.b_gift_kakaku li.kakaku04{
+    background: url("https://www.kohgen.com/img/category/b_gift/b_gift_kakaku04.png") right top no-repeat;
+}
+#category_page #lineup ul.b_gift_kakaku li.kakaku05{
+    background: url("https://www.kohgen.com/img/category/b_gift/b_gift_kakaku05.png") right top no-repeat;
+}
+#category_page #lineup ul.b_gift_kakaku li.kakaku06{
+    background: url("https://www.kohgen.com/img/category/b_gift/b_gift_kakaku06.png") right top no-repeat;
+}
+#category_page #lineup ul.b_gift_kakaku li a {
+    height: 150px;
+    display: block;
+    padding: 55px 0 0 30px;
+    font-size: 140%;
+    font-family: serif;
+    font-weight: bold;
+    text-shadow: 0 0 3px #FFF, 0 0 3px #FFF;
+}
+#category_page #lineup ul.b_gift_kakaku li.joken01{
+    background: url("https://www.kohgen.com/img/category/b_gift/b_gift_joken01.png") right top no-repeat;
+}
+#category_page #lineup ul.b_gift_kakaku li.joken02{
+    background: url("https://www.kohgen.com/img/category/b_gift/b_gift_joken02.png") right top no-repeat;
+}
+#category_page #lineup ul.b_gift_kakaku li.joken03{
+    background: url("https://www.kohgen.com/img/category/b_gift/b_gift_joken03.png") right top no-repeat;
+}
+#category_page #lineup ul.b_gift_kakaku li.joken04{
+    background: url("https://www.kohgen.com/img/category/b_gift/b_gift_joken04.png") right top no-repeat;
+}
+#category_page #lineup ul.b_gift_kakaku li.joken05{
+    background: url("https://www.kohgen.com/img/category/b_gift/b_gift_joken05.png") right top no-repeat;
+}
+#category_page #lineup ul.b_gift_kakaku li.joken06{
+    background: url("https://www.kohgen.com/img/category/b_gift/b_gift_joken06.png") right top no-repeat;
+}
+
+/* お線香ギフト売れ筋ランキング */
+#category_page #lineup ul.b_gift_uresuji li span.giftimg{
+    width: 40%;
+}
+#category_page #lineup ul.b_gift_uresuji li .gifttxt{
+    width: 60%;
+}
+#category_page #lineup ul.b_gift_uresuji li .gifttxt span.meigara{
+    font-family: serif;
+    font-size: 120%;
+    font-weight: bold;
+    padding-left: 20px;
+    line-height: 140%;
+    text-align:left;
+}
+#sysMain a.meigara{
+    font-family: serif;
+    font-size: 120%;
+    font-weight: bold;
+    line-height: 140%;
+    text-align:left;
+    text-decoration: none;
+}
+#category_page #lineup ul.b_gift_uresuji li .gifttxt span.kakaku{
+    font-family: serif;
+    font-size: 120%;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+#category_page #lineup ul.b_gift_uresuji li .gifttxt span.kakaku span.mini{
+    font-size: 80%;
+    font-weight: bold;
+}
+#category_page #lineup ul.b_gift_uresuji li .gifttxt span.txt{
+    width: 60%;
+    font-size: 90%;
+    line-height: 160%;
+}
+#category_page #lineup ul.b_gift_uresuji li a:hover{
+    text-decoration: underline;
+}
+#category_page #lineup ul.b_gift_uresuji li.last{
+    margin-right: 0px;
+}
+
+.b_gift_ranking .ranking01 .giftimg{
+    width: 40%;
+    float:left;
+}
+.b_gift_ranking .ranking02 .giftimg{
+    width: 40%;
+    float:left;
+}
+.b_gift_ranking .ranking01 .gifttxt{
+    width: 60%;
+    float:right;
+}
+.b_gift_ranking .ranking02 .gifttxt {
+    width: 60%;
+    float:right;
+}
+.b_gift_ranking .ranking01 .meigara,.b_gift_ranking .ranking02 .meigara{
+    font-family: serif;
+    font-size: 120%;
+    font-weight: bold;
+    line-height: 140%;
+    text-align:left;
+}
+.b_gift_ranking .ranking01 .kakaku,.b_gift_ranking .ranking02 .kakaku{
+    font-family: serif;
+    font-size: 120%;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.b_gift_ranking .ranking01 .kakaku .mini,.b_gift_ranking .ranking02 .kakaku .mini{
+    font-size: 80%;
+    font-weight: bold;
+}
+
+/* 宗派別　*/
+.sect_left {
+    width: 30%;
+    float: left;
+}
+.sect_right {
+    width: 70%;
+    float: right;
+}
+.box_inner {
+   /* border: double 4px #f5cdd0; */
+    background: #f2effa;
+    padding: 20px 30px;
+}
+.boxin_item_wrap {
+    padding: 0px 30px;
+}
+.boxin_item:first-child {
+    margin-left: 0;
+}
+.boxin_item {
+    width: 29.9%;
+    float: left;
+    margin-left: 40px;
+}
+.listphoto {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.pricebox {
+    margin-bottom: 10px;
+}
+
+.linkmenu01{
+  display: inline-block;
+  padding: 1.5em 1em;
+  text-decoration: none !important;
+  border-radius: 5px;
+  font-weight: bold;
+  color: #000 !important;
+  background-image: linear-gradient(135deg, #e8efff 0%, #88adff 100%);
+  transition: .4s;
+  margin: 0 10px 10px 0;
+}
+.linkmenu02{
+  display: inline-block;
+  padding: 1.5em 1em;
+  text-decoration: none !important;
+  border-radius: 5px;
+  font-weight: bold;
+  color: #000 !important;
+  background-image: linear-gradient(135deg, #fff2f2 0%, #ffa9b5 100%);
+  transition: .4s;
+  margin: 0 10px 10px 0;
+}
+
+.linkmenu03{
+  display: inline-block;
+  padding: 1.5em 1em;
+  text-decoration: none !important;
+  border-radius: 5px;
+  font-weight: bold;
+  color: #000 !important;
+  background-image: linear-gradient(135deg, #d6ebcb 0%, #82ad6a 100%);
+  transition: .4s;
+}
+
+.linkmenu01:hover {
+  background-image: linear-gradient(135deg, #e8efff 50%, #88adff 100%);
+  text-decoration:underline !important;
+}
+.linkmenu02:hover {
+  background-image: linear-gradient(135deg, #fff2f2 50%, #ffa9b5 100%);
+  text-decoration:underline !important;
+}
+.linkmenu03:hover {
+  background-image: linear-gradient(135deg, #d6ebcb 50%, #82ad6a 100%);
+  text-decoration:underline !important;
+}
+.sect_td{
+  float:left;
+  display:block;
+  width:30%;
+  margin-right: 20px;
+}
+
+/* カテゴリページ用リンクボタン */
+a .link_btn_bk {
+  display: block;
+  padding: 5px;
+  font-size: 16px;
+  color: #fff;
+  text-align:center;
+  border-radius:5px;
+  background: #000;
+}
+a:hover .link_btn_bk { background: #999; }
+
+
+/* パンくずリスト */
+.sysCategoryPankuzu { font-size: 12px; }
+
+/* カート画面 */
+.opcPaymentMethod_edit { padding: 2%; }
+.opcCommonButtonGroup { padding: 2%; text-align: center; }
+
+/* YouTube */
+.video{
+  position:relative;
+  width:100%;
+  padding-top:56.25%;
+}
+.video iframe{
+  position:absolute;
+  top:0;
+  right:0;
+  width:100%;
+  height:100%;
+}
+
+/* 商品詳細ページ　カートまわり関連 */
+.sysShippingCost{
+    margin-bottom: 15px;
+}
+.sysRetailPrice{
+    margin-top: 15px;
+}
+#sysDescription h2{
+    font-size: 140%;
+    margin-bottom: 20px;
+    border-bottom: 1px dotted;
+    padding-bottom: 10px;
+}
+#sysDescription h3{
+    font-size: 130%;
+    margin-bottom: 10px;
+    padding: 8px 12px;
+    background: #F2F2F2;
+}
+
+#sysExplanation h3{
+    font-size: 140%;
+    margin-bottom: 10px;
+}
+
+/* お香定期講座用 */
+.mainimg{
+box-shadow:10px 10px 20px #999;
+}
+
+.bg_kouzamenu{
+    background: #f8f4e6;
+    /* padding: 20px; */
+    border-radius: 10px;
+    width: 100%;
+    margin: 0 auto;
+}
+}
+.here{
+    background: #f6bfbc;
+}
+.here span {
+    font-weight: bold;
+    color:#c9171e;
+}
+.bg_kouzamenu h3{
+border-bottom: 1px dotted;
+    padding-bottom: 5px;
+}
+.bg_kouzamenu section {
+  max-width: 100%;
+  margin: 0 auto;
+}
+a.btn_03 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  position: relative;
+  background: #228bc8;
+  border: 1px solid #228bc8;
+  border-radius: 5px;
+  box-sizing: border-box;
+  padding: 0 45px 0 25px;
+  color: #fff;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  line-height: 1.3;
+  text-align: left;
+  text-decoration: none;
+  transition-duration: 0.3s;
+}
+a.btn_03:before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border: 0;
+  border-top: 2px solid #fff;
+  border-right: 2px solid #fff;
+  transform: rotate(45deg);
+  position: absolute;
+  top: 50%;
+  right: 25px;
+  margin-top: -6px;
+}
+a.btn_03:hover {
+  background: #fff;
+  color: #228bc8;
+}
+a.btn_03:hover:before {
+  border-top: 2px solid #228bc8;
+  border-right: 2px solid #228bc8;
+}
+
+.sysExplanation h2.midashi,.sysCategoryDescription h2.midashi{
+    font-size: 140%;
+    margin-bottom: 20px;
+    border-bottom: 1px dotted;
+    padding-bottom: 10px;
+    text-align:left;
+}
+h3.midashi{
+    font-size: 140%;
+    margin-bottom: 20px;
+/*    border-bottom: 1px dotted;
+    padding-bottom: 10px; */
+}
+
+#sysExplanation p{
+    text-align:left;
+    /*font-size:110%;*/
+    line-height:200%;
+}
+table.tbl_kouzamenu{
+    border: 1px solid #000 !important;
+    margin-bottom: 0px !important;
+}
+table.tbl_kouzamenu th{
+    text-align: center;
+    background: #000;
+    color: #fff;
+    font-size: 160%;
+}
+table.tbl_kouzamenu td{
+    font-size: 110%;
+    text-align:left;
+}
+.sysThumbnailImage img{
+    margin-bottom:20px;
+}
+#sysItemDetail .sysShippingCost{
+    margin-top:20px !important;
+}
+table.postage{
+    border: 1px #333 solid;
+}
+table.postage th, table.postage td{
+    border: 3px #FFF solid;
+}
+table.postage th{
+    background-color:#e4e4e4;
+}
+table.postage td{
+    background-color:#f5f5f5;
+}
+#sysMain .top_aboutshop a {text-decoration:none;}
+
+/* 定義リスト */
+.sysItemCategoryInfo dl { margin: 0; padding: 10px 15px; border: 1px #CCC dotted; }
+.sysItemCategoryInfo dt { margin: 0 0 10px; padding: 0 0 5px; border-bottom: 1px #333 dotted; font-weight: bold; font-size: 110%; }
+
+/* のし・メッセージカード */
+.ms_box {
+    display: block;
+    margin: 0;
+    padding: 15px 20px;
+    background: #E9EEF5;
+    overflow: hidden;
+}
+
+.ms_box .b_box_gray {
+    margin: 0;
+    padding: 8px 10px;
+    border: 1px #999 dotted;
+    background: #FFF;
+}
+
+
+
+/* お香カテゴリ */
+
+h3.hi_assort_maker{
+    padding: .5em .5em;
+    background-color: #f8505059;
+    border-bottom: none;
+    font-size: 120%;
+    border-left: 5px solid #c20e0f;
+}
+h4.hi_assort{
+    padding: 0;
+    border-left: none;
+    font-size:100%;
+    font-weight:bold;
+}
+p.hi_assort{
+    line-height:180%;
+    margin:0px;
+}
+p span.naiyou{
+    background-color: #e9546b;
+    padding: 2px;
+    border-radius: 4px;
+    color: #fff;
+    margin-right:10px;
+    font-size:90%;
+}
+p span.naiyou2{
+    background-color: #684984;
+    padding: 2px;
+    border-radius: 4px;
+    color: #fff;
+    margin-right:10px;
+    font-size:90%;
+}
+p span.naiyou3{
+    background-color: #42ad7b;
+    padding: 2px;
+    border-radius: 4px;
+    color: #fff;
+    margin-right:10px;
+    font-size:90%;
+}
+img.assort-you,img.assort-wa{
+border: 3px #f3f3f3 solid;box-sizing:border-box; box-shadow: 0 5px 10px 0 rgba(0, 0, 0, .5);
+}
+
+.pagemenu{
+border:1px solid #cfcfcf; padding:10px;
+}
+
+/* カート周り追記CSS */
+span.mdl-list__item-primary-content span { font-size: 2rem !important; }
+.mdl-textfield__label { color: rgba(0,0,0,1) !important; }
+.mdl_btn_ p { font-size: 16px; }
+#sysMain button.mdl-button{
+    font-size: 100% !important;
+}
+.sysCart #sysMain a#page-top { color:#FFF; text-decoration: none; }
+.mdl-dialog__content { color: #000; }
+.sys_cart_item_list th, .sys_cart_item_list td { padding: 5px 8px; }
+
+/* お香20種 */
+.fr_list td { border: 3px solid #FFF; padding: 5px 10px; }
+
+/* 香源オリジナル商品ページ（HB_Kohgen） */
+ul.item_linkbtn li { margin: 0 0 5px; }
+ul.item_linkbtn li a { display: block; padding: 6px 10px; text-align: center; background: #F0F0F0; text-decoration: none !important; border-radius: 100vh; border-bottom: 2px solid #CCC; }
+ul.item_linkbtn li a:hover { opacity: 0.7; }
+ul.item_linkbtn li a span{ display: inline-block; }
+
+
+.h_login .sysContent{width:600px; margin:30px auto;}
+
+.opcCouponCodeTitle, .opcCouponCode_edit{
+display:none;
+}
+
+#sysInputCouponCode{
+display:none;
+}
+
+/* 24種香 */
+
+.pt24 {text-align:center; margin-bottom:40px;}
+.pt24 img { }
+.pt24 h4 {font-size:180%; font-family:serif;}
+.pt24 p.bg_24 {font-weight:bold; border-radius: 10px 10px; font-size: 140%; font-family: serif; line-height:120%; padding:10px;}
+.pt24 p.jan{background:#cddaea;}
+.pt24 p.feb{background:#d8e697;}
+.pt24 p.mar{background:#f8e4ed;}
+.pt24 p.apr{background:#f8e4ed;}
+.pt24 p.may{background:#c9e0ee;}
+.pt24 p.jun{background:#cbdec0;}
+.pt24 p.jul{background:#cbdec0;}
+.pt24 p.aug{background:#eec085;}
+.pt24 p.sep{background:#f4e0d5;}
+.pt24 p.oct{background:#f4e0d5;}
+.pt24 p.nov{background:#ddc8db;}
+.pt24 p.dec{background:#cddaea;}
+
+
+/* 72種香 */
+
+.pt72 {text-align:center; margin-bottom:40px;}
+.pt72 img { }
+.pt72 h4 {font-size:180%; font-family:serif; line-height: 1;}
+.pt72 p { line-height: 1.5; }
+.pt72 p.bg_24 {font-weight:bold; border-radius: 10px 10px; font-size: 140%; font-family: serif; line-height:120%; padding:10px;}
+.pt72 p.jan{background:#cfdae0;}
+.pt72 p.feb{background:#e7f2c3;}
+.pt72 p.mar{background:#f9eaef;}
+.pt72 p.apr{background:#fdd6d7;}
+.pt72 p.may{background:#c2e5e3;}
+.pt72 p.jun{background:#b3d9ad;}
+.pt72 p.jul{background:#c5deb6;}
+.pt72 p.aug{background:#fae5a6;}
+.pt72 p.sep{background:#f2b8a5;}
+.pt72 p.oct{background:#f6d2c7;}
+.pt72 p.nov{background:#e6d9dc;}
+.pt72 p.dec{background:#c9dfee;}
+
+/* 素材の香りS */
+h2.sozai_ttl{font-family: serif; font-size: 140%; text-align: center; line-height: 120%; padding-bottom: 5px; border-bottom: 1px #000 dotted;}
+h3.sozai_ttl{font-family: serif; font-size: 100%; text-align: center; font-weight:bold; border-bottom: none;}
+img.photo{ border: #fff 5px solid; filter: drop-shadow(1px 2px 5px rgb(180, 180, 180));}
+
+/* ワンページカート追記 */
+.opcFreeAreaRequestOrderTop p{display: none;}
+
+/* 商品画像 説明文　*/
+.sysImageDescription{ margin: 10px auto;}
+
+/* OEMページ関連 */
+h2.oemttl{font-size: 140%; margin-bottom: 20px; border-bottom: 1px dotted; padding-bottom: 10px;}
+table.oem_tbl{ width:100%; text-align: center;}
+table.oem_tbl th{ border: 1px #333 solid; padding: 0 3px; background-color:#f0f0f0; }
+table.oem_tbl td{ border: 1px #333 solid; padding: 0 3px;}
+
+/* レビューレイアウト */
+.sysReviewHistoryList {
+    margin: 0 0 20px;
+    border-top: 1px #CCC solid;
+}
+
+.sysReviewHistoryList li {
+    padding: 20px 15px;
+    color: #555;
+    font-size: 90%;
+    border-bottom: 1px #CCC solid;
+}
+
+.sysReviewHistoryList li .sysEvaluation {
+    color: #FC0;
+}
+
+.sysReviewHistoryList li .sysReviewDatetime {
+    text-align: right;
+    font-size: 90%;
+}
+
+.sysReview form {
+    text-align: center;
+}
+
+.sysReview form input[type=submit] {
+    padding: 10px 30px !important;
+    border: none;
+    border-radius: 4px;
+    background: #F0F0F0;
+    cursor: pointer;
+color: #000;
+font-style:normal;
+}
+.sysReview form input[type=submit]:hover {
+    opacity: 0.8;
+}
+
+/* マイページ関連 */
+.sysErrorMessage { display: block; margin: 20px 0 0; border: 1px #F00 solid; }
+
+
+select {height: 30px;color: #000;border: 1px solid #666;border-radius: 3px;}
+
+
+/*
+  共通（20250821ivix追加）
+************************************************/
+.new_arrow {
+    position: absolute;
+    right: 10px;
+    top: calc(50% + 5px);
+    display: inline-block;
+    width: 20px;
+    height: 1px;
+    border-radius: 9999px;
+    background-color: #000000;
+}
+.new_arrow::before {
+    content: "";
+    position: absolute;
+    top: calc(50% - 0.5px);
+    right: 0;
+    width: 15px;
+    height: 1px;
+    border-radius: 9999px;
+    background-color: #000000;
+    transform: rotate(45deg);
+    transform-origin: calc(100% - 0.5px) 50%;
+}
+
+/*
+  ヘッダー（20250819ivix追加）
+************************************************/
+/* ブランドカラー */
+:root {
+    --base01: #DC7156;
+    --color01: #8F8836;
+    --color02: #B48328;
+    --color03: #75552B;
+    --color04: #459B91;
+    --color05: #9B7C45;
+    --color06: #B66D42;
+    --color07: #B6B242;
+    --color08: #593846;
+    --color09: #368F5C;
+    --color010: #B45E28;
+}
+.brand_colors span {
+    height: 5px;
+    display: block;
+    width: 100%;
+}
+
+.brand_colors span.color01 {
+    background-color: var(--color01);
+}
+.brand_colors span.color02 {
+    background-color: var(--color02);
+}
+.brand_colors span.color03 {
+    background-color: var(--color03);
+}
+.brand_colors span.color04 {
+    background-color: var(--color04);
+}
+.brand_colors span.color05 {
+    background-color: var(--color05);
+}
+.brand_colors span.color06 {
+    background-color: var(--color06);
+}
+.brand_colors span.color07 {
+    background-color: var(--color07);
+}
+.brand_colors span.color08 {
+    background-color: var(--color08);
+}
+.brand_colors span.color09 {
+    background-color: var(--color09);
+}
+.brand_colors span.color010 {
+    background-color: var(--color010);
+}
+
+/*
+   よくある質問 （20251205追加）
+************************************************/
+
+CSS
+
+.accordion-003 {
+    max-width: 500px;
+    margin-bottom: 7px;
+    border-radius: 5px;
+}
+
+.accordion-003 summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 1em 2em;
+    font-weight: 600;
+    cursor: pointer;
+    background: #F2F2F2;
+    max-width: 1100px;
+    margin-bottom: 7px;
+    border-radius: 5px;
+}
+
+.accordion-003 summary::-webkit-details-marker {
+    display: none;
+}
+
+.accordion-003 summary::after {
+    transform: translateY(-25%) rotate(45deg);
+    width: 7px;
+    height: 7px;
+    margin-left: 10px;
+    border-bottom: 3px solid #c2c2c2;
+    border-right: 3px solid #c2c2c2;
+    content: '';
+    transition: transform .3s;
+}
+
+.accordion-003[open] summary::after {
+    transform: rotate(225deg);
+}
+
+.accordion-003 p {
+    transform: translateY(-10px);
+    opacity: 0;
+    margin: 0;
+    padding: .3em 2em 1.5em;
+    color: #333;
+    transition: transform .5s, opacity .5s;
+}
+
+.accordion-003[open] p {
+    transform: none;
+    opacity: 1;
+}
+
+
+#accordion {
+  width: 980px;
+  /* 左右のマージンを自動にすることで中央に配置 */
+  margin: 0 auto;
+}
+
+.FAQ_txt01{
+    font-size: 140%;
+    color: #000;
+    font-weight: bold; 
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align:center;
+}
+
+.FAQ_txt02{
+    font-size: 110%;
+    color: #000;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-align:center;
+}
+
+.hr1 {
+  border-top: 2px dashed #c2c2c2;
+    margin: 50px;
+}
+
+/* 20251223香木ページのリンク */
+.button-link {
+    width: 980px;
+    margin: 50px auto 50px; 
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.button-link1 {
+    display: inline-block;
+    width: 250px;
+    margin: 0 5px;
+    padding: .10px 5px;
+    border: none;
+    border-bottom: 2px solid #e6edf3;
+    background-color: transparent;
+    color: #333;
+    font-weight: 400;
+    font-size: 100%;
+}
+@media screen and (max-width:600px){
+.sysDisplayMobileNone{
+  display:none;
+}
+
+/* 10-0 Only Smartphone
+ *----------------------------------------------------------------------*/
+#sysWrap{margin-top:90px;}
+#sysMain,#sysAside{ width: 100%!important;}
+
+.sysMypage #sysWrap,
+.sysMemberRegister #sysWrap{
+  margin: 130px auto 0;
+}
+
+div#sysMain { margin: 0 auto 30px !important; }
+#sysFormIndex div#sysMain,
+#sysFormConfirm div#sysMain,
+#sysFormThanks div#sysMain{
+  width: 98% !important;
+  padding:20px 10px 30px !important;
+    margin:10px auto;
+}
+.sysCart #sysMain,
+.sysMypage div#sysMain,
+.sysMemberRegister #sysMain,
+#sysItemSearch div#sysMain{
+    width: 98% !important;
+  padding:20px 10px 30px !important;
+    margin:0 auto;
+}
+.sysCart #sysMain {
+  width: 94% !important;
+  padding: 0 !important;
+  margin: 0 auto;
+}
+.sysFormField label{display: block;}
+#sysFormIndex .txtBlock{text-align: left;}
+#sysMain{ margin-top: 0;}
+.grid-col {
+  float: none;
+  width: 100%!important;
+        margin-left: 0;
+}
+/*Header */
+#sysHeader{ margin-bottom: 5px;}
+
+/* Category Pankuzu */
+.sysItemCategoryPankuzu {
+    font-size: xx-small;
+}
+
+/* Archive Thumbnail Item */
+.sysItemList ul.sysThumbnail { font-size: small;}
+.sysItemList ul.sysThumbnail input { font-size: x-small;}
+
+/* Order Area */
+.orderArea, .orderAreaSG { letter-spacing: normal;}
+.orderArea > div {
+    width: 100%;
+    padding-right: 0;
+    float: none;
+}
+.orderArea > .orderArea{ width:100%; }
+
+/*header検索ボックス*/
+.h_search,
+.OS_h_search{
+  margin-top:30px;
+}
+
+/* 商品ページのタイトル */
+.sysItemName,
+.sysExplanation > div > span,
+.sysReview > span{
+    display: block;
+    margin-bottom: 8px;
+    font-size: large;
+    line-height: 1;
+}
+/***********************************
+  商品詳細ページ
+***********************************/
+#sysItemDetail #sysMain {
+    max-width: 450px;
+    width: 90% !important;
+}
+.sysItemList ul.sysThumbnail li{width: 50% !important;}
+.sysItemName a{font-size: 12px;}
+/*商品名*/
+#sysItemDetail .sysItemName h1{
+  font-size:20px;
+  padding-bottom:5px;
+  margin-bottom:20px;
+}
+#sysItemDetail .sysForm select{
+  height:30px;
+  text-align:center;
+}
+#sysItemDetail .sysSelectionDescription{margin: 5px 0 10px;}
+#sysItemDetail #sysNumber{text-align: right;}
+
+/*数量増減*/
+#sysItemDetail .sysNumArea button {
+  width: 35%;
+}
+/*PRアイコン(商品カテゴリーページ)*/
+#sysItemCategory #sysMain{padding: 5px;}
+.sysItemPrArea span{
+        /*width: 48%;*/
+        padding: 3px 10px;
+        font-size: 10px;
+}
+#sysItemCategory input[type=submit]{margin-top: 0px;}
+.sysAddSelection{font-size: 12px;}
+.sysSelectionDescription{font-size: 13px;}
+
+/*PRアイコン(商品詳細ページ)*/
+.sysPr{margin-top: 10px;}
+.sysPr span{
+        width: 49%;
+        font-size: 16px;
+}
+#sysItemDetail .sysForm select {
+  min-width: 300px;
+  display: inline-block;
+  float: right;
+}
+#sysItemDetail .sysNumber select {
+        min-width: 100px;
+}
+
+#sysItemDetail{
+  padding-bottom:40px;
+}
+
+/*商品ページ用おすすめ商品*/
+.itempage_recommend .sysItemBlock .sysHorizontal li{
+  width:50%;
+  padding:0 5px;
+  margin-bottom:20px;
+}
+.itempage_recommend .sysItemName{
+  font-size:12px;
+}
+.itempage_recommend .sysItemPrice{
+  font-size:11px;
+}
+
+/*for demo 2017/01/12*/
+.sysExplanation{
+  float: none;
+  width: 100%;
+}
+
+span.sp_newline{display: block}
+
+/*商品ページ用関連商品*/
+.related_product .sysItemBlock .sysHorizontal li{
+  width:33.33%;
+  /*height:180px;*/
+}
+
+/* 商品一覧検索フォーム */
+.sysItemSearchFormInput .sysItemSearchFormCategory select {
+  width: 100%;
+}
+
+/* 商品詳細ページ 上部商品画像 */
+.sysItemImages{
+  padding-right:0;
+  width:100%;
+}
+
+
+/***********************************
+  ヘッダー
+***********************************/
+.header_wrap{
+  position: fixed;
+  height: 90px;
+  top: 0px; left: 0; right: 0;
+  margin: auto;
+  background: #fff;
+  z-index: 120;
+}
+#sysHeader{
+  width: 100%;
+  margin: 0px auto;
+}
+.h_inner{margin: 0px 0 0;}
+.header_h1_under, .header_h1{
+  width: 100%;
+  height: 20px;
+  float: none;
+  text-align: center;
+  background: #ededed;
+}
+.header_h1_under a, .header_h1 a{
+  display: none;
+}
+.head_title{
+  font-size: 10px;
+  font-weight: bold;
+  height: 20px;
+  line-height: 20px;
+  letter-spacing: 1px;
+}
+.head_title .sp_none{ display: none; }
+.header_sp,
+.OS_header_sp{
+  width: 95%;
+  margin: 0 2.5%;
+  position: relative;
+  text-align: center;
+}
+.header_sp #navBtn,
+.OS_header_sp #navBtn{
+  position: absolute;
+  top: 10px; left: 0;
+}
+.header_sp .spCart,
+.OS_header_sp .spCart{
+  position: absolute;
+  top: 10px; right: 0;
+}
+.header_sp #navBtn img, .header_sp .spCart img,
+.OS_header_sp #navBtn img, .OS_header_sp .spCart img{
+  width: 40px;
+  height: 40px;
+}
+.header_sp .spLogo img,
+.OS_header_sp .spLogo img{
+  width: 85px;
+  margin-top: 15px;
+}
+
+/***********************************
+  カート情報
+***********************************/
+#cartInfo{display: none;}
+
+/***********************************
+  ナビゲーション
+***********************************/
+#headNavigation .pcnone{display: block;}
+#headNavigation .spnone{display: none;}
+#headNavigation li.active{background: #fff;}
+.h_navi{
+  width: 100%;
+  height: 40px;
+}
+#headNavigation li.tab1{
+        width: 25%;
+    margin-top:10px;
+}
+#headNavigation li.tab1 a{
+        font-size: 12px;
+        line-height: 15px;
+        position: relative;
+}
+#headNavigation li.tab1:nth-of-type(5){
+        display:none;
+}
+
+/*ナビゲーショントグル*/
+.toggleNav{
+  display: none;
+  width: 100%;
+  position: absolute;
+  height: 0px; /*heightはjs制御*/
+  top: 39px; left:0;
+  z-index: 110;
+         background: rgba(0,0,0,0);
+  box-shadow:0px 0px 0px 0px #ccc;
+  -moz-box-shadow:0px 0px 0px 0px #ccc;
+  -webkit-box-shadow:0px 0px 0px 0px #ccc;
+}
+.toggleNav:hover{overflow: visible !important;}
+#headNavigation ul.tab{
+        position: relative;
+}
+.tabmenu .border:after{
+  content:none;
+}
+.tabmenu li.tab1{
+  position: static;
+  border-right:1px solid #000;
+}
+.tabmenu li.tab1:nth-child(4){
+  border-right:none;
+}
+.tabmenu li.tab1 a{font-size:14px;}
+.tabmenu ul:after{
+    display: block;
+    content: "";
+    clear: both;
+}
+.tabmenu li.tab2{
+  width: 100%;
+  height:auto;
+  text-align: left;
+  line-height:1;
+  font-size: 18px;
+  border-bottom: 1px dotted #ddd;
+  position: relative;
+  background: rgba(255,255,255,1);
+}
+.tabmenu li.tab2 a{
+  display: block;
+  position: relative;
+  padding: 5px 15px;
+  font-size: 14px !important;
+  line-height: 40px !important;
+    font-weight: bold;
+}
+#headNavigation li.tab2 a:after{display: none;}
+.tabmenu li.tab2 a i{
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  margin-top:-7px;
+}
+
+.h_spnavi{
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  top: 0px; left: 0;
+  background: rgba(220,220,220,0.9);
+  z-index: 150;
+  color: #444;
+  display: none;
+        overflow: auto;
+}
+#spNaviWrap{
+  position: absolute;
+  width: 100%;
+  height: 1550px;
+  top: 0px; left: -100%;
+  background: rgba(225,225,225,1);
+  z-index:  200;
+  padding: 30px 10px 0;
+        overflow: scroll;
+}
+
+/***********************************
+  ログイン情報
+***********************************/
+.h_login .sysHeadline,
+.h_search .sysHeadline,
+.OS_h_search .sysHeadline{
+  text-align: center;
+  font-size: 18px;
+    margin-botom: 10px;
+}
+.h_login .sysContent{text-align: center;}
+.h_login .sysFormItem{margin-bottom: 10px;}
+.h_login .sysFormLabel{
+  display: block;
+  font-size: 12px;
+  height: 20px;
+  text-align: left;
+  margin-bottom: 3px;
+}
+.h_login .sysLoginButton{
+  width: 100%;
+  margin: 10px 0%;
+  border-radius:5px;
+  background:#000;
+  font-size: 15px;
+  height: 35px;
+  line-height: 10px;
+}
+.h_login li{
+  border:1px solid #444;
+  margin-bottom: 10px;
+  font-size: 15px;
+  height: 35px;
+  line-height: 32px;
+  text-align: center;
+  border-radius:5px;
+}
+.h_login li a{
+  font-size: 12px;
+  padding: 0px 5px 5px 0px;
+}
+
+/***********************************
+  ナビゲーションメニュー
+***********************************/
+#closeMenu{
+  position: absolute;
+  top: 15px; left: 15px;
+  font-size: 15px;
+}
+#closeMenu span{
+        font-size: 12px;
+        margin: 0 10px;
+        display: inline-block;
+    cursor:pointer;
+}
+#closeMenu2{
+        text-align: center;
+        margin: 20px 0;
+        border: 1px solid #444;
+        height: 40px;
+        line-height: 40px;
+        font-size: 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+#closeMenu2 span{
+        display: inline-block;
+        margin: 0 10px;
+}
+#spNavMenu .navTitle{
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+#spNavMenu{margin: 30px 0 0;}
+#spNavMenu .spMenuList{
+  height: auto;
+  line-height: 40px;
+  font-size: 15px;
+  position: relative;
+  border-bottom: 1px solid #aaa;
+}
+#spNavMenu .spMenuList a{
+        display: block;
+  padding-left: 15px;
+}
+#spNavMenu .spToggleNav{
+  /*height: 270px;*/
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+#spNavMenu .spToggleNav li{
+  height: 45px;
+  line-height: 45px;
+  font-size: 12px;
+  border-bottom: 1px dotted #aaa;
+}
+#spNavMenu .spToggleNav li{padding-left: 20px;}
+#spNavMenu .spToggleNav li:first-child{border-top: 1px solid #aaa}
+#spNavMenu .spToggleNav li:last-child{border-bottom: 0;}
+
+/***********************************
+  フッター
+***********************************/
+.sp_footer,
+.footer,
+.OS_footer{
+  margin: 30px 0 0;
+  background: #fff;
+  letter-spacing: 2px;
+}
+.sp_footer .f_navi_all,
+.footer .f_navi_all,
+.OS_footer .f_navi_all{
+  width: 95%;
+  margin: 0 auto;
+  padding: 10px 2.5% 0;
+}
+.sp_footer .f_navi h3,
+.footer .f_navi h3,
+.OS_footer .f_navi h3{
+  width: 100%;
+  height: 25px;
+  background: #424242;
+  color: #fff;
+  margin: 10px 0;
+  font-size: 12px;
+  line-height: 25px;
+  border-radius: 10px;
+}
+.sp_footer .f_navi ul,
+.footer .f_navi ul,
+.OS_footer .f_navi ul{
+  width: 100%;
+  text-align: left;
+  margin: 0 auto;
+}
+.sp_footer .f_navi li,
+.footer .f_navi li,
+.OS_footer .f_navi li{
+  display: inline-block;
+  height: 25px;
+  padding: 0 3px;
+  margin: 10px 0px 0;
+  font-size: 15px;
+  position: relative;
+  border-right: 1px solid #aaa;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+.sp_footer .f_navi li i,
+.footer .f_navi li i,
+.OS_footer .f_navi li i{
+  position: absolute;
+  font-size: 20px;
+  line-height: 23px;
+  right: 10px; top: 0;
+}
+.sp_footer .f_navi li.sp_title,
+.footer .f_navi li.sp_title,
+.OS_footer .f_navi li.sp_title{
+  width: 100%;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.sp_footer .f_navi li.sp_title h5,
+.footer .f_navi li.sp_title h5,
+.OS_footer .f_navi li.sp_title h5{
+  position: relative;
+  text-align: center;
+  background: #fff;
+}
+.sp_footer .f_navi li.sp_title h5 span,
+.footer .f_navi li.sp_title h5 span,
+.OS_footer .f_navi li.sp_title h5 span {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  margin: 0 2.5em;
+  padding: 0 1em;
+  background-color: #fff;
+  text-align: left;
+}
+.sp_footer .f_navi li.sp_title h5::before,
+.footer .f_navi li.sp_title h5::before,
+.OS_footer .f_navi li.sp_title h5::before {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  content: '';
+  display: block;
+  width: 100%;
+  height: 1px;
+  background-color: #222222;
+}
+.sp_footer .f_navi li.sp_3column,
+.footer .f_navi li.sp_3column,
+.OS_footer .f_navi li.sp_3column{
+  width: 32%;
+  margin-bottom: 5px;
+}
+.sp_footer .f_navi li.sp_2column,
+.footer .f_navi li.sp_2column,
+.OS_footer .f_navi li.sp_2column{
+  width: 49%;
+  margin-bottom: 5px;
+}
+.sp_footer .f_navi li:after,
+.footer .f_navi li:after,
+.OS_footer .f_navi li:after{width: 0;}
+
+.sp_footer .f_navi .b_none, .sp_footer .f_navi .spb_none,
+.footer .f_navi .b_none, .footer .f_navi .spb_none,
+.OS_footer .f_navi .b_none, .OS_footer .f_navi .spb_none{border-right: 0px;}
+
+.sp_footer .f_gnav_all,
+.footer .f_gnav_all,
+.OS_footer .f_gnav_all{
+  background: #c3c3c3;
+  padding: 0px 0 0px;
+  letter-spacing: 2px;
+  text-align: left;
+}
+
+.sp_footer .f_gnav ul:after,
+.footer .f_gnav ul:after,
+.OS_footer .f_gnav ul:after{
+  display: block;
+  content: "";
+  clear: both;
+}
+
+.sp_footer .f_gnav,
+.footer .f_gnav,
+.OS_footer .f_gnav{
+  width:100%;
+  border-top: 1px solid #444;
+  margin-bottom: 0;
+  overflow: hidden;
+}
+
+.sp_footer .f_gnav li,
+.footer .f_gnav li,
+.OS_footer .f_gnav li{
+  width: 50%;
+  float: left;
+  display: block;
+  height: 45px;
+  line-height: 45px;
+  padding: 0px 0px 0 15px;
+  font-size: 12px;
+  position: relative;
+  border-bottom: 1px solid #444;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.sp_footer .f_gnav li i,
+.footer .f_gnav li i,
+.OS_footer .f_gnav li i{
+  position: absolute;
+  font-size: 20px;
+  line-height: 30px;
+  right: 10px;
+  top: 6px;
+}
+
+.sp_footer .f_gnav li:nth-child(even),
+.footer .f_gnav li:nth-child(even),
+.OS_footer .f_gnav li:nth-child(even){
+  border-left: 1px solid #444;
+}
+
+.sp_footer .f_gnav li:last-child,
+.footer .f_gnav li:last-child,
+.OS_footer .f_gnav li:last-child{
+  width:100%;
+}
+
+.sp_footer .f_gnav li a,
+.footer .f_gnav li a,
+.OS_footer .f_gnav li a{display: block;}
+
+.sp_footer .f_gnav .sp_wide,
+.footer .f_gnav .sp_wide,
+.OS_footer .f_gnav .sp_wide{
+  width: 100%;
+  height: 38px;
+  border-bottom: 0px;
+}
+
+.sp_footer .f_gnav li:after,
+.footer .f_gnav li:after,
+.OS_footer .f_gnav li:after{width: 0px;}
+
+.sp_footer .f_gnav,
+.footer .f_gnav,
+.OS_footer .f_gnav{margin-bottom: 5px;}
+
+.sp_footer .f_copy,
+.footer .f_copy,
+.OS_footer .f_copy{
+  padding: 10px 5px;
+  font-size: 10px;
+}
+
+@media screen and (max-width:320px) {
+  .footer .telephone .telephone02 a {
+      font-size: 27px;
+  }
+  .footer .f_gnav:nth-of-type(2) li:nth-child(3) a{
+    font-size: 10px;
+  }
+  .OS_footer .telephone .telephone02 a {
+      font-size: 27px;
+  }
+  .OS_footer .f_gnav:nth-of-type(2) li:nth-child(3) a{
+    font-size: 10px;
+  }
+  .sp_footer .telephone .telephone02 a {
+      font-size: 27px;
+  }
+  .sp_footer .f_gnav:nth-of-type(2) li:nth-child(3) a{
+    font-size: 10px;
+  }
+}
+
+/***********************************
+  サイド
+***********************************/
+.side_search{
+  width:95%;
+  margin:0 auto 30px;
+}
+.side_navi_item,
+.side_navi{
+  width:95%;
+  margin:0 auto;
+}
+.side_navi ul li.sysText a{
+  padding:10px 5px !important;
+}
+.side_navi_item .sysHeadline,
+.side_navi_item .sysContent{
+  width:100% !important;
+  margin:0 auto !important;
+}
+.side_navi_1{
+  border-top:1px solid #000;
+}
+
+/***********************************
+  共通パーツ
+***********************************/
+.sysTitle{
+  width: 100%;
+  margin: 30px auto!important;
+  position: relative;
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: auto;
+}
+.sysTitle b{
+  display: block;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 5px;
+}
+.sysTitle span {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  margin: 0 2.5em;
+  padding: 0 10px 0 20px;
+  background-color: #fff;
+  text-align: center;
+  font-weight: bold;
+}
+.sysTitle::before {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  content: '';
+  display: block;
+  width: 100%;
+  height: 1px;
+  background-color: #222222;
+}
+.sysHeadline{
+  width: 95%;
+  margin: 30px auto!important;
+  position: static;
+  font-size: 20px;
+  letter-spacing: 3px;
+}
+.sysHeadline b{
+  width: 100%;
+  display: block;
+  font-size: 10px;
+  text-align: center;
+  border-top: 1px solid #222222;
+  padding: 0 80px;
+  margin-top: 3px;
+  padding-top: 5px;
+}
+.sysTitle span, .sysHeadline span{
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  text-align: center;
+}
+.sysTitle::before, .sysHeadline::before {height: 0px;}
+.contentsWrap{
+  width: 90%;
+  margin: 0 auto;
+}
+
+/***********************************
+  特商法テーブルレイアウト
+***********************************/  
+.p-law .sysTitle{width: 90%;}
+#main_tradelaw, .main_tradelaw{
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto 30px;
+  border: 0px solid #ddd;
+}
+#main_tradelaw dl , .main_tradelaw d{
+  width: 100%;
+  background: #ededed;
+  border-bottom: 0px dotted #bfbfbf;
+  overflow: hidden;
+}
+#main_tradelaw dl:after, .main_tradelaw dl:after{
+  display: block;
+  content: "";
+  clear: both;
+}
+#main_tradelaw dt, .main_tradelaw dt{
+  width: 100%;
+  padding: 15px 0 15px 20px;
+  float: none;
+  clear: both;
+  font-weight: bolder;
+}
+#main_tradelaw dd, .main_tradelaw dd{
+  margin-left: 0px;
+  padding: 15px;
+  background: #fff;
+}
+.shipFee{
+  max-width: 1100px;
+  margin: 20px auto
+}
+.shipFee .tableTitle{
+  text-align: center;
+  font-size: 12px;
+}
+table.shipFeeTable {
+  width: 100%;
+  margin: 0%;
+    border-collapse: collapse;
+  margin-bottom: 30px;
+    text-align: left;
+    line-height: 1.5;
+}
+.spThead{display: block;}
+.pcThead{display: none;}
+table.shipFeeTable thead th {
+  font-size: 12px;
+    padding: 10px;
+    font-weight: bold;
+    vertical-align: top;
+    color: #fff;
+  text-align: left;
+}
+table.shipFeeTable tbody th {
+  font-size: 12px;
+  display: block;
+  width: 100%;
+  border: 0px solid #ddd;
+  white-space: normal;
+}
+table.shipFeeTable tbody .sum{
+  position: relative;
+  padding: 25px 10px;
+  text-align: center;
+}
+table.shipFeeTable tbody .sum i{
+  position: absolute;
+  color: #888;
+  font-size: 35px;
+  left: 0;
+  right: 0px;
+  margin: auto;
+  bottom: -20px;
+  z-index: 20;
+}
+table.shipFeeTable td {
+  display: block;
+    width: 100%;
+    vertical-align: top;
+  border: 0px;
+}
+table.shipFeeTable b{
+  color: #D42E30;
+  display: inline-block;
+  padding: 0 3px;
+  font-size: 1.2em;
+}
+
+/***********************************
+  2カラムレイアウト
+***********************************/
+.col2Style h2.pattern03{
+  height: 35px;
+  line-height: 35px;
+  font-size: 18px;
+  padding: 0 0px 3px 10px;
+  margin: 0 0 15px;
+  border-bottom: 1px solid #6843ac;
+}
+.col2Style .txtBlock li{margin: 10px 0;}
+.col2Style .imgWrap img{
+  width: 80%;
+  margin: 0px 10%;
+}
+.col2Style .floatWrap img{
+  width: 80%;
+        margin: 0px 10%;
+  float: none;
+}
+.col2Style .floatWrap .txt{
+  padding-top: 5px;
+  margin-left: 0px
+}
+.col2Style .floatImg .imgWrap{
+  width: 100%;
+  float: none;
+}
+.col2Style .floatImg .imgWrap img{
+  width: 80%;
+  margin: 20px 10%;
+}
+
+/***********************************
+  お買物ガイド
+***********************************/
+.indexList li{
+  padding: 3px 5px;
+  font-size: 12px;
+}
+.guideBlock{
+        padding-top: 0;
+        maergin-top: 30px;
+}
+
+/***********************************
+  ご利用ガイド
+***********************************/
+.f_guide,
+.OS_f_guide{margin-top: 30px;}
+.f_guide .sysContent,
+.OS_f_guide .sysContent{
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+.f_guide .Title,
+.OS_f_guide .Title{
+  font-size: 20px;
+  text-align: center; 
+  padding: 20px 0 0px;
+}
+.f_guide .guideBlock,
+.OS_f_guide .guideBlock{
+  width: 95%;
+  margin: 50px 2.5%;
+  display: block;
+  padding: 30px 0px 5px;
+  border: 1px solid #424242;
+  border-radius: 10px;
+  position: relative;
+}
+.f_guide .guide01,
+.OS_f_guide .guide01{padding-right: 0px;}
+.f_guide .guide02,
+.OS_f_guide .guide02{padding-left: 0px;}
+.f_guide .guideTitle,
+.OS_f_guide .guideTitle{
+  width: 200px;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 10px;
+  position: absolute;
+  top: -15px; left:0; right: 0;
+  background: #fff;
+  font-size: 15px;
+}
+.f_guide p,
+.OS_f_guide p{
+  font-size: 15px;
+  line-height: 20px;
+  margin: 5px 0  !important;
+  text-align: left;
+        padding: 0 10px 0 15px;
+}
+.f_guide img,
+.OS_f_guide img{width: 100%;}
+.f_guide .mt,
+.OS_f_guide .mt{margin-top: 10px;}
+.f_guide .smaller,
+.OS_f_guide .smaller{font-size: 12px;}
+.f_guide a.f_guide_btn
+.OS_f_guide a.OS_f_guide_btn{
+  margin: 20px auto;
+  float: none;
+}
+.f_guide .freedial,
+.OS_f_guide .freedial{
+  font-size:20px;
+}
+
+
+/* カート内商品数表示*/
+button.itemCount2{
+        display: none;
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  background: rgba(207,15,42,0.9);
+  border:none;
+  width: 18px;
+  height: 18px;
+  border-radius: 10px;
+  text-align: center;
+  line-height: 15px;
+  font-size: 10px;
+  color: #fff;
+  font-weight: bold;
+}
+/*商品購入ステップ*/
+.steps ul{width: 350px;}
+.steps li{
+  float: left;
+  padding: 0 6px;
+  height: 150px;
+}
+.steps li a{height: 150px !important;}
+.steps li img{height: 150px;}
+@media screen and (max-width: 350px){
+/*商品購入ステップ*/
+.steps ul{width: 275px;}
+.steps li{
+  float: left;
+  padding: 0 2px;
+  height: 100px;
+}
+.steps li a{height: 100px !important;}
+.steps li img{height: 100px;}
+}
+/* 決済ページ*/
+#sysPayment #sysWrap,
+#sysConfirm #sysWrap,
+#sysThanks #sysWrap,
+#sysCartError #sysMain{
+         width: 95% !important;
+        margin-left: 2.5%;
+}
+#sysBillingAddress form{
+        width: 95%;
+        padding: 30px 20px;
+        margin: 0 auto;
+}
+#sysPayment #sysMain .sysFormLabel{line-height: 10px;}
+#sysDestination #sysMain{
+           width: 95%;
+            border: 1px solid #aaa;
+            padding: 20px 20px !important;
+            margin: 30px auto;
+}
+
+/***********************************
+  マイページ
+***********************************/
+.sysMypage .sysMypageNav form{width: 100% !important;}
+
+/***********************************
+  新規会員登録
+***********************************/
+#sysMemberRegisterIndex .sysNextSubmit{
+        width: 100%;
+         float: none;
+         margin-right: 0%;
+         border-radius: 5px;
+         height: 50px; 
+         font-size: 15px;
+}
+#sysMemberRegisterIndex .sysButton[type="submit"]{
+         width: 100%;
+         float: none;
+        margin-right: 0%;
+        border-radius: 5px;
+        height: 50px;
+        font-size: 15px;
+        margin-top: 0px;
+}
+#sysMypageLogin .sysLoginButton{
+        width: 100%;
+        float:none;
+        margin-right: 0%;
+}
+#sysMypageLogin .sysButton{
+        width: 100%;
+        margin-left: 0%;
+        margin-top: 0px;
+}
+
+/***********************************
+  カートページ
+***********************************/
+/*ドメイン*/
+.sysAcceptDomainArea .sysAcceptDomain a{
+  padding:0;
+  font-size:10px;
+}
+
+/***********************************
+  ボタンデザイン
+***********************************/
+.common_btn{
+  margin: 20px auto 30px;
+}
+
+/***********************************
+  TOPページ
+***********************************/
+/*.トップスライダー*/
+#slideShow{height: 130px;}
+.top_slider{
+  padding-top:0;
+  margin:76px auto 0;
+}
+.owl-dots .owl-dot {
+  top:0;
+}
+.owl-dots .owl-dot span{width:10px;height:10px;margin:5px 7px;}
+
+.owl-nav [class*=owl-] {
+  margin-top: -25px;
+  width: 15px !important;
+  height: 28px !important;
+}
+.owl-nav .owl-prev{
+  left:20%;
+  background: url(https://www.kohgen.com/img/common/controls.png) no-repeat 0 0;
+  background-size:30px !important;
+}
+.owl-nav .owl-next{
+  right:20%;
+  background: url(https://www.kohgen.com/img/common/controls.png) no-repeat -15px 0;
+  background-size:30px !important;
+}
+.owl-nav .owl-prev:hover {
+  background-position: 0 0;
+}
+.owl-nav .owl-next:hover {
+  background-position: -15px 0;
+}
+
+/*新着アイテム*/
+.top_newarrival li{
+  width: 30% !important;
+  margin: 0 1.5% 30px !important;
+  padding:0 !important;
+}
+.top_newarrival li .sysItemName{
+  padding-top:0;
+}
+.top_newarrival li .sysItemPrice{
+  font-size:12px;
+}
+
+/*特集一覧、読み物、香源よりお客様へ*/
+.top_features, .top_blog, .top_service, .top_recommended, .top_aboutshop{
+  overflow:hidden;
+}
+.top_recommend_item ul{
+  font-size:0;
+  text-align:left;
+}
+.top_features li, .top_blog li, .top_service li, .top_recommended li{
+  width: 46%;
+  margin: 2%;
+}
+.top_aboutshop li{
+  width: 96%;
+  margin: 2%;
+}
+.top_features li:nth-child(1),
+.top_features li:nth-child(2),
+.top_blog li:nth-child(1),
+.top_blog li:nth-child(2)/*,
+.top_aboutshop li:nth-child(1),
+.top_aboutshop li:nth-child(2),
+.top_aboutshop li:nth-child(3)*/{
+  position:relative;
+  z-index:10;
+  width:96%;
+}
+.top_features li:nth-child(1) p,
+.top_features li:nth-child(2) p,
+.top_blog li:nth-child(1) p,
+.top_blog li:nth-child(2) p/*,
+.top_aboutshop li:nth-child(1) p,
+.top_aboutshop li:nth-child(2) p,
+.top_aboutshop li:nth-child(3) p*/{
+  position:absolute;
+  left:0;
+  bottom:0;
+  z-index:15;
+  margin:0;
+  padding:10px;
+  background: rgba(255, 255, 255, 0.8) none repeat scroll 0 0;
+}
+
+/*カテゴリ一覧*/
+.top_category{
+  overflow:hidden;
+}
+.top_category li{
+  width: 30%;
+  margin: 1.66666666666667%;
+}
+
+/*おすすめ商品、ランキング*/
+.top_ranking_item li{
+  width: 30% !important;
+  margin: 0 1.5% 30px !important;
+  padding:0 !important;
+}
+.top_recommend_item li .sysItemName,
+.top_ranking_item li .sysItemName{
+  padding-top:0;
+}
+.top_recommend_item li .sysItemPrice,
+.top_ranking_item li .sysItemPrice{
+  font-size:12px;
+}
+.top_recommend_item li .sysCartButton,
+.top_ranking_item li .sysCartButton{
+  width:100%;
+  font-size:10px;
+  letter-spacing:-1px;
+}
+
+/*おすすめ商品*/
+.top_recommend_item li{
+  padding:5px !important;
+}
+
+/*お知らせ*/
+.info_list .info_list_col {
+  display: block;
+  width: 100%;
+}
+.info_list .info_list_cell {
+  display: block;
+  padding: 3px 5px 15px;
+}
+
+.info_list .info_list_cell.f_bold {
+  width: 100%;
+  padding: 15px 5px 3px;
+}
+
+/***********************************
+  ワンページカート
+***********************************/
+/*情報入力ページ調整*/
+.sysOpcBody .header_wrap {
+  border-bottom: none;
+}
+.sysOpcBody img {
+  max-width: 100%;
+}
+.sysOpcBody div#sysWrap {
+  margin: 20px auto 0;
+}
+.sysCart #sysMain,
+.sysOpcBody #sysMain{
+  border: none;
+}
+.sysOpcBody div#sysMain {
+  padding: 0 3%;
+  margin-bottom: 0;
+}
+.opcCommonInputSelect,
+.opcCommonButton {
+  width: 49% !important;
+}
+.opcConfirm_inputStatus,
+.opcConfirm_inputStatus_disable,
+.opcConfirm_order,
+.opcConfirm_order_disable {
+  width: 94% !important;
+}
+.opcConfirm_inputStatus {
+  margin-bottom: .5em;
+}
+.opcItem_increaseNumButton_edit,
+.opcItem_decreaseNumButton_edit {
+  width: 40px !important;
+}
+.opcCommonButtonGroup {
+  margin-top: 1em;
+}
+.opcBillingAddress_genderMaleAndLabelGroup_edit,
+.opcBillingAddress_genderFemaleAndLabelGroup_edit {
+  width: 30% !important;
+}
+.opcBillingAddress_prefState_edit {
+  margin: 5px 0;
+  width: 100% !important;
+}
+.opcBillingAddress .opcCommonReferenceLabel {
+  width: 70px;
+  display: inline-block;
+  position: relative;
+}
+.opcBillingAddress .opcCommonReferenceLabel::after {
+  position: absolute;
+  right: 0;
+}
+.opcDeliveryMethod .opcCommonReferenceLabel {
+  width: 123px;
+  display: inline-block;
+  position: relative;
+}
+.opcDeliveryMethod .opcCommonReferenceLabel::after {
+  position: absolute;
+  right: 0;
+}
+.opcBillingAddress_addressGroup {
+  width: calc(100% - 80px) !important;
+}
+.opcRemarks_remark_edit {
+  width: 100% !important;
+}
+.opcDeliveryAddressEditDialog_directChangeButtonAndLabelGroup .opcCommonButton {
+  margin: 0 0 .5em !important;
+  width: 100% !important;
+}
+.opcOrderSummary_totalPriceLabel {
+  font-size: 14px !important;
+}
+/*完了ページ調整*/
+#sysThanks #sysMain {
+  width: 100% !important;
+  padding: 0 !important;
+}
+
+/* 2カラム */
+.col2, .col3, .col4, .col5, .col7, .col1_2, .col2_1 { width: 100%; margin: 0; }
+
+.col2 .col, .col3 .col.col_100, .col1_2_1 .colC, .col3 .col.w100 {
+  width: 100%;
+  margin: 0 0 2%;
+}
+.col1_2 .colL.w100, .col2_1 .colR.w100 { width: 100%; margin: 0; }
+.col1_2 .colR.w100, .col2_1 .colL.w100 { width: 100%; margin: 0; }
+.col1_2_1 .colC .colC_in { margin: 0; }
+
+
+/* 2カラム変形 */
+.col1_2 .colL, .col2_1 .colR { width: 20%; margin: 2% }
+.col1_2 .colR, .col2_1 .colL { width: 72%; margin: 2% }
+
+
+/* 5カラム */
+.col3 .col, .col4 .col, .col2 .col .col2 .col, .col1_2_1 .colL, .col1_2_1 .colR {
+  width: 46%;
+  margin: 2%;
+}
+
+/* 2カラムの中の2カラム */
+.col2 .col .col2 .col.w100 { width: 100%; margin: 0; }
+
+/* 5カラム */
+.col5 .col, .col7 .col, .col3_sp .col {
+  width: 30%;
+  margin: 1.66666666666667%;
+}
+
+/* ページ内アンカーナビ */
+.navigation1 li,.navigation2 li,.navigation3 li,.navigation4 li{
+    margin-right:10px;
+    margin-bottom: 18px;
+}
+
+/* 3カラムメーカー一覧 */
+.makerlist > li:nth-child(2n+1) {
+    clear: both;
+}
+.makerlist li {
+    width: 46%;
+    margin: 2%;
+}
+
+/* カテゴリページタイトル設定 */
+.sysCategoryDescription h1 {
+  font-size: 150%;
+}
+.sysCategoryDescription h2 {
+  font-size: 130%;
+}
+.sysCategoryDescription h3 {
+  font-size: 120%;
+}
+.sysCategoryDescription h4 {
+  font-size: 110%;
+}
+
+/* ●●％OFF・おすすめアイコン */
+.incense20-areaUnit_Icon{
+  width: 30%;
+  top: 70;
+}
+/* カテゴリページ キャッチ文言 */
+.catch_area .left, .catch_area .right {
+  clear: both;
+  width: auto;
+}
+.catch_area .left img, .catch_area .right img {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+}
+/* カテゴリーページh1 */
+#category_page .txt_i {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin: 0 0 20px;
+    padding: 0;
+    color: #000;
+    font-size: 16px;
+    text-shadow: none;
+}
+/* 宗派別 */
+.boxin_item_wrap {
+    padding: 0px;
+}
+.boxin_item {
+    width: 46%;
+    float: left;
+    margin: 2%;
+}
+.sect_td{
+  clear:both;
+  display:block;
+  width:100%;
+  margin-right: 0;
+}
+
+/* スマホ回遊リンク（商品詳細ページ） */
+.dt_link {
+  margin: 0;
+  padding: 0 1%;
+}
+.dt_link  h2 {
+  padding: 10px 0;
+  background: #F0F0F0;
+}
+.dt_link h3 {
+  margin: 0 0 10px;
+  padding: 0 0 5px;
+  border-bottom: 1px #000 solid;
+  text-align: center;
+  font-size: 140%;
+}
+.dt_link ul {
+  margin: 0;
+  font-size: 0;
+}
+.dt_link ul li {
+  display: inline-block;
+  width: 46%;
+  margin: 2%;
+  text-align: center;
+  font-size: 16px;
+}
+.dt_link ul li a {
+  display: block;
+  margin: 0;
+  padding: 6px 0;
+  background: #F0F0F0;
+  border: 1px #CCC solid;
+  border-radius: 5px;
+}
+.dt_link .dt_link_btn {
+  margin: 2%;
+  text-align: center;
+  font-size: 16px;
+}
+.dt_link .dt_link_btn a {
+  display: block;
+  margin: 0;
+  padding: 6px 0;
+  background: #F0F0F0;
+  border: 1px #CCC solid;
+  border-radius: 5px;
+}
+
+/* トップお香20種 */
+.home-Beginner_Items{
+  margin-left: 0;
+  margin-right: 0;
+  margin-bottom: 0;
+}
+
+.home-Beginner_Items > .home-Beginner_Item{
+  width: 100%;
+  margin-left:0;
+  margin-right:0;
+}
+
+
+/* カテゴリページ メニュー */
+
+.cp_mh{background-color: #ffe5e4; padding:10px; font-size:90%;  min-height:40px; text-align: center; }
+.pa10{padding:10px;}
+.cp_md{background-color: #c5c56a; padding:10px; font-size:90%;  min-height:40px; text-align: center; }
+.cp_md1{background-color: #f3f3f2; padding:10px; font-size:90%;  min-height:40px; text-align: center; }
+
+/*検索窓*/
+.search_bx .sysItemSearchFormWord {
+  float: left;
+  width: 50%;
+}
+
+/*
+  共通（20250926ivix追加）
+************************************************/
+.flex {
+    display: flex;
+    display: -webkit-flex;
+    justify-content: space-between;
+}
+
+/*
+  ヘッダー（20250926ivix追加）
+************************************************/
+.common_header_pc header, .common_under_header_pc header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 101;
+    width: 100%;
+    box-shadow: 0 0 10px 0 rgba(113, 113, 113, 0.6);
+    background: #fff;
+}
+
+/* ロゴメニュー_ivix */
+.logo_menu {
+    position: relative;
+    height: 70px;
+}
+.logo_menu .header_logo {
+    position: absolute;
+    width: 70px;
+    top: 18px;
+    left: 5px;
+}
+.logo_menu .menu_wrap {
+    width: 100%;
+}
+.logo_menu .menu_wrap .h1_catchcopy, .logo_menu .menu_wrap .h2_catchcopy {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #F4F4F4;
+    padding: 0.1rem;
+    letter-spacing: 0.1rem;
+    text-align: center;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.logo_menu .action_menu {
+    justify-content: flex-end;
+    height: 55px;
+}
+.logo_menu .action_menu ul {
+    display: none;
+}
+.common_header_search_pc .sysItemSearchForm {
+    position: inherit;
+    margin: 0;
+    display: flex;
+    display: -webkit-flex;
+}
+.common_header_search_pc .sysItemSearchForm input[type="search"] {
+    height: 40px;
+    padding: 0 !important;
+    border: 0;
+    border-bottom: 1px solid #707070;
+    border-radius: 0;
+    font-size: 1.4rem;
+}
+.common_header_search_pc input[type=submit] {
+    position: inherit;
+    padding: 0 !important;
+    margin: 0;
+    width: inherit;
+    height: inherit;
+    background-color: inherit;
+    border-radius: 0;
+    border: 0;
+    color: #000;
+    background: url(https://www.kohgen.com/img/common/icon_keyword_search.svg) no-repeat;
+    background-position: center;
+    background-size: 20px;
+    text-indent: -999px;
+    width: 30px;
+    cursor: pointer;
+}
+.action_menu .keyword_search {
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+}
+.logo_menu .action_menu .inquiry a {
+    background-color: #DC7156;
+    height: 55px;
+    width: 55px;
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo_menu .action_menu .inquiry a img {
+    width: 25px;
+}
+.logo_menu .action_menu .en a {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #585858;
+    height: 55px;
+    display: block;
+    width: 55px;
+    color: #fff;
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*
+  フッター（20250926ivix追加）
+************************************************/
+/* ハンバーガーボタン_ivix */
+.iv_hamburger {
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    cursor: pointer;
+    pointer-events: auto;
+    text-align: center;
+    align-items: center;
+}
+.iv_hamburger_wrapper {
+    height: 28px;
+    display: inline-block;
+}
+.js_hamburgerOpen .iv_hamburger {
+    background: inherit;
+}
+.iv_hamburger_text {
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    font-family: "游ゴシック Medium", YuGothic, "Yu Gothic", "ヒラギノ角ゴ Pro", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, sans-serif;
+}
+.js_hamburgerOpen .iv_hamburger_text.iv_hamburger_text__menu {
+    display: none;
+}
+.iv_hamburger_text.iv_hamburger_text__close {
+    display: none;
+}
+.js_hamburgerOpen .iv_hamburger_text.iv_hamburger_text__close {
+    display: block;
+}
+.iv_hamburger span.iv_hamburger_bar {
+    display: block;
+    width: 100%;
+    margin: 0 auto 7px;
+    height: 1px;
+    background: #fff;
+    -webkit-transition: all .2s ease-in-out;
+    -o-transition: all .2s ease-in-out;
+    transition: all .2s ease-in-out;
+    width: 24px;
+}
+.iv_hamburger span.iv_hamburger_bar.bottom {
+    margin-bottom: 0;
+}
+.js_hamburgerOpen .iv_hamburger span.iv_hamburger_bar.top {
+    -webkit-transform: translateY(7px) rotate(-45deg);
+    -ms-transform: translateY(7px) rotate(-45deg);
+    transform: translateY(7px) rotate(-45deg);
+    margin: 0 auto 7px;
+}
+.js_hamburgerOpen .iv_hamburger span.iv_hamburger_bar.middle {
+    opacity: 0;
+}
+.js_hamburgerOpen .iv_hamburger span.iv_hamburger_bar.bottom {
+    -webkit-transform: translateY(-9px) rotate(45deg);
+    -ms-transform: translateY(-9px) rotate(45deg);
+    transform: translateY(-9px) rotate(45deg);
+    margin: 0 auto;
+}
+.iv_hamburger strong {
+    font-size: 0.8rem;
+    font-weight: normal;
+    color: #fff;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    display: block;
+    margin-top: 2px;
+}
+.iv_hamburgerButton.iv_hamburgerButton__close {
+    top: 2%;
+    right: 2%;
+}
+.iv_hamburgerButton__close span.iv_hamburger_bar {
+    display: block;
+    width: 35px;
+    margin: 0 auto;
+    height: 4px;
+    background: #000;
+}
+.iv_hamburgerButton__close span.iv_hamburger_bar.top {
+    -webkit-transform: translateY(5px) rotate(-45deg);
+    -ms-transform: translateY(5px) rotate(-45deg);
+    transform: translateY(5px) rotate(-45deg);
+}
+.iv_hamburgerButton__close span.iv_hamburger_bar.bottom {
+    -webkit-transform: translateY(-6px) rotate(45deg);
+    -ms-transform: translateY(-6px) rotate(45deg);
+    transform: translateY(-6px) rotate(45deg);
+}
+
+/* ハンバーガーメニュー内容_ivix */
+.common_pc_header_navigation {
+    display: none;
+    position: fixed;
+    width: 100%;
+    background: rgb(255, 255, 255);
+    overflow: auto;
+    top: 0px;
+    bottom: 0px;
+    z-index: 2000;
+    padding: 5rem 0px;
+}
+.common_pc_header_navigation nav h2 {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    font-size: 2rem;
+    padding: 3rem;
+}
+.common_pc_header_navigation nav ul {
+    display: block;
+}
+.common_pc_header_navigation nav ul li > a {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.6rem;
+    padding-left: 3rem;
+    border-bottom: 1px solid #C1C1C1;
+    display: block;
+    padding: 0.6rem 2rem;
+    background-color: #fff;
+    position: relative;
+    transition: background-color 0.3s;
+}
+.common_pc_header_navigation nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.common_pc_header_navigation nav ul li:last-child {
+  border-bottom: none;
+}
+.common_pc_header_navigation nav ul li > a::after {
+    right: 20px;
+    transition: transform 0.3s;
+    content: '';
+    width: 10px;
+    height: 10px;
+    margin-top: -5px;
+    border-top: solid 1px #000;
+    border-right: solid 1px #000;
+    transform: rotate(135deg);
+    position: absolute;
+    top: 50%;
+}
+.common_pc_header_navigation nav ul li > a.open {
+    font-weight: 600;
+    color: #000;
+}
+.common_pc_header_navigation nav ul li > a.open::after {
+    transform: translateY(0%) rotate(315deg);
+}
+.common_pc_header_navigation .hover_content_inner {
+    display: block;
+}
+.common_pc_header_navigation .read_content {}
+.common_pc_header_navigation .read_content h2 {
+    text-align: left;
+    font-size: 1.6rem;
+    padding: 0;
+}
+.common_pc_header_navigation .read_content h2 span {
+    margin-left: 2rem;
+}
+.common_pc_header_navigation .read_content h2 span a {
+    font-family: sans-serif;
+    font-size: 1rem;
+    display: inline-block;
+    background-color: #EFEFEF;
+    border: 1px solid #707070;
+    padding: 0.1rem 0.8rem;
+}
+.common_pc_header_navigation .hover_content_inner .link_content li > a {
+    padding: 1rem 0;
+    font-size: 1.6rem;
+    background: inherit;
+    transition: none;
+    border-bottom: 0;
+}
+.common_pc_header_navigation .hover_content_inner .link_content li > a:before {
+    content: '';
+    border-left: 5px solid #EAEAEA;
+    padding-right: 1rem;
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color01);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color02);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color03);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color04);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color05);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color06);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color07);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color08);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color09);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color010);
+}
+.common_pc_header_navigation .hover_content_inner .link_content li > a:after {
+    content: none;
+}
+.common_pc_header_navigation .hover_content_inner figure {
+    text-align: center;
+}
+.common_pc_header_navigation .hover_content_inner figure img {
+    max-width: 200px;
+    width: 100%;
+}
+
+/* ハンバーガーメニュー内一般リンク_ivix */
+.common_pc_header_navigation .general_link ul {
+    flex-wrap: wrap;
+}
+.common_pc_header_navigation .general_link ul li {
+    width: 50%;
+    border-bottom: 1px solid #c1c1c1;
+}
+.common_pc_header_navigation .general_link ul li:nth-child(2n) {
+    border-left: 1px solid #c1c1c1;
+}
+.common_pc_header_navigation .general_link ul li a {
+    position: relative;
+    font-size: 1.4rem;
+    display: block;
+    padding: 0.6rem 1rem 0.6rem 2rem;
+    box-shadow: inset 1px -1px 10px 0px rgba(199, 199, 199, 0.3);
+}
+
+/* ハンバーガーメニュー内検索_ivix */
+.common_pc_header_navigation .footer_search {
+    margin-bottom: 5rem;
+}
+.common_pc_header_navigation .footer_search h2 {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    font-size: 2rem;
+    padding: 3rem;
+}
+.common_pc_header_navigation .sysItemSearchForm {
+    position: inherit;
+    margin: 0;
+    display: flex;
+    display: -webkit-flex;
+    justify-content: center;
+}
+.common_pc_header_navigation .sysItemSearchForm .sysItemSearchFormWord {
+    max-width: 300px;
+    width: 100%;
+}
+.common_pc_header_navigation .sysItemSearchForm input[type="search"] {
+    height: 40px;
+    padding: 0 !important;
+    border: 0;
+    border-bottom: 1px solid #707070;
+    border-radius: 0;
+    font-size: 1.4rem;
+}
+.common_pc_header_navigation input[type=submit] {
+    position: inherit;
+    padding: 0 !important;
+    margin: 0;
+    width: inherit;
+    height: inherit;
+    background-color: inherit;
+    border-radius: 0;
+    border: 0;
+    color: #000;
+    background: url(https://www.kohgen.com/img/common/icon_keyword_search.svg) no-repeat;
+    background-position: center;
+    background-size: 20px;
+    text-indent: -999px;
+    width: 30px;
+    cursor: pointer;
+}
+
+/* ハンバーガーメニュー内閉じる処理_ivix */
+.common_pc_header_navigation .hamburger_close.top p {
+    font-size: 0.8rem;
+    text-align: center;
+    height: 40px;
+    width: 40px;
+    margin-left: 1rem;
+}
+.common_pc_header_navigation .hamburger_close.bottom p {
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+    font-size: 1.6rem;
+    background-color: #000;
+    color: #fff;
+    justify-content: center;
+    padding: 0.3rem;
+    max-width: 500px;
+    width: 100%;
+}
+.common_pc_header_navigation .hamburger_close p .close_button {
+    display: block;
+    position: relative;
+    width: 20px;
+    height: 20px;
+    margin-right: 1rem;
+}
+.common_pc_header_navigation .hamburger_close.top p .close_button {
+    width: 40px;
+    height: 40px;
+}
+.common_pc_header_navigation .hamburger_close p .close_button::before, .common_pc_header_navigation .hamburger_close p .close_button::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 1px;
+    height: 20px;
+    background: #000;
+}
+.common_pc_header_navigation .hamburger_close.top p .close_button::before, .common_pc_header_navigation .hamburger_close.top p .close_button::after {
+    height: 30px;
+    background: #000;
+}
+.common_pc_header_navigation .hamburger_close.bottom p .close_button::before, .common_pc_header_navigation .hamburger_close.bottom p .close_button::after {
+    background: #fff;
+}
+.common_pc_header_navigation .hamburger_close p .close_button::before {
+    transform: translate(-50%,-50%) rotate(45deg);
+}
+.common_pc_header_navigation .hamburger_close p .close_button::after {
+    transform: translate(-50%,-50%) rotate(-45deg);
+}
+
+/* アコーディオンで展開するコンテンツ */
+.hover_content {
+    display: none; /* 最初は非表示 */
+    padding: 2rem;
+    border-top: 1px solid #eee;
+    font-size: 0.9em;
+    line-height: 1.6;
+}
+
+/* 右メニュー_ivix */
+.common_footer_sp {
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+    bottom: 0;
+}
+.common_footer_sp footer {
+    background-color: #000;
+    height: 50px;
+    align-items: center;
+    padding: 1rem;
+}
+.common_footer_sp .humberger_menu {
+    width: 16%;
+}
+.common_footer_sp .right_menu {
+    width: 83%;
+}
+.common_footer_sp .right_menu ul li {
+    text-align: center;
+}
+body[data-member-login="true"] .common_footer_sp .right_menu ul li.lock {
+    display: none;
+}
+.common_footer_sp .right_menu ul li.lock_open {
+    display: none;
+}
+body[data-member-login="true"] .common_footer_sp .right_menu ul li.lock_open {
+    display: block;
+}
+body[data-member-login="true"] .common_footer_sp .right_menu ul li.member {
+    display: none;
+}
+.common_footer_sp .right_menu ul li.cart img {
+    width: 25px;
+}
+.common_footer_sp .right_menu ul li span {
+    color: #fff;
+    font-size: 0.8rem;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    display: block;
+}
+
+/* TOPヒーロー（20250821ivix追加） */
+.top_hero {
+    padding-top: 78px;
+}
+.top_hero .sysContent {
+    position: relative;
+}
+.top_hero figure img {
+    width: 100%;
+    object-fit: cover;
+    aspect-ratio: 6 / 6;
+}
+.top_hero .h2_wrap {
+    position: absolute;
+    bottom: 3rem;
+    left: 2rem;
+}
+.top_hero .h2_wrap h2 {
+    color: #fff;
+    font-size: 1.4rem;
+    letter-spacing: 0.1em;
+    line-height: 2.6rem;
+    font-family: "Shippori Mincho", serif;
+    font-style: normal;
+}
+.top_hero .h2_wrap ul {
+    margin-top: 3rem;
+    justify-content: flex-start;
+}
+.top_hero .h2_wrap ul li {
+    margin-right: 2rem;
+}
+.top_hero .h2_wrap ul li a {
+    color: #fff;
+    font-size: 1rem;
+    background-color: var(--base01);
+    padding: 0.6rem 3rem;
+    display: inline-block;
+    position: relative;
+}
+.top_hero .h2_wrap ul li a .new_arrow {
+    background-color: #fff;
+}
+.top_hero .h2_wrap ul li a .new_arrow::before {
+    background-color: #fff;
+}
+
+/* スライダー（20250929ivix追加）*/
+#test_top .top_slider {
+    margin: 75px 0 auto;
+}
+
+/* ページTOPに戻る（20250929ivix追加） */
+.pagetop {
+    bottom: 60px;
+}
+
+#accordion {
+  /* 幅を設定することで中央寄せが可能になります。例として600pxを設定 */
+  width: 100%;
+  /* 左右のマージンを自動にすることで中央に配置 */
+  margin: 0 auto;
+}
+
+.FAQ_txt01{
+    font-size: 140%;
+    color: #000;
+    font-weight: bold; 
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align:center;
+}
+
+.FAQ_txt02{
+    font-size: 110%;
+    color: #000;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-align:center;
+}
+
+.hr1 {
+  border-top: 2px dashed #c2c2c2;
+    margin: 50px;
+}
+
+/* 香木ページのリンク */
+.button-link {
+    width: 100%; 
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    }
+
+.button-link1 {
+    margin: 0 5px;
+    padding: .20px 20px;
+    border: none;
+    border-bottom: 2px solid #e6edf3;
+    background-color: transparent;
+    color: #333;
+    font-weight: 400;
+    font-size: 110%;
+}
+
+.image-container {
+    display: flex;       
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .image-container img {
+    max-width: 150px; 
+    height: auto;
+  }
+}
+@media screen and (min-width:601px) and (max-width:1100px){
+.sysDisplayTabletNone{
+  display:none !important;
+}
+
+/* 20-0 Only Tablet
+ *----------------------------------------------------------------------*/
+#sysWrap{margin-top:90px;} 
+div#sysMain,div#sysAside{
+  width: 100% !important;
+  float: none;
+}
+.sysMypage #sysWrap,
+.sysMemberRegister #sysWrap{
+  margin: 130px auto 0;
+}
+#sysFormIndex div#sysMain,
+#sysFormConfirm div#sysMain,
+#sysFormThanks div#sysMain,
+.sysMypage div#sysMain,
+.sysMemberRegister #sysMain,
+#sysItemSearch div#sysMain{
+        width: 95% !important;
+        margin: 30px auto;
+        padding: 20px !important;
+}
+.sysCart #sysMain{
+   width: 92% !important;
+    margin: 0 auto;
+  padding: 0;
+}
+.sysFormField label{display: block;}
+
+/* 決済ページ*/
+#sysPayment #sysWrap,
+#sysConfirm #sysWrap,
+#sysThanks #sysWrap,
+#sysCartError #sysMain{
+         width: 95% !important;
+        margin-left: 2.5%;
+}
+#sysPayment #sysMain .sysFormLabel{line-height: 10px;}
+#sysBillingAddress form{
+        width: 95%;
+        padding: 30px 20px;
+        margin: 0 auto;
+}
+#sysDestination #sysMain{
+           width: 95%;
+            border: 1px solid #aaa;
+            padding: 20px 20px !important;
+            margin: 30px auto;
+}
+/*header検索ボックス*/
+.h_search,
+.OS_h_search{
+  margin-top:100px;
+}
+
+/***********************************
+  商品詳細ページ
+***********************************/
+#sysItemCategory #sysMain{padding:  30px 20px;}
+#sysItemCategory input[type=submit]{margin-top: 0px;}
+#sysItemDetail #sysMain {
+    width: 95% !important;
+}
+#sysItemDetail .sysCategoryPankuzu {
+  margin-bottom: 20px;
+}
+#sysItemDetail .sysItemName h1 {
+  font-size: 20px;
+}
+#sysItemDetail .sysItemId {
+  margin: 0 0 10px 0 !important;
+  text-align: right !important;
+}
+#sysItemDetail .sysMainImage {
+  max-width: 700px;
+  margin: 0 auto;
+}
+#sysItemDetail .sysImageList {
+  max-width: 700px;
+  margin: 0 auto 20px;
+}
+#sysItemDetail .sysImageList li {
+  display: inline-block;
+  max-width: 60px;
+  line-height: 0;
+}
+#sysItemDetail .sysReview,
+#sysItemDetail .description_left,
+#sysItemDetail .sysDescription,
+#sysItemDetail .sysForm,
+#sysItemDetail .sysRetailPrice,
+#sysItemDetail .sysImageDescription {
+  max-width: 700px;
+  margin: 0 auto 10px auto !important;
+}
+#sysItemDetail .sysForm select {
+  min-width: 350px;
+  display: inline-block;
+  float: none!important;
+}
+#sysItemDetail #sysNumber{text-align:right;}
+.sysItemPrArea span{
+        /*width: 48%;*/
+        font-size: 12px;
+}
+.sysPr span{font-size: 10px;}
+
+/***********************************
+  ヘッダー
+***********************************/
+.header_wrap{
+  position: fixed;
+  height: 120px;
+  top: 0px; left: 0; right: 0;
+  margin: auto;
+  background: #fff;
+  z-index: 120;
+}
+#sysHeader{
+  width: 100%;
+  margin: 0px auto;
+}
+.h_inner{margin: 0px 0 0;}
+.header_h1_under, .header_h1{
+  width: 100%;
+  height: 20px;
+  float: none;
+  text-align: center;
+  background: #ededed;
+}
+.header_h1_under a, .header_h1 a{
+  display: none;
+}
+.head_title{
+  font-size: 10px;
+  font-weight: bold;
+  height: 20px;
+  line-height: 20px;
+  letter-spacing: 1px;
+}
+.head_title .sp_none{ display: none; }
+.header_sp,
+.OS_header_sp{
+  width: 95%;
+  margin: 0 2.5%;
+  position: relative;
+  text-align: center;
+}
+.header_sp #navBtn,
+.OS_header_sp #navBtn{
+  position: absolute;
+  top: 10px; left: 0;
+}
+.header_sp .spCart,
+.OS_header_sp .spCart{
+  position: absolute;
+  top: 10px; right: 0;
+}
+.header_sp #navBtn img, .header_sp .spCart img,
+.OS_header_sp #navBtn img, .OS_header_sp .spCart img{
+  width: 40px;
+  height: 40px;
+}
+.header_sp .spLogo img,
+.OS_header_sp .spLogo img{
+  width: 120px;
+  margin-top: 15px;
+}
+
+/***********************************
+  カート情報
+***********************************/
+#cartInfo{display: none;}
+
+/***********************************
+  ナビゲーション
+***********************************/
+#headNavigation .pcnone{display: block;}
+#headNavigation .spnone{display: none;}
+#headNavigation li.active{background: #fff;}
+.h_navi{
+  width: 100%;
+  height: 40px;
+}
+#headNavigation li.tab1{
+        width: 25%;
+    margin-top:10px;
+}
+#headNavigation li.tab1 a{
+        font-size: 12px;
+        line-height: 15px;
+        position: relative;
+}
+#headNavigation li.tab1:nth-of-type(5){
+        display:none;
+}
+/*ナビゲーショントグル*/
+.toggleNav{
+  display: none;
+  width: 100%;
+  position: absolute;
+  height: 0px; /*heightはjs制御*/
+  top: 39px; left:0;
+  z-index: 110;
+         background: rgba(0,0,0,0);
+  box-shadow:0px 0px 0px 0px #ccc;
+  -moz-box-shadow:0px 0px 0px 0px #ccc;
+  -webkit-box-shadow:0px 0px 0px 0px #ccc;
+}
+.toggleNav:hover{overflow: visible !important;}
+#headNavigation ul.tab{
+        position: relative;
+}
+.tabmenu .border:after{
+  content:none;
+}
+.tabmenu li.tab1{
+  position: static;
+  border-right:1px solid #000;
+}
+.tabmenu li.tab1:nth-child(4){
+  border-right:none;
+}
+.tabmenu li.tab1{position: static;}
+.tabmenu li.tab1 a{font-size:14px;}
+.tabmenu ul:after{
+    display: block;
+    content: "";
+    clear: both;
+}
+.tabmenu li.tab2{
+  width: 100%;
+  height:auto;
+  text-align: left;
+  line-height:1;
+  font-size: 18px;
+  border-bottom: 1px dotted #ddd;
+  position: relative;
+  background: rgba(255,255,255,1);
+}
+.tabmenu li.tab2 a{
+  display: block;
+  position: relative;
+  padding: 5px 15px;
+  font-size: 14px !important;
+  line-height: 40px !important;
+    font-weight: bold;
+}
+#headNavigation li.tab2 a:after{display: none;}
+.tabmenu li.tab2 a i{
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  margin-top:-7px;
+}
+
+.h_spnavi{
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  top: 0px; left: 0;
+  background: rgba(220,220,220,0.9);
+  z-index: 150;
+  color: #444;
+  display:none;
+    overflow: auto;
+}
+#spNaviWrap{
+  position: absolute;
+  width: 100%;
+  height: 1400px;
+  top: 0px; left: -100%;
+  background: rgba(225,225,225,1);
+  z-index:  200;
+  padding: 80px 10px 50px;
+       overflow: scroll;
+}
+/***********************************
+  ログイン情報
+***********************************/
+.h_login{
+        max-width: 700px;
+        width: 90%;
+        margin: 0 auto;
+}
+.h_login .sysHeadline{
+  text-align: center;
+  font-size: 25px;
+    margin-botom: 10px;
+}
+.h_login .sysContent{text-align: center;}
+.h_login .sysFormItem{margin-bottom: 10px;}
+.h_login .sysFormLabel{
+  display: block;
+  font-size: 15px;
+  height: 25px;
+  text-align: left;
+  margin-bottom: 0px;
+}
+.h_login .sysLoginButton{
+  width: 100%;
+  margin: 15px 0%;
+  border-radius: 0;
+  border:1px solid #444;
+  font-size: 15px;
+  height: 50px;
+  line-height: 10px;
+}
+.h_login li{
+  border:1px solid #444;
+  margin-bottom: 15px;
+  height: 50px;
+  line-height: 45px;
+  text-align: center;
+}
+.h_login li a{
+  font-size: 15px;
+  padding: 0px 5px 5px 0px;
+}
+
+/***********************************
+  ナビゲーションメニュー
+***********************************/
+#closeMenu{
+  position: absolute;
+  top: 15px; left: 15px;
+  font-size: 20px;
+}
+#closeMenu span{
+        font-size: 15px;
+        margin: 0 10px;
+        display: inline-block;
+}
+#closeMenu2{
+        text-align: center;
+        margin: 20px 0;
+        border: 1px solid #aaa;
+        height: 40px;
+        line-height: 40px;
+        font-size: 15px;
+}
+#closeMenu2 span{
+        display: inline-block;
+        margin: 0 10px;
+}
+#spNavMenu .navTitle{
+  text-align: center;
+  font-size: 25px;
+  font-weight: bold;
+}
+#spNavMenu{
+        max-width: 800px;
+        margin: 80px auto 0;
+        width: 90%;
+}
+#spNavMenu .spMenuList{
+  height: auto;
+  line-height: 40px;
+  font-size: 15px;
+  position: relative;
+  border-bottom: 1px solid #aaa;
+}
+#spNavMenu .spMenuList i{
+  position: absolute;
+  line-height: 40px;
+  right: 10px;
+  font-size: 18px;
+}
+#spNavMenu .spMenuList a{
+        display: block;
+  padding-left: 15px;
+}
+#spNavMenu .spToggleNav{
+  /*height: 200px;*/
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+#spNavMenu .spToggleNav li{
+  height: 30px;
+  line-height: 30px;
+  font-size: 12px;
+  border-bottom: 1px dotted #aaa;
+}
+#spNavMenu .spToggleNav li:first-child{border-top: 1px solid #aaa}
+#spNavMenu .spToggleNav li:last-child{border-bottom: 0;}
+
+/***********************************
+  フッター
+***********************************/
+.footer .f_gnav_all,
+.OS_footer .f_gnav_all{
+  background: #c3c3c3;
+  padding: 0px 0 0px;
+  letter-spacing: 2px;
+  text-align: left;
+}
+.footer .f_gnav ul:after,
+.OS_footer .f_gnav ul:after{
+  display: block;
+  content: "";
+  clear: both;
+}
+.footer .f_gnav,
+.OS_footer .f_gnav{
+  width:100%;
+  border-top: 1px solid #444;
+  margin-bottom:0;
+  overflow: hidden;
+}
+.footer .f_gnav li,
+.OS_footer .f_gnav li{
+  width: 50%;
+  float: left;
+  display: block;
+  height: 40px;
+  line-height: 40px;
+  padding: 0px 0px 0 15px;
+  font-size: 12px;
+  position: relative;
+  border-bottom: 1px solid #444;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+.footer .f_gnav li i,
+.OS_footer .f_gnav li i{
+  position: absolute;
+  font-size: 20px;
+  line-height: 30px;
+  right: 10px; top: 5px;
+}
+.footer .f_gnav li:nth-child(even),
+.OS_footer .f_gnav li:nth-child(even){
+  border-left: 1px solid #444;
+}
+.footer .f_gnav li:last-child,
+.OS_footer .f_gnav li:last-child{
+  width:100%;
+}
+.footer .f_gnav li a,
+.OS_footer .f_gnav li a{display: block;}
+.footer .f_gnav .sp_wide,
+.OS_footer .f_gnav .sp_wide{
+  width: 100%;
+  height: 35px;
+  border-bottom: 0px;
+}
+.footer .f_gnav li:after,
+.OS_footer .f_gnav li:after{width: 0px;}
+
+/***********************************
+  サイド
+***********************************/
+.side_search{
+  width:95%;
+  margin:0 auto 30px;
+}
+.side_navi_item,
+.side_navi{
+  width:95%;
+  margin:0 auto;
+}
+.side_navi ul li.sysText a{
+  padding:10px 5px !important;
+}
+.side_navi_item .sysHeadline,
+.side_navi_item .sysContent{
+  width:100% !important;
+  margin:0 auto !important;
+}
+.side_navi_item .sysContent li,
+.side_navi .sysContent li{
+  float:left !important;
+  width:50% !important;
+}
+.side_navi_1{
+  border-top:1px solid #000;
+}
+
+/***********************************
+  共通パーツ
+***********************************/
+.sysTitle{
+  width: 600px;
+  margin: 50px auto!important;
+  position: relative;
+  text-align: center;
+  font-size: 20px;
+  letter-spacing: auto;
+}
+.sysTitle b{
+  display: block;
+  font-size: 15px;
+  text-align: center;
+  margin-top: 5px;
+}
+.sysTitle span {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  margin: 0 2.5em;
+  padding: 0 40px;
+  background-color: #fff;
+  text-align: center;
+  font-weight: bold;
+}
+.sysTitle::before {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  content: '';
+  display: block;
+  width: 100%;
+  height: 1px;
+  background-color: #222222;
+}
+
+.contentsWrap{
+  width: 90%;
+  margin: 0 auto;
+}
+
+/***********************************
+  商法テーブルレイアウト
+***********************************/
+.p-law .sysTitle{max-width: 600px;}
+.p-law .sysTitle span {
+  font-size: 22px;
+  padding: 0 40px;
+}
+
+#main_tradelaw{width: 90%;}
+.shipFee{
+  width: 90%;
+  margin: 50px auto;
+}
+.shipFee h3{font-size: 16px;}
+table.shipFeeTable .newLine{display: block;}
+table.shipFeeTable tbody th {
+  width: 500px;
+  vertical-align: middle;
+}
+table.shipFeeTable td{
+    width: 500px;
+  font-size: 15px;
+  vertical-align: middle;
+}
+
+/***********************************
+   フッター部分のご利用ガイド
+***********************************/
+.f_guide,
+.OS_f_guide{margin-top: 50px;}
+.f_guide .sysContent,
+.OS_f_guide .sysContent{width: 100%;}
+.f_guide .Title,
+.OS_f_guide .Title{ 
+  font-size: 20px;
+  padding: 20px 0 30px;
+}
+.f_guide .guideBlock,
+.OS_f_guide .guideBlock{
+  width: 50%;
+  padding: 0 2%;
+  padding-bottom:30px;
+}
+.f_guide .guide01,
+.OS_f_guide .guide01{padding-right: 20px;}
+.f_guide .guide02,
+.OS_f_guide .guide02{padding-left: 20px;}
+.f_guide .freedial,
+.OS_f_guide .freedial{
+  font-size:20px;
+}
+.f_guide a,
+.OS_f_guide a{
+  display:block;
+  width:200px;
+}
+
+/***********************************
+  カート内商品数表示
+***********************************/
+button.itemCount2{
+        display:none;
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  background: rgba(207,15,42,0.9);
+  border:none;
+  width: 18px;
+  height: 18px;
+  border-radius: 10px;
+  text-align: center;
+  line-height: 15px;
+  font-size: 10px;
+  color: #fff;
+  font-weight: bold;
+}
+/***********************************
+  商品購入ステップ
+***********************************/
+.steps ul{width: 550px;}
+.steps li{
+  float: left;
+  padding: 0 2px;
+  height: 180px;
+}
+.steps li a{height: 180px !important;}
+.steps li img{height: 180px;}
+
+/***********************************
+  TOPページ
+***********************************/
+/*.トップスライダー*/
+#slideShow{height: 190px;}
+
+.top_slider{
+  padding-top:0;
+  margin-top:81px;
+}
+
+/***********************************
+  ワンページカート
+***********************************/
+
+/*情報入力ページ調整*/
+.sysOpcBody .header_wrap {
+  border-bottom: none;
+}
+.sysOpcBody div#sysWrap {
+  margin: 20px auto 0;
+}
+.sysCart #sysMain,
+.sysOpcBody #sysMain{
+  border: none;
+}
+.sysOpcBody div#sysMain {
+  margin-bottom: 0;
+}
+.sysOpcBody img {
+  max-width: 100%;
+}
+.sysOpcBody div#sysMain {
+  padding: 0 4%;
+}
+.opcConfirm_inputStatus,
+.opcConfirm_inputStatus_disable,
+.opcConfirm_order,
+.opcConfirm_order_disable {
+  width: 94% !important;
+}
+
+/* スマホ回遊リンク（商品詳細ページ） */
+.dt_link {
+  margin: 0;
+  padding: 0 1%;
+}
+.dt_link .sysHeadline::before { background: none; }
+.dt_link  h2 {
+  padding: 10px 0;
+  background: #F0F0F0;
+}
+.dt_link h3 {
+  margin: 0 0 20px;
+  padding: 0 0 5px;
+  border-bottom: 1px #000 solid;
+  text-align: center;
+  font-size: 140%;
+}
+.dt_link ul {
+  margin: 0;
+  font-size: 0;
+}
+.dt_link ul li {
+  display: inline-block;
+  width: 29.32%;
+  margin: 1% 2%;
+  text-align: center;
+  font-size: 16px;
+}
+.dt_link ul li a {
+  display: block;
+  margin: 0;
+  padding: 6px 0;
+  background: #F0F0F0;
+  border: 1px #CCC solid;
+  border-radius: 5px;
+}
+.dt_link .dt_link_btn {
+  margin: 1% 2%;
+  text-align: center;
+  font-size: 16px;
+}
+.dt_link .dt_link_btn a {
+  display: block;
+  margin: 0;
+  padding: 6px 0;
+  background: #F0F0F0;
+  border: 1px #CCC solid;
+  border-radius: 5px;
+}
+
+/*
+  共通（20250926ivix追加）
+************************************************/
+.flex {
+    display: flex;
+    display: -webkit-flex;
+    justify-content: space-between;
+}
+
+/*
+  ヘッダー（20250926ivix追加）
+************************************************/
+.common_header_pc header, .common_under_header_pc header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 101;
+    width: 100%;
+    box-shadow: 0 0 10px 0 rgba(113, 113, 113, 0.6);
+    background: #fff;
+}
+
+/* ロゴメニュー_ivix */
+.logo_menu {
+    position: relative;
+    height: 70px;
+}
+.logo_menu .header_logo {
+    position: absolute;
+    width: 70px;
+    top: 18px;
+    left: 5px;
+}
+.logo_menu .menu_wrap {
+    width: 100%;
+}
+.logo_menu .menu_wrap .h1_catchcopy, .logo_menu .menu_wrap .h2_catchcopy {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #F4F4F4;
+    padding: 0.1rem;
+    letter-spacing: 0.1rem;
+    text-align: center;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.logo_menu .action_menu {
+    justify-content: flex-end;
+    height: 55px;
+}
+.logo_menu .action_menu ul {
+    display: none;
+}
+.common_header_search_pc .sysItemSearchForm {
+    position: inherit;
+    margin: 0;
+    display: flex;
+    display: -webkit-flex;
+}
+.common_header_search_pc .sysItemSearchForm input[type="search"] {
+    height: 40px;
+    padding: 0 !important;
+    border: 0;
+    border-bottom: 1px solid #707070;
+    border-radius: 0;
+    font-size: 1.4rem;
+}
+.common_header_search_pc input[type=submit] {
+    position: inherit;
+    padding: 0 !important;
+    margin: 0;
+    width: inherit;
+    height: inherit;
+    background-color: inherit;
+    border-radius: 0;
+    border: 0;
+    color: #000;
+    background: url(https://www.kohgen.com/img/common/icon_keyword_search.svg) no-repeat;
+    background-position: center;
+    background-size: 20px;
+    text-indent: -999px;
+    width: 30px;
+    cursor: pointer;
+}
+.action_menu .keyword_search {
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+}
+.logo_menu .action_menu .inquiry a {
+    background-color: #DC7156;
+    height: 55px;
+    width: 55px;
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo_menu .action_menu .inquiry a img {
+    width: 25px;
+}
+.logo_menu .action_menu .en a {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #585858;
+    height: 55px;
+    display: block;
+    width: 55px;
+    color: #fff;
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*
+  フッター（20250926ivix追加）
+************************************************/
+/* ハンバーガーボタン_ivix */
+.iv_hamburger {
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    cursor: pointer;
+    pointer-events: auto;
+    text-align: center;
+    align-items: center;
+}
+.iv_hamburger_wrapper {
+    height: 28px;
+    display: inline-block;
+}
+.js_hamburgerOpen .iv_hamburger {
+    background: inherit;
+}
+.iv_hamburger_text {
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    font-family: "游ゴシック Medium", YuGothic, "Yu Gothic", "ヒラギノ角ゴ Pro", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, sans-serif;
+}
+.js_hamburgerOpen .iv_hamburger_text.iv_hamburger_text__menu {
+    display: none;
+}
+.iv_hamburger_text.iv_hamburger_text__close {
+    display: none;
+}
+.js_hamburgerOpen .iv_hamburger_text.iv_hamburger_text__close {
+    display: block;
+}
+.iv_hamburger span.iv_hamburger_bar {
+    display: block;
+    width: 100%;
+    margin: 0 auto 7px;
+    height: 1px;
+    background: #fff;
+    -webkit-transition: all .2s ease-in-out;
+    -o-transition: all .2s ease-in-out;
+    transition: all .2s ease-in-out;
+    width: 24px;
+}
+.iv_hamburger span.iv_hamburger_bar.bottom {
+    margin-bottom: 0;
+}
+.js_hamburgerOpen .iv_hamburger span.iv_hamburger_bar.top {
+    -webkit-transform: translateY(7px) rotate(-45deg);
+    -ms-transform: translateY(7px) rotate(-45deg);
+    transform: translateY(7px) rotate(-45deg);
+    margin: 0 auto 7px;
+}
+.js_hamburgerOpen .iv_hamburger span.iv_hamburger_bar.middle {
+    opacity: 0;
+}
+.js_hamburgerOpen .iv_hamburger span.iv_hamburger_bar.bottom {
+    -webkit-transform: translateY(-9px) rotate(45deg);
+    -ms-transform: translateY(-9px) rotate(45deg);
+    transform: translateY(-9px) rotate(45deg);
+    margin: 0 auto;
+}
+.iv_hamburger strong {
+    font-size: 0.8rem;
+    font-weight: normal;
+    color: #fff;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    display: block;
+    margin-top: 2px;
+}
+.iv_hamburgerButton.iv_hamburgerButton__close {
+    top: 2%;
+    right: 2%;
+}
+.iv_hamburgerButton__close span.iv_hamburger_bar {
+    display: block;
+    width: 35px;
+    margin: 0 auto;
+    height: 4px;
+    background: #000;
+}
+.iv_hamburgerButton__close span.iv_hamburger_bar.top {
+    -webkit-transform: translateY(5px) rotate(-45deg);
+    -ms-transform: translateY(5px) rotate(-45deg);
+    transform: translateY(5px) rotate(-45deg);
+}
+.iv_hamburgerButton__close span.iv_hamburger_bar.bottom {
+    -webkit-transform: translateY(-6px) rotate(45deg);
+    -ms-transform: translateY(-6px) rotate(45deg);
+    transform: translateY(-6px) rotate(45deg);
+}
+
+/* ハンバーガーメニュー内容_ivix */
+.common_pc_header_navigation {
+    display: none;
+    position: fixed;
+    width: 100%;
+    background: rgb(255, 255, 255);
+    overflow: auto;
+    top: 0px;
+    bottom: 0px;
+    z-index: 2000;
+    padding: 5rem 0px;
+}
+.common_pc_header_navigation nav h2 {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    font-size: 2rem;
+    padding: 3rem;
+}
+.common_pc_header_navigation nav ul {
+    display: block;
+}
+.common_pc_header_navigation nav ul li > a {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.6rem;
+    padding-left: 3rem;
+    border-bottom: 1px solid #C1C1C1;
+    display: block;
+    padding: 0.6rem 2rem;
+    background-color: #fff;
+    position: relative;
+    transition: background-color 0.3s;
+}
+.common_pc_header_navigation nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.common_pc_header_navigation nav ul li:last-child {
+  border-bottom: none;
+}
+.common_pc_header_navigation nav ul li > a::after {
+    right: 20px;
+    transition: transform 0.3s;
+    content: '';
+    width: 10px;
+    height: 10px;
+    margin-top: -5px;
+    border-top: solid 1px #000;
+    border-right: solid 1px #000;
+    transform: rotate(135deg);
+    position: absolute;
+    top: 50%;
+}
+.common_pc_header_navigation nav ul li > a.open {
+    font-weight: 600;
+    color: #000;
+}
+.common_pc_header_navigation nav ul li > a.open::after {
+    transform: translateY(0%) rotate(315deg);
+}
+.common_pc_header_navigation .hover_content_inner {
+    display: block;
+}
+.common_pc_header_navigation .read_content {}
+.common_pc_header_navigation .read_content h2 {
+    text-align: left;
+    font-size: 1.6rem;
+    padding: 0;
+}
+.common_pc_header_navigation .read_content h2 span {
+    margin-left: 2rem;
+}
+.common_pc_header_navigation .read_content h2 span a {
+    font-family: sans-serif;
+    font-size: 1rem;
+    display: inline-block;
+    background-color: #EFEFEF;
+    border: 1px solid #707070;
+    padding: 0.1rem 0.8rem;
+}
+.common_pc_header_navigation .hover_content_inner .link_content li > a {
+    padding: 1rem 0;
+    font-size: 1.6rem;
+    background: inherit;
+    transition: none;
+    border-bottom: 0;
+}
+.common_pc_header_navigation .hover_content_inner .link_content li > a:before {
+    content: '';
+    border-left: 5px solid #EAEAEA;
+    padding-right: 1rem;
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color01);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color02);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color03);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color04);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color05);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color06);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color07);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color08);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color09);
+}
+.common_pc_header_navigation .hover_content_inner .link_content.color01 li > a:hover:before {
+    border-left: 5px solid var(--color010);
+}
+.common_pc_header_navigation .hover_content_inner .link_content li > a:after {
+    content: none;
+}
+.common_pc_header_navigation .hover_content_inner figure {
+    text-align: center;
+}
+.common_pc_header_navigation .hover_content_inner figure img {
+    max-width: 200px;
+    width: 100%;
+}
+
+/* ハンバーガーメニュー内一般リンク_ivix */
+.common_pc_header_navigation .general_link ul {
+    flex-wrap: wrap;
+}
+.common_pc_header_navigation .general_link ul li {
+    width: 50%;
+    border-bottom: 1px solid #c1c1c1;
+}
+.common_pc_header_navigation .general_link ul li:nth-child(2n) {
+    border-left: 1px solid #c1c1c1;
+}
+.common_pc_header_navigation .general_link ul li a {
+    position: relative;
+    font-size: 1.4rem;
+    display: block;
+    padding: 0.6rem 1rem 0.6rem 2rem;
+    box-shadow: inset 1px -1px 10px 0px rgba(199, 199, 199, 0.3);
+}
+
+/* ハンバーガーメニュー内検索_ivix */
+.common_pc_header_navigation .footer_search {
+    margin-bottom: 5rem;
+}
+.common_pc_header_navigation .footer_search h2 {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    font-size: 2rem;
+    padding: 3rem;
+}
+.common_pc_header_navigation .sysItemSearchForm {
+    position: inherit;
+    margin: 0;
+    display: flex;
+    display: -webkit-flex;
+    justify-content: center;
+}
+.common_pc_header_navigation .sysItemSearchForm .sysItemSearchFormWord {
+    max-width: 300px;
+    width: 100%;
+}
+.common_pc_header_navigation .sysItemSearchForm input[type="search"] {
+    height: 40px;
+    padding: 0 !important;
+    border: 0;
+    border-bottom: 1px solid #707070;
+    border-radius: 0;
+    font-size: 1.4rem;
+}
+.common_pc_header_navigation input[type=submit] {
+    position: inherit;
+    padding: 0 !important;
+    margin: 0;
+    width: inherit;
+    height: inherit;
+    background-color: inherit;
+    border-radius: 0;
+    border: 0;
+    color: #000;
+    background: url(https://www.kohgen.com/img/common/icon_keyword_search.svg) no-repeat;
+    background-position: center;
+    background-size: 20px;
+    text-indent: -999px;
+    width: 30px;
+    cursor: pointer;
+}
+
+/* ハンバーガーメニュー内閉じる処理_ivix */
+.common_pc_header_navigation .hamburger_close.top p {
+    font-size: 0.8rem;
+    text-align: center;
+    height: 40px;
+    width: 40px;
+    margin-left: 1rem;
+}
+.common_pc_header_navigation .hamburger_close.bottom p {
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+    font-size: 1.6rem;
+    background-color: #000;
+    color: #fff;
+    justify-content: center;
+    padding: 0.3rem;
+    max-width: 500px;
+    width: 100%;
+}
+.common_pc_header_navigation .hamburger_close p .close_button {
+    display: block;
+    position: relative;
+    width: 20px;
+    height: 20px;
+    margin-right: 1rem;
+}
+.common_pc_header_navigation .hamburger_close.top p .close_button {
+    width: 40px;
+    height: 40px;
+}
+.common_pc_header_navigation .hamburger_close p .close_button::before, .common_pc_header_navigation .hamburger_close p .close_button::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 1px;
+    height: 20px;
+    background: #000;
+}
+.common_pc_header_navigation .hamburger_close.top p .close_button::before, .common_pc_header_navigation .hamburger_close.top p .close_button::after {
+    height: 30px;
+    background: #000;
+}
+.common_pc_header_navigation .hamburger_close.bottom p .close_button::before, .common_pc_header_navigation .hamburger_close.bottom p .close_button::after {
+    background: #fff;
+}
+.common_pc_header_navigation .hamburger_close p .close_button::before {
+    transform: translate(-50%,-50%) rotate(45deg);
+}
+.common_pc_header_navigation .hamburger_close p .close_button::after {
+    transform: translate(-50%,-50%) rotate(-45deg);
+}
+
+/* アコーディオンで展開するコンテンツ */
+.hover_content {
+    display: none; /* 最初は非表示 */
+    padding: 2rem;
+    border-top: 1px solid #eee;
+    font-size: 0.9em;
+    line-height: 1.6;
+}
+
+/* 右メニュー_ivix */
+.common_footer_sp {
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+    bottom: 0;
+}
+.common_footer_sp footer {
+    background-color: #000;
+    height: 50px;
+    align-items: center;
+    padding: 1rem;
+}
+.common_footer_sp .humberger_menu {
+    width: 16%;
+}
+.common_footer_sp .right_menu {
+    width: 83%;
+}
+.common_footer_sp .right_menu ul li {
+    text-align: center;
+}
+body[data-member-login="true"] .common_footer_sp .right_menu ul li.lock {
+    display: none;
+}
+.common_footer_sp .right_menu ul li.lock_open {
+    display: none;
+}
+body[data-member-login="true"] .common_footer_sp .right_menu ul li.lock_open {
+    display: block;
+}
+body[data-member-login="true"] .common_footer_sp .right_menu ul li.member {
+    display: none;
+}
+.common_footer_sp .right_menu ul li.cart img {
+    width: 25px;
+}
+.common_footer_sp .right_menu ul li span {
+    color: #fff;
+    font-size: 0.8rem;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    display: block;
+}
+
+/* TOPヒーロー（20250821ivix追加） */
+.top_hero {
+    padding-top: 78px;
+}
+.top_hero .sysContent {
+    position: relative;
+}
+.top_hero figure img {
+    width: 100%;
+    object-fit: cover;
+    aspect-ratio: 9 / 6;
+}
+.top_hero .h2_wrap {
+    position: absolute;
+    bottom: 5rem;
+    left: 5rem;
+}
+.top_hero .h2_wrap h2 {
+    color: #fff;
+    font-size: 1.8rem;
+    letter-spacing: 0.1em;
+    line-height: 3rem;
+    font-family: "Shippori Mincho", serif;
+    font-style: normal;
+}
+.top_hero .h2_wrap ul {
+    margin-top: 3rem;
+    justify-content: flex-start;
+}
+.top_hero .h2_wrap ul li {
+    margin-right: 2rem;
+}
+.top_hero .h2_wrap ul li a {
+    color: #fff;
+    font-size: 1rem;
+    background-color: var(--base01);
+    padding: 0.6rem 5rem;
+    display: inline-block;
+    position: relative;
+}
+.top_hero .h2_wrap ul li a .new_arrow {
+    background-color: #fff;
+}
+.top_hero .h2_wrap ul li a .new_arrow::before {
+    background-color: #fff;
+}
+
+/* スライダー（20250929ivix追加）*/
+#test_top #sysHeader .top_slider {
+    margin: 0 !important;
+}
+
+/* ページTOPに戻る（20250929ivix追加） */
+.pagetop {
+    bottom: 60px;
+}
+}
+@media screen and (min-width:1101px){
+.sysDisplayPcNone{
+  display:none !important;
+}
+
+/* ヘッダー固定解除 */
+.header_wrap{
+  position: relative;
+}
+
+#sysWrap { margin-top: 0; }
+.top_slider { padding-top: 140px; }
+
+/* ヘッダー商品検索 */
+.h_search_t { float: right; }
+.h_search_t .sysContent { width: 400px; }
+.h_search_t form { display: inline-flex; width: 337px; margin-left: 6px; }
+.h_search_t.search_bx input[type="search"] { height: 30px; }
+_:-ms-lang(x)::-ms-backdrop, .h_search_t.search_bx input[type="search"] { height: 24px; }
+.h_search_t.search_bx .sysSearchButton { height: 30px; }
+
+/* 商品詳細下部カートボタン */
+#sysMain article > .sysForm .sysCartInForm { width: 50%; }
+
+/* 3カラムメーカー一覧 */
+.makerlist > li:nth-child(3n+1) {
+    clear: both;
+}
+/* スマホ回遊リンク（商品詳細ページ） */
+.dt_link { display: none; }
+
+
+/*
+  共通（20250819ivix追加）
+************************************************/
+.flex {
+    display: flex;
+    display: -webkit-flex;
+    justify-content: space-between;
+}
+
+/*
+  ヘッダー（20250819ivix追加）
+************************************************/
+/* wrap_ivix */
+.common_pc_header_wrap {
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+    background-color: #fff;
+}
+
+/* ロゴメニュー_ivix */
+.logo_menu .header_logo {
+    /* width: 180px; */
+    width: 116px;
+    padding: 1rem;
+    margin-left: 2rem;
+}
+.logo_menu .menu_wrap {
+    width: 60%;
+}
+.logo_menu .menu_wrap .h1_catchcopy, .logo_menu .menu_wrap .h2_catchcopy {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #F4F4F4;
+    padding: 0.5rem;
+    letter-spacing: 0.1rem;
+    text-align: center;
+}
+.logo_menu .action_menu {
+    align-items: center;
+    height: 50px;
+}
+.logo_menu .action_menu ul {
+    width: 40%;
+    margin-right: 2%;
+}
+.logo_menu .action_menu ul li a {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.logo_menu .action_menu .inquiry a {
+    background-color: var(--base01);
+    height: 50px;
+    width: 50px;
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo_menu .action_menu .inquiry a img {
+    width: 25px;
+}
+.logo_menu .action_menu .en a {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #585858;
+    height: 50px;
+    display: block;
+    width: 50px;
+    color: #fff;
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+    justify-content: center;
+}
+.action_menu .keyword_search {
+    margin-left: auto;
+}
+.common_header_search_pc .sysItemSearchForm {
+    position: inherit;
+    margin: 0;
+    display: flex;
+    display: -webkit-flex;
+}
+.common_header_search_pc .sysItemSearchForm input[type="search"] {
+    height: 40px;
+    padding: 0 !important;
+    border: 0;
+    border-bottom: 1px solid #707070;
+    border-radius: 0;
+    font-size: 1.4rem;
+}
+.common_header_search_pc input[type=submit] {
+    position: inherit;
+    padding: 0 !important;
+    margin: 0;
+    width: inherit;
+    height: inherit;
+    background-color: inherit;
+    border-radius: 0;
+    border: 0;
+    color: #000;
+    background: url(https://www.kohgen.com/img/common/icon_keyword_search.svg) no-repeat;
+    background-position: center;
+    background-size: 20px;
+    text-indent: -999px;
+    width: 30px;
+    cursor: pointer;
+}
+.common_header_search_pc .sysSearchButton {}
+.action_menu .shopping_cart {
+    margin-left: auto;
+}
+.common_header_cart_pc  {
+    position: relative;
+}
+.common_header_cart_pc .sysHeadline {
+    width: inherit;
+    margin: 0 !important;
+    position: inherit;
+    text-align: left;
+    font-size: 1.4rem;
+    letter-spacing: 0;
+}
+.common_header_cart_pc .sysHeadline:before {
+    content: none;
+}
+.common_header_cart_pc .sysHeadline .shopping_cart {
+    margin: 0;
+    display: flex;
+    display: -webkit-flex;
+    align-items: center;
+    background-color: #000;
+    color: #fff;
+    cursor: pointer;
+    height: 50px;
+    padding: 0 20px;
+    line-height: 1.8rem;
+}
+.common_header_cart_pc .sysHeadline .shopping_cart img {
+    width: 26px;
+}
+.common_header_cart_pc .sysContent {
+    display: none;
+    position: absolute;
+    width: 300px;
+    right: 0px;
+    background-color: #f4f4f4;
+    padding: 1rem !important;
+    z-index: 1;
+}
+.common_header_cart_pc .sysContent.visible {
+    display: block;
+}
+.common_header_cart_pc dl {
+    display: flex;
+    display: -webkit-flex;
+}
+.common_header_cart_pc .sysCartInfoCartIn a {
+    background-color: #000;
+    display: block;
+    text-align: center;
+    padding: 1rem;
+    color: #fff;
+}
+
+/* メガメニュー_ivix */
+.common_pc_header_navigation {}
+.common_pc_header_navigation nav {
+    border-bottom: 1px solid #e4e4e4;
+    box-shadow: 0px 30px 20px 5px rgba(239, 239, 239, 0.45);
+}
+.common_pc_header_navigation nav h2, .common_pc_header_navigation .footer_search h2, .common_pc_header_navigation .hamburger_close {
+    display: none;
+}
+.common_pc_header_navigation ul {
+    position: relative;
+}
+.common_pc_header_navigation ul li {
+    width: 10%;
+    text-align: center;
+    height: 50px;
+    line-height: 5rem;
+}
+.common_pc_header_navigation ul.cat_all li {
+    line-height: 4rem !important;
+}
+.common_pc_header_navigation ul li a {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.6rem;
+    display: block;
+    text-align: center;
+}
+.common_pc_header_navigation ul li a.color01:hover {
+    border-bottom: 1px solid #8F8836;
+}
+.common_pc_header_navigation ul li a.color02:hover {
+    border-bottom: 1px solid #B48328;
+}
+.common_pc_header_navigation ul li a.color03:hover {
+    border-bottom: 1px solid #75552B;
+}
+.common_pc_header_navigation ul li a.color04:hover {
+    border-bottom: 1px solid #459B91;
+}
+.common_pc_header_navigation ul li a.color05:hover {
+    border-bottom: 1px solid #9B7C45;
+}
+.common_pc_header_navigation ul li a.color06:hover {
+    border-bottom: 1px solid #B66D42;
+}
+.common_pc_header_navigation ul li a.color07:hover {
+    border-bottom: 1px solid #B6B242;
+}
+.common_pc_header_navigation ul li a.color08:hover {
+    border-bottom: 1px solid #593846;
+}
+.common_pc_header_navigation ul li a.color09:hover {
+    border-bottom: 1px solid #368F5C;
+}
+.common_pc_header_navigation ul li a.color010:hover {
+    border-bottom: 1px solid #B45E28;
+}
+.common_pc_header_navigation ul li .hover_content {
+    display: none;
+    position: absolute;
+    width: 100vw;
+    top: 51px;
+    left: 0px;
+    z-index: 9;
+    background: #fff;
+    border: 1px solid #e4e4e4;
+}
+.common_pc_header_navigation ul li .hover_content.visible {
+    display: block;
+}
+/* メガメニューホバー内コンテンツ_ivix */
+.hover_content .hover_content_inner {
+    text-align: left;
+    padding: 3rem 5rem;
+}
+.hover_content .hover_content_inner .read_content {
+    width: 25%;
+}
+.hover_content .hover_content_inner .read_content h2 {
+    font-size: 2.4rem;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+    margin-bottom: inherit;
+    background: none;
+    padding: 0;
+    display: block;
+}
+.hover_content .hover_content_inner .read_content h2 span {
+    margin-left: 2rem;
+}
+.hover_content .hover_content_inner .read_content h2 span a {
+    font-family: sans-serif;
+    font-size: 1.2rem;
+    display: inline-block;
+    background-color: #EFEFEF;
+    border: 1px solid #707070;
+    padding: 0.1rem 0.8rem;
+}
+.hover_content .hover_content_inner .read_content p {
+    line-height: 2.6rem;
+    padding-left: 3rem;
+    padding-top: 2rem;
+}
+.hover_content .hover_content_inner .link_content {
+    width: 50%;
+    margin-top: 6rem;
+    display: flex;
+    display: -webkit-flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-right: auto;
+    margin-left: 5rem;
+}
+.hover_content .hover_content_inner .link_content li {
+    width: 46%;
+    height: inherit;
+    line-height: inherit;
+}
+.hover_content .hover_content_inner .link_content li a {
+    text-align: left;
+    position: relative;
+}
+.hover_content .hover_content_inner .link_content li a:before {
+    content: '';
+    border-left: 5px solid #000;
+    padding-right: 1rem;
+}
+.hover_content .hover_content_inner .link_content.color01 li a:hover:before {
+    border-left: 5px solid var(--color01);
+}
+.hover_content .hover_content_inner .link_content.color02 li a:hover:before {
+    border-left: 5px solid var(--color02);
+}
+.hover_content .hover_content_inner .link_content.color03 li a:hover:before {
+    border-left: 5px solid var(--color03);
+}
+.hover_content .hover_content_inner .link_content.color04 li a:hover:before {
+    border-left: 5px solid var(--color04);
+}
+.hover_content .hover_content_inner .link_content.color05 li a:hover:before {
+    border-left: 5px solid var(--color05);
+}
+.hover_content .hover_content_inner .link_content.color06 li a:hover:before {
+    border-left: 5px solid var(--color06);
+}
+.hover_content .hover_content_inner .link_content.color07 li a:hover:before {
+    border-left: 5px solid var(--color07);
+}
+.hover_content .hover_content_inner .link_content.color08 li a:hover:before {
+    border-left: 5px solid var(--color08);
+}
+.hover_content .hover_content_inner .link_content.color09 li a:hover:before {
+    border-left: 5px solid var(--color09);
+}
+.hover_content .hover_content_inner .link_content.color010 li a:hover:before {
+    border-left: 5px solid var(--color010);
+}
+.hover_content .hover_content_inner figure {
+    width: 15%;
+    margin-top: 6rem;
+}
+.common_pc_header_navigation .general_link, .common_pc_header_navigation .footer_search {
+    display: none;
+}
+
+/* TOPヒーロー（20250821ivix追加） */
+.top_hero {
+    padding-top: 140px;
+}
+.top_hero .sysContent {
+    position: relative;
+}
+.top_hero figure img {
+    width: 100%;
+}
+.top_hero .h2_wrap {
+    position: absolute;
+    bottom: 5rem;
+    left: 5rem;
+}
+.top_hero .h2_wrap h2 {
+    color: #fff;
+    font-size: 3rem;
+    letter-spacing: 0.1em;
+    line-height: 6rem;
+    font-family: "Shippori Mincho", serif;
+    font-style: normal;
+}
+.top_hero .h2_wrap ul {
+    margin-top: 3rem;
+}
+.top_hero .h2_wrap ul li {
+    margin-right: 2rem;
+}
+.top_hero .h2_wrap ul li a {
+    color: #fff;
+    font-size: 1.8rem;
+    background-color: var(--base01);
+    padding: 0.6rem 10rem;
+    display: inline-block;
+    position: relative;
+}
+.top_hero .h2_wrap ul li a .new_arrow {
+    background-color: #fff;
+}
+.top_hero .h2_wrap ul li a .new_arrow::before {
+    background-color: #fff;
+}
+}
+/* #END_OF_RESOURCE_FILE */

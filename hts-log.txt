@@ -1,0 +1,75 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 10 Jan 2026 08:51:15 at https://www.kohgen.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js +*.svg +*.woff +*.ttf +*.eot
+(winhttrack -qwr2%e0C2%Ps0u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.1) Gecko/20020826" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.kohgen.com/ -O1 "C:\Users\HP\Desktop\Thunghiem\Kohgen_Template" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js +*.svg +*.woff +*.ttf +*.eot )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+08:55:46	Error: 	"Not Found" (404) at link https://www.kohgen.com/api/front/session (from https://www.kohgen.com/)
+08:55:55	Warning: 	Moved Permanently for https://www.kohgen.com/member/
+08:55:55	Warning: 	File has moved from https://www.kohgen.com/member/ to http://kohgen-ec.aispr.jp/member
+08:55:55	Warning: 	Moved Permanently for https://www.kohgen.com/mypage/
+08:55:55	Warning: 	File has moved from https://www.kohgen.com/mypage/ to http://kohgen-ec.aispr.jp/mypage
+08:56:30	Error: 	"Not Found" (404) at link https://www.kohgen.com/senkohnotakikata (from https://www.kohgen.com/)
+08:56:38	Warning: 	Moved Permanently for https://www.kohgen.com/form/inquiry/
+08:56:38	Warning: 	File has moved from https://www.kohgen.com/form/inquiry/ to http://kohgen-ec.aispr.jp/form/inquiry
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/column/repair/
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/column/repair/ to /repair
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E6%A2%85%E6%A0%84%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E6%A2%85%E6%A0%84%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E6%A2%85%E6%A0%84%E5%A0%82%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E5%A4%A7%E7%99%BA%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E5%A4%A7%E7%99%BA%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E5%A4%A7%E7%99%BA%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E3%82%A8%E3%82%B9%E3%83%86%E3%83%90%E3%83%B3%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E3%82%A8%E3%82%B9%E3%83%86%E3%83%90%E3%83%B3%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E3%82%A8%E3%82%B9%E3%83%86%E3%83%90%E3%83%B3%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E7%8E%89%E5%88%9D%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E7%8E%89%E5%88%9D%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E7%8E%89%E5%88%9D%E5%A0%82%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E3%82%AB%E3%83%A1%E3%83%A4%E3%83%9E%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E3%82%AB%E3%83%A1%E3%83%A4%E3%83%9E%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E3%82%AB%E3%83%A1%E3%83%A4%E3%83%9E%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E8%B2%B4%E7%94%B0%E6%B2%88%E6%B8%85%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E8%B2%B4%E7%94%B0%E6%B2%88%E6%B8%85%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E8%B2%B4%E7%94%B0%E6%B2%88%E6%B8%85%E5%A0%82%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E8%8F%8A%E5%AF%BF%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E8%8F%8A%E5%AF%BF%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E8%8F%8A%E5%AF%BF%E5%A0%82%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E9%AC%BC%E9%A0%AD%E5%A4%A9%E8%96%AB%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E9%AC%BC%E9%A0%AD%E5%A4%A9%E8%96%AB%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E9%AC%BC%E9%A0%AD%E5%A4%A9%E8%96%AB%E5%A0%82%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E7%A5%9E%E6%88%B8%E3%83%9E%E3%83%83%E3%83%81%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E7%A5%9E%E6%88%B8%E3%83%9E%E3%83%83%E3%83%81%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E7%A5%9E%E6%88%B8%E3%83%9E%E3%83%83%E3%83%81%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E9%A6%99%E6%BA%90%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E9%A6%99%E6%BA%90%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E9%A6%99%E6%BA%90%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E9%A6%99%E5%BD%A9%E5%A0%82%20%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E9%A6%99%E5%BD%A9%E5%A0%82%20%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E9%A6%99%E5%BD%A9%E5%A0%82%20%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E5%AD%94%E5%AE%98%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E5%AD%94%E5%AE%98%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E5%AD%94%E5%AE%98%E5%A0%82%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E9%A6%99%E4%BB%99%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E9%A6%99%E4%BB%99%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E9%A6%99%E4%BB%99%E5%A0%82%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E8%96%AB%E5%AF%BF%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E8%96%AB%E5%AF%BF%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E8%96%AB%E5%AF%BF%E5%A0%82%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E8%96%AB%E6%98%8E%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E8%96%AB%E6%98%8E%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E8%96%AB%E6%98%8E%E5%A0%82%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E9%B3%A9%E5%B1%85%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E9%B3%A9%E5%B1%85%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E9%B3%A9%E5%B1%85%E5%A0%82%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E3%81%BF%E3%81%AE%E3%82%8A%E8%8B%91%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E3%81%BF%E3%81%AE%E3%82%8A%E8%8B%91%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E3%81%BF%E3%81%AE%E3%82%8A%E8%8B%91%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E6%97%A5%E6%9C%AC%E9%A6%99%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E6%97%A5%E6%9C%AC%E9%A6%99%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E6%97%A5%E6%9C%AC%E9%A6%99%E5%A0%82%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E5%A5%A5%E9%87%8E%E6%99%B4%E6%98%8E%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E5%A5%A5%E9%87%8E%E6%99%B4%E6%98%8E%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E5%A5%A5%E9%87%8E%E6%99%B4%E6%98%8E%E5%A0%82%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E9%95%B7%E5%B7%9D%E4%BB%81%E4%B8%89%E9%83%8E%E5%95%86%E5%BA%97%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E9%95%B7%E5%B7%9D%E4%BB%81%E4%B8%89%E9%83%8E%E5%95%86%E5%BA%97%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E9%95%B7%E5%B7%9D%E4%BB%81%E4%B8%89%E9%83%8E%E5%95%86%E5%BA%97%E3%80%91
+08:56:53	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E8%AA%A0%E5%AF%BF%E5%A0%82%E3%80%91
+08:56:53	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E8%AA%A0%E5%AF%BF%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E8%AA%A0%E5%AF%BF%E5%A0%82%E3%80%91
+08:56:54	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E7%B2%BE%E8%8F%AF%E5%A0%82%E3%80%91
+08:56:54	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E7%B2%BE%E8%8F%AF%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E7%B2%BE%E8%8F%AF%E5%A0%82%E3%80%91
+08:56:54	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E6%9D%BE%E6%A0%84%E5%A0%82%E3%80%91
+08:56:54	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E6%9D%BE%E6%A0%84%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E6%9D%BE%E6%A0%84%E5%A0%82%E3%80%91
+08:56:54	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E6%98%A5%E9%A6%99%E5%A0%82%E3%80%91
+08:56:54	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E6%98%A5%E9%A6%99%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E6%98%A5%E9%A6%99%E5%A0%82%E3%80%91
+08:56:54	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E5%A4%A9%E5%B9%B4%E5%A0%82%E3%80%91
+08:56:54	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E5%A4%A9%E5%B9%B4%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E5%A4%A9%E5%B9%B4%E5%A0%82%E3%80%91
+08:56:54	Warning: 	Moved Permanently for https://www.kohgen.com/is/?q=%E3%80%90%E5%A4%A9%E6%98%87%E5%A0%82%E3%80%91
+08:56:54	Warning: 	File has moved from https://www.kohgen.com/is/?q=%E3%80%90%E5%A4%A9%E6%98%87%E5%A0%82%E3%80%91 to http://kohgen-ec.aispr.jp/is?q=%E3%80%90%E5%A4%A9%E6%98%87%E5%A0%82%E3%80%91
+08:57:01	Warning: 	Moved Permanently for https://www.kohgen.com/form/mailmag/
+08:57:01	Warning: 	File has moved from https://www.kohgen.com/form/mailmag/ to http://kohgen-ec.aispr.jp/form/mailmag
+
+HTTrack Website Copier/3.49-2 mirror complete in 5 minutes 49 seconds : 372 links scanned, 339 files written (37224750 bytes overall) [17592060 bytes received at 50407 bytes/sec], 26914829 bytes transferred using HTTP compression in 244 files, ratio 25%, 31.1 requests per connection
+(2 errors, 62 warnings, 0 messages)
